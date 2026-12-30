@@ -15,9 +15,18 @@ const sci=[
 ];
 function get(k){try{return localStorage.getItem('qn1:'+k)}catch{return null}}
 function save(k,v){try{localStorage.setItem('qn1:'+k,v)}catch{}}
+// Algunas redes separan #reloj del enlace al copiarlo como texto.
+function juegoInicial(){
+ const anchor=location.hash.slice(1);
+ if(keys.includes(anchor))return keys.indexOf(anchor);
+ const query=new URLSearchParams(location.search);
+ if(query.get('utm_campaign')==='qw_aplicadas_01' &&
+    /^relevo_(tt|ig|fb|li)_01$/.test(query.get('utm_content')))return keys.indexOf('reloj');
+ return 0;
+}
 function start(fresh=true){
  if(fresh)variant=0;
- game=Math.max(0,keys.indexOf(location.hash.slice(1)));
+ game=juegoInicial();
  p=puzzle(+day+variant*1000003);picks=[];done=won=false;
  $('h1').textContent=titles[game];
  $('#science').textContent=sci[game];$('#learn').open=false;
