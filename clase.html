@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una camioneta, doce pozos · Una clase de Edgar Valdés</title>
+<meta name="description" content="¿A qué pozo llevarías el instrumento? Haz una apuesta y revisa el mapa. Una clase interactiva de tecnologías cuánticas de Edgar Valdés.">
+<link rel="stylesheet" href="estilo.css">
+<style>
+main{max-width:840px}header{margin-bottom:24px}header b{letter-spacing:.04em}header span{font-size:11px}h1{font-family:Georgia,serif;font-size:clamp(40px,8vw,74px);font-weight:500;letter-spacing:-.045em}h2{font-size:25px;line-height:1.13;margin-top:26px;letter-spacing:-.03em}a{color:var(--green)}.name{font-size:19px;color:var(--sun);margin:14px 0 20px}.sky{display:block;width:100%;border-radius:18px}#wells{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:16px 0}#wells b{border-radius:10px;text-align:center;padding:10px 0;background:var(--green);color:var(--night);font-family:monospace}#wells .miss{background:var(--sun)}#wells .hide{background:#19485c;color:#fff}section{margin-bottom:20px}a.next{display:block;margin:12px 0}.answer{color:var(--sun);margin-top:14px}button[aria-pressed=true]{background:var(--sun)}.kicker{color:var(--muted);font:14px/1.4 monospace}.links{font-size:14px;margin-top:22px;color:var(--muted)}.links a{display:inline-block;margin:4px 0;padding:8px 0}
+</style></head><body><main>
+<header><b>NEUROLITIKS<br>ADVANCED STUDIES</b><span>QUANTUM WEEK / 01</span></header>
+<div class="series">TECNOLOGÍAS CUÁNTICAS APLICADAS</div>
+<h1>Una camioneta.<br>Doce pozos.</h1><p class="name">Una clase de Edgar Valdés</p>
+<svg class="sky" viewBox="0 0 760 300" role="img" aria-label="Al caer el sol, una camioneta cruza el valle hacia un pozo.">
+<defs><linearGradient id="c" x2="0" y2="1"><stop stop-color="#554377"/><stop offset=".58" stop-color="#ff9563"/><stop offset="1" stop-color="#ffe4a1"/></linearGradient></defs>
+<rect width="760" height="300" fill="url(#c)"/><circle cx="542" cy="132" r="89" fill="#ffe2a2"/>
+<path d="M0 128L86 91 170 154 315 112 418 148 510 179 682 109 760 140V300H0" fill="#a45356"/>
+<path d="M0 120L170 175 262 145 412 211 591 168 660 173 760 119V300H0" fill="#513551"/>
+<path d="M0 172Q221 248 491 213L760 181V300H0" fill="#142838"/>
+<g fill="none" stroke="#132536" stroke-width="5"><path d="M57 111V240M205 149V240M39 128H75M191 159H219M57 128Q120 177 205 159Q350 215 480 187"/><path d="M616 238L641 127 667 238ZM627 188H655M636 160H647M611 128H674M631 123L641 111 652 123"/></g>
+<path d="M0 254H760" stroke="#ce8962" stroke-width="6"/>
+<g transform="translate(310 165)"><path d="M0 28H87L93 0H153L180 34 224 39V69H0Z" fill="#ff8750" stroke="#102334" stroke-width="5"/><path d="M101 9H146L166 31H101Z" fill="#204456"/><path d="M5 48H222" stroke="#ffde9b" stroke-width="6"/><g fill="#92afa9" stroke="#061927" stroke-width="13"><circle cx="43" cy="71" r="19"/><circle cx="176" cy="71" r="19"/></g><path fill="#ffde9b" opacity=".42" d="M222 45L381 26V83L222 55Z"/></g>
+</svg>
+<p class="kicker">CASO SIMULADO · 5 MIN DE PRÁCTICA</p>
+<p>Tienes gasolina para una visita. Un equipo que usa un gravímetro cuántico anuncia nueve aciertos en nueve pronósticos útiles. Un segundo equipo entregó doce y acertó once.</p>
+<h2>¿A quién le darías los tres pozos críticos?</h2>
+<div class="choices" id="bet"><button>Al del 9 de 9</button><button>Al del 11 de 12</button></div>
+<div id="wells" aria-label="Mapa del primer equipo"></div>
+<div aria-live="polite" id="response"></div>
+<section hidden id="next">
+<p>El gravímetro mide aceleración. Estimar el cambio del nivel del agua requiere además un modelo del subsuelo y contrastarlo con otras mediciones.</p>
+<h2>¿Dónde investigarías la repetibilidad?</h2>
+<p>En el 10 cambió el bombeo. En el 11 las lecturas discreparon tras reinstalar el aparato. En el 12 el pronóstico llegó tarde.</p>
+<div class="choices" id="trip"><button>Pozo 10</button><button>Pozo 11</button><button>Pozo 12</button></div>
+<p class="answer" aria-live="polite" id="reply"></p>
+</section>
+<section>
+<h2>Juega otro caso</h2><p>Dos servicios compiten por resolver tres encargos. El cálculo más corto dura dos segundos. ¿También será el primero en entregar?</p>
+<a class="next" href="index.html#reloj">Jugar Relevo →</a>
+<p class="links"><a href="index.html#fase">Fase</a> · <a href="index.html#rastro">Rastro</a> · <a href="https://github.com/Hadox-Research-Labs/quantum-week-play">Modificar los juegos en GitHub</a></p>
+</section>
+<details><summary>Qué estamos midiendo</summary><p>Un acierto exige que el descenso observado quede dentro del intervalo pronosticado y que la respuesta llegue a tiempo. La tasa de aciertos sobre doce encargos cambia si se excluyen los tres sin entrega útil. La cobertura de sitios críticos es una condición adicional. Estos datos inventados sirven para ensayar una decisión y no describen el rendimiento de un instrumento real.</p><p><a href="https://pubmed.ncbi.nlm.nih.gov/31523711/">Estudio de campo sobre gravimetría por interferometría atómica · Ménoret y colaboradores</a></p></details>
+<p class="kicker">HADOX GAMES × NEUROLITIKS ADVANCED STUDIES<br>Práctica libre · Sin registro ni calificación oficial</p>
+</main><script>
+function map(reveal){document.querySelector('#wells').innerHTML=Array.from({length:12},(_,i)=>'<b class="'+(!reveal?'hide':i>8?'miss':'')+'">'+String(i+1).padStart(2,'0')+(reveal?i>8?' ×':' ✓':'')+'</b>').join('')}
+map(false);
+function bind(group,fn){let b=document.querySelectorAll(group+' button');b.forEach((e,i)=>e.onclick=()=>{b.forEach(x=>x.setAttribute('aria-pressed',String(x===e)));fn(i)})}
+bind('#bet',i=>{
+ map(true);document.querySelector('#response').innerHTML='<p class="answer">'+(i?'El segundo sí llegó a los tres sitios críticos.':'El primero acertó en cada informe útil. Ahora mira los huecos.')+'</p><p>El primer equipo dejó sin respuesta útil justo los pozos 10, 11 y 12. Sus nueve aciertos cubren el <b>75 %</b> de los encargos. El segundo acertó en <b>91.7 %</b>, aunque falló en el pozo 12. Entregar y acertar son dos cosas distintas.</p>';
+ document.querySelector('#next').hidden=false;
+});
+bind('#trip',i=>document.querySelector('#reply').textContent=['El bombeo también mueve el agua. Busca el pozo donde cambió el montaje.','Al 11. Repite el montaje con una referencia estable. Fija antes el desacuerdo máximo que aceptarías. ¿Qué resultado te haría cambiar de equipo?','Aquí interesa medir la demora. Para estudiar repetibilidad, busca dónde se reinstaló el aparato.'][i])
+</script></body></html>
