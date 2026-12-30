@@ -19,6 +19,8 @@ h3{color:var(--sun);font-size:20px}
 video{display:block;width:100%;background:#001621;aspect-ratio:16/9;border-radius:13px;border:1px solid #365861}
 .author{font-size:18px;margin:8px 0 12px;color:var(--green)}
 .note{font-size:14px;padding:0;color:var(--muted)}
+.watch{display:flex;flex-wrap:wrap;gap:0 22px;margin:6px 0 12px;font-size:15px}
+.watch a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .chs,#choice{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
 .chs button,#choice button{text-align:left;padding:11px 10px;border:1px solid #46727b;background:var(--panel);color:var(--paper);line-height:1.25;font:600 15px system-ui}
 .chs button[aria-current=true],#choice button[aria-pressed=true]{background:var(--green);color:var(--night)}
@@ -38,6 +40,11 @@ details p{max-width:64ch;line-height:1.6}
 <video aria-label="Una camioneta, doce pozos. Clase visual con texto en pantalla." id="film" playsinline controls preload="none" poster="valle.jpg" src="valle.mp4"></video>
 <p class="author">Una clase de Edgar Valdés</p>
 <p class="note">5 min · Caso simulado · Edición visual con texto en pantalla, música y efectos, sin locución.</p>
+<div class="watch" role="navigation" aria-label="Curso en YouTube">
+<a href="https://www.youtube.com/watch?v=tbA1CojIHuE&amp;list=PLMNqS-mVQdIU">Ver en YouTube</a>
+<a href="https://www.youtube.com/playlist?list=PLMNqS-mVQdIU">Lista del curso</a>
+<a href="https://www.youtube.com/shorts/u7GD2giN2Fg">Avance de los juegos · 32 s</a>
+</div>
 <div class="chs" role="group" aria-label="Reproducir desde el capítulo">
 <button data-start="0" aria-current="true"><b>00:00</b>La apuesta</button>
 <button data-start="68.21"><b>01:08</b>El sensor</button>
@@ -86,7 +93,7 @@ details p{max-width:64ch;line-height:1.6}
 <details><summary>Ver el cálculo y sus límites</summary>
 <p>Con una detección por ensayo, el modelo da P(D0) = (1 + V cos φ) / 2. V es el contraste y φ la fase. A 180° el coseno vale −1. Con V = 0.8 se obtiene P(D0) = 0.1 y P(D1) = 0.9. Las medias son 40 y 360. Con V = 0 se mantienen en 200 y 200.</p>
 <p>Un lote concreto puede apartarse de esas medias. El contraste por sí solo tampoco demuestra que la fuente produzca fotones individuales. El ejemplo de luz y el gravímetro de átomos representan aparatos distintos.</p>
-<p><a href="https://pubmed.ncbi.nlm.nih.gov/31523711/">Leer el estudio de campo de Ménoret y colaboradores</a> sobre gravimetría con átomos fríos. Los datos del valle son ficticios.</p>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/31523711/">Leer el estudio de campo de Xuejian Wu y colaboradores</a> sobre gravimetría con átomos fríos. Los datos del valle son ficticios.</p>
 </details>
 <p class="end">Hadox Research Labs · <a href="valle.mp4">Abrir el video Full HD</a> · <a href="../index.html">Tres juegos de Hadox Games</a><br>La licencia MIT de los juegos excluye la obra audiovisual, su portada y el guion.</p>
 </main>
