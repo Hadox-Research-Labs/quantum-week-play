@@ -41,3 +41,14 @@ footer{border-top:1px solid var(--line);padding-top:24px}
 [hidden]{display:none!important}
 @media(max-width:930px){.hero,.chapter{display:block}.hero{padding:28px 0 24px}.hero>div+div,.chapter>div+div{margin-top:24px}h1{font-size:clamp(42px,8vw,62px)}.step,.module{grid-template-columns:86px 1fr}.step>a,.module>a,.module>span{grid-column:2;text-align:left;justify-self:start}.step>a{padding:5px 0}.step .start{padding:13px 16px}}
 @media(max-width:560px){main{padding:0 5vw 32px}header,nav,.row{gap:9px}header{padding:16px 0}nav a{font-size:13px}.logo{font-size:12px}.logo span{font-size:9px}.name{font-size:19px}.desc,body{font-size:16px}.kicker,.time{font-size:12px}.step{display:block}.step h3{margin-top:6px}.step>a{display:inline-block;margin-top:10px}.module{grid-template-columns:34px 1fr;gap:5px}.step h3,.module h3{font-size:19px}.hero>div+div{margin-top:18px}section{padding:28px 0}h1{margin:10px 0}.small,.row{font-size:14px}.actions{gap:12px;margin-top:14px}.chapter button[data-time]{padding:13px 4px}footer{gap:12px}.note{padding:16px}.start{padding:14px 16px}}
+.agenda{padding:18px;background:#103447;border-radius:14px;margin:20px 0}
+.agenda label{font-weight:650}
+.agenda input{display:block;margin:12px 0;border:1px solid var(--muted);max-width:100%;color:var(--paper);background:var(--bg);border-radius:8px;padding:10px;font:16px system-ui}
+#avance{font-size:16px;margin-bottom:0}
+.fecha,.marcar{display:block;font:15px/1.45 system-ui;text-transform:none;letter-spacing:0}
+.fecha{color:var(--gold);margin-top:4px}
+.marcar{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}
+.marcar input{width:20px;height:20px;margin:0;accent-color:var(--mint)}
+.step:has(input:checked) .marcar{color:var(--paper)}
+.step:has(input:checked) .marcar:after{content:"✓";color:var(--mint)}
+@media(max-width:560px){.step .time{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.marcar{margin-left:auto}.fecha{flex-basis:100%;order:3}}

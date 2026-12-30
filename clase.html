@@ -8,6 +8,11 @@
 main{max-width:840px}header{margin-bottom:24px}header b{letter-spacing:.04em}header span{font-size:11px}h1{font-family:Georgia,serif;font-size:clamp(40px,8vw,74px);font-weight:500;letter-spacing:-.045em}h2{font-size:25px;line-height:1.13;margin-top:26px;letter-spacing:-.03em}a{color:var(--green)}.name{font-size:19px;color:var(--sun);margin:14px 0 20px}.sky{display:block;width:100%;border-radius:18px}#wells{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:16px 0}#wells b{border-radius:10px;text-align:center;padding:10px 0;background:var(--green);color:var(--night);font-family:monospace}#wells .miss{background:var(--sun)}#wells .hide{background:#19485c;color:#fff}section{margin-bottom:20px}a.next{display:block;margin:12px 0}.answer{color:var(--sun);margin-top:14px}button[aria-pressed=true]{background:var(--sun)}.kicker{color:var(--muted);font:14px/1.4 monospace}.links{font-size:14px;margin-top:22px;color:var(--muted)}.links a{display:inline-block;margin:4px 0;padding:8px 0}
 
 header{flex-wrap:wrap}section{padding-top:20px;border-top:1px solid #426274;margin-top:32px}fieldset{margin:20px 0;padding:0;border:0;min-width:0}legend{color:var(--paper);font-weight:700;line-height:1.4;margin-bottom:8px}label{cursor:pointer;display:flex;gap:9px;align-items:baseline;border-radius:8px;color:#d5e8e8;padding:10px;background:#103447;margin:4px 0}label:has(input:checked){outline:2px solid var(--green)}input{accent-color:var(--green);flex-shrink:0}summary{font-size:17px;color:var(--green)}#score{color:var(--sun);font-weight:bold}#wells b{font-size:15px}button{flex:initial}.choices button{flex:1;min-width:0}p{line-height:1.55}.feedback{margin-top:10px;color:var(--sun)}.feedback:empty{display:none}.correct{color:var(--green)}@media(max-width:500px){#wells{grid-template-columns:repeat(4,1fr)}.choices button{padding:12px 4px}h2{font-size:23px}}
+#dictamen label{background:none;padding:10px 0;font-weight:700}
+#decision{width:100%;resize:vertical;padding:12px;background:var(--panel);border:1px solid var(--muted);border-radius:10px;font:16px/1.5 system-ui;color:var(--paper)}
+#decision:focus-visible{outline:2px solid var(--green)}
+#privacidad,#estado{font:15px/1.45 system-ui;color:var(--muted)}
+#guardar{margin:6px 0}
 </style></head><body><main>
 <header><b>NEUROLITIKS<br>ADVANCED STUDIES</b><a href="index.html#mapa">Mapa del curso</a></header>
 <div class="series">CURSO DE TECNOLOGÍAS CUÁNTICAS APLICADAS · MÓDULO 1 DE 8</div>
@@ -47,7 +52,14 @@ header{flex-wrap:wrap}section{padding-top:20px;border-top:1px solid #426274;marg
 <details><summary>Ver cálculo y solución</summary><p>El promedio es (2 − 2 − 4) / 3 ≈ −1.33. Las distancias a cero son 2, 2 y 4. La tercera rebasa 3. Revisa la altura, la nivelación y la referencia. Guarda la lectura y repite. Un promedio cercano a cero puede esconder un error grande.</p></details>
 </section>
 <section><div class="kicker">03 / DICTAMEN · 10 MIN</div><h2>¿A quién le das las llaves?</h2>
-<p>Escribe tres frases en tu libreta. En la primera indica qué estima el instrumento. En la segunda explica qué hace falta para estimar el descenso. En la tercera elige un servicio para los sitios críticos y justifica tu decisión con dos cifras. Añade qué dato cambiaría tu respuesta.</p>
+<p>Escribe tres frases aquí o en tu libreta. En la primera indica qué estima el instrumento. En la segunda explica qué hace falta para estimar el descenso. En la tercera elige un servicio para los sitios críticos y justifica tu decisión con dos cifras. Añade qué dato cambiaría tu respuesta.</p>
+<div id="dictamen">
+<label for="decision">Mi dictamen sobre los doce pozos</label>
+<textarea id="decision" rows="7" maxlength="4000" aria-describedby="privacidad"></textarea>
+<p class="kicker" id="privacidad">Tu texto se queda en esta página. Descarga una copia antes de salir para retomarlo en el módulo 8.</p>
+<button id="guardar" type="button">Descargar mi dictamen · TXT</button>
+<p id="estado" role="status"></p>
+</div>
 <details><summary>Compara tu dictamen con un ejemplo</summary><p>«Ambos gravímetros estiman aceleración local. Para pronosticar el nivel del agua necesito un modelo del subsuelo, datos de bombeo y una medición independiente para verificarlo. Elegiría a B hoy porque acertó a tiempo en dos de los tres sitios críticos y C en ninguno».</p><p>«Reconsideraría a C si en una nueva prueba con los mismos plazos y sitios críticos iguala o supera a B y la reinstalación cumple la tolerancia».</p><p>Comprueba que separaste instrumento y servicio. Los doce casos inventados no permiten generalizar a todos los gravímetros.</p></details>
 <a class="next" href="#prueba">Siguiente · Prueba de salida ↓</a></section>
 <section id="prueba"><div class="kicker">CIERRE DEL MÓDULO 1 · 15 MIN</div><h2>¿Puedes explicarlo en otro valle?</h2>
@@ -56,6 +68,7 @@ header{flex-wrap:wrap}section{padding-top:20px;border-top:1px solid #426274;marg
 <p id="score" role="status" tabindex="-1"></p>
 </section>
 <section><div class="kicker">SIGUIENTE · MÓDULO 2</div><h2>Dos detectores, un empate</h2><p>Guarda tu dictamen y anota una predicción. Dos detectores marcan 200 y 200. ¿Qué cambiarías para saber si hay interferencia? En el segundo módulo compararás dos modelos que producen ese empate.</p><p>El módulo 2 está en producción. Mientras tanto, revisa <a href="cine/index.html#cap3">fase e interferencia</a> o vuelve a la ruta del curso.</p>
+<p><a href="#dictamen">Revisar mi dictamen</a> · <a href="index.html#semana">Marcar mis pasos en la agenda</a></p>
 <a class="next" href="index.html#mapa">Volver al mapa del curso →</a>
 <p class="kicker">TECNOLOGÍAS CUÁNTICAS APLICADAS · EDGAR VALDÉS<br>NEUROLITIKS ADVANCED STUDIES</p></section>
 </main><script>
@@ -89,4 +102,4 @@ form.onsubmit=e=>{
  });
  score.textContent=n+' de 5 aciertos. '+(n===5?'Vuelve a tu dictamen. ¿Qué evidencia cambiaría tu decisión?':'Sube para revisar cada explicación. Vuelve a intentar las preguntas después del repaso.');score.focus();
 };
-</script></body></html>
+</script><script src="libreta.js"></script></body></html>

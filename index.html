@@ -3,7 +3,7 @@
 <title>Curso de Tecnologías cuánticas aplicadas con Edgar Valdés · Neurolitiks Advanced Studies</title>
 <meta name="description" content="Curso en línea a tu ritmo. Aprende qué mide un sensor cuántico, resuelve un caso sobre agua y comprueba tu decisión. Módulo 1 abierto."><meta property="og:title" content="Curso de Tecnologías cuánticas aplicadas con Edgar Valdés"><meta property="og:description" content="Curso en línea a tu ritmo. Aprende qué mide un sensor cuántico, resuelve un caso sobre agua y comprueba tu decisión. Módulo 1 abierto.">
 <meta property="og:image" content="https://hadox-research-labs.github.io/quantum-week-play/cine/inicio.jpg">
-<link rel="stylesheet" href="curso.css"></head><body><main><header><a class="logo" href="index.html">Neurolitiks<span>Advanced Studies</span></a><nav aria-label="Curso"><a href="index.html#mapa">Mapa del curso</a><a href="clase.html">Práctica 1</a></nav></header>
+<link rel="stylesheet" href="curso.css?v=3"></head><body><main><header><a class="logo" href="index.html">Neurolitiks<span>Advanced Studies</span></a><nav aria-label="Curso"><a href="index.html#mapa">Mapa del curso</a><a href="clase.html">Práctica 1</a></nav></header>
 <div class="hero">
 <div><div class="kicker">Curso en línea &nbsp; / &nbsp; A tu ritmo</div>
 <h1>Tecnologías cuánticas <em>aplicadas</em></h1>
@@ -11,6 +11,7 @@
 <p class="desc">Un equipo promete acertar el 100 % de las veces con un sensor cuántico. ¿Le confiarías el agua de doce pozos? Aprende a distinguir qué mide un aparato, qué supone un modelo y qué decisión justifican los datos.</p>
 <div class="actions"><button id="play" type="button">▶ Ver bienvenida · 1:57</button><a href="#semana">Cómo empezar</a></div>
 <p class="small">Módulo 1 abierto desde el 30 de diciembre de 2026.<br>Gratis, sin registro ni horario fijo. Narración sintética.</p>
+<p id="continuar" class="small" hidden></p>
 <p id="old" hidden></p></div>
 <div id="bienvenida"><video id="video" data-id="inicio" controls playsinline preload="none" poster="cine/inicio.jpg" src="cine/inicio.mp4" aria-label="Bienvenida al curso de Tecnologías cuánticas aplicadas">Tu navegador no reproduce el video.</video>
 <div class="row"><a target="_blank" rel="noopener" href="cine/inicio.mp4">Abrir video en otra pestaña</a><a href="#texto">Leer transcripción</a></div>
@@ -28,9 +29,14 @@
 <section id="semana"><div class="kicker">Semana 1 &nbsp; / &nbsp; Una hora en total</div>
 <h2>Tu primera misión</h2>
 <p>Si estudias, enseñas o tienes que evaluar una tecnología, empieza aquí. Partimos desde cero. Necesitas un navegador, papel y lápiz. Puedes hacer los tres pasos hoy o repartirlos en tres días.</p>
-<div class="step"><div class="time">Día 1 · 20 min</div><div><h3>01 &nbsp; Observa la caída</h3><p>Ve la <a href="#bienvenida">bienvenida</a> y la clase. Dibuja los doce pozos y escribe a quién le darías las llaves antes de abrir los informes.</p></div><a class="start" href="cine/index.html">Clase 1 · 17:18 →</a></div>
-<div class="step"><div class="time">Día 2 · 25 min</div><div><h3>02 &nbsp; Decide a dónde ir</h3><p>Abre el mapa de pozos, compara dos equipos y justifica tu elección con un caso nuevo. Contrasta tu dictamen con la solución.</p></div><a href="clase.html">Hacer la práctica →</a></div>
-<div class="step"><div class="time">Día 3 · 15 min</div><div><h3>03 &nbsp; Comprueba tu criterio</h3><p>Responde cinco preguntas, revisa las explicaciones y corrige tu dictamen. La autoevaluación es formativa y no emite credenciales.</p></div><a href="clase.html#prueba">Ir a la prueba →</a></div>
+<div class="agenda">
+<label for="inicio-personal">Si prefieres tres días, elige cuándo empezar</label>
+<input id="inicio-personal" type="date" min="2026-12-30" max="2099-12-29">
+<p class="small" id="memoria">La fecha es opcional. Tu agenda y las marcas se guardan solo en este navegador.</p>
+<p id="avance" role="status"></p></div>
+<div class="step"><div class="time">Día 1 · 20 min<small class="fecha"></small><label class="marcar"><input type="checkbox" data-paso="1" aria-label="Paso 1 terminado"> Hecho</label></div><div><h3>01 &nbsp; Observa la caída</h3><p>Ve la <a href="#bienvenida">bienvenida</a> y la clase. Dibuja los doce pozos y escribe a quién le darías las llaves antes de abrir los informes.</p></div><a class="start" href="cine/index.html">Clase 1 · 17:18 →</a></div>
+<div class="step"><div class="time">Día 2 · 25 min<small class="fecha"></small><label class="marcar"><input type="checkbox" data-paso="2" aria-label="Paso 2 terminado"> Hecho</label></div><div><h3>02 &nbsp; Decide a dónde ir</h3><p>Abre el mapa de pozos, compara dos equipos y justifica tu elección con un caso nuevo. Contrasta tu dictamen con la solución.</p></div><a href="clase.html">Hacer la práctica →</a></div>
+<div class="step"><div class="time">Día 3 · 15 min<small class="fecha"></small><label class="marcar"><input type="checkbox" data-paso="3" aria-label="Paso 3 terminado"> Hecho</label></div><div><h3>03 &nbsp; Comprueba tu criterio</h3><p>Responde cinco preguntas, revisa las explicaciones y corrige tu dictamen. La autoevaluación es formativa y no emite credenciales.</p></div><a href="clase.html#prueba">Ir a la prueba →</a></div>
 </section>
 <section id="mapa"><div class="kicker">Mapa del curso &nbsp; / &nbsp; 8 módulos</div><h2>Del sensor al dictamen</h2>
 <p>Te proponemos una hora de estudio por semana, un módulo a la vez. Los números indican el orden de estudio. El primer módulo está disponible. Los demás están en producción y aún no tienen fecha de estreno.</p><div class="module" id="modulo1"><div class="num">01</div><div><h3>Sensores cuánticos y agua</h3><p>¿Cómo se pasa de una nube de átomos a un pronóstico sobre un pozo? Elige un servicio y propone una prueba de campo.</p></div><a href="#semana">Abierto · Empezar ↑</a></div>
@@ -43,4 +49,4 @@
 <div class="module" id="modulo8"><div class="num">08</div><div><h3>El dictamen final</h3><p>Vuelve al valle. Defiende una compra, una nueva prueba o un descarte. Especifica qué dato te haría cambiar de opinión.</p></div><span>En producción</span></div>
 </section><section><div class="kicker">Hadox Games &nbsp; / &nbsp; Laboratorio opcional</div><h2>Prueba otra idea</h2><p>¿Ya hiciste la primera práctica? Anticipa los módulos 3, 4 y 5 con tres simulaciones breves. Puedes jugar las veces que quieras o <a href="https://github.com/Hadox-Research-Labs/quantum-week-play">modificar el código de los juegos</a>.</p>
 <div class="actions"><a href="lab.html#fase">Fase · Ajusta la luz</a><a href="lab.html#rastro">Rastro · Investiga la pérdida</a><a href="lab.html#reloj">Relevo · Compara tiempos</a></div></section><footer><span>Tecnologías cuánticas aplicadas · Edgar Valdés<br>Neurolitiks Advanced Studies</span><a href="index.html">Volver al inicio ↑</a></footer>
-</main><script src="curso.js"></script></body></html>
+</main><script src="curso.js"></script><script src="agenda.js"></script></body></html>

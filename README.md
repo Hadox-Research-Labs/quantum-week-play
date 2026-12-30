@@ -6,6 +6,8 @@
 
 El primer módulo está abierto, sin registro ni horario fijo. Dedica 20 minutos a la bienvenida y a la [clase 1 sobre gravimetría](https://hadox-research-labs.github.io/quantum-week-play/cine/), 25 a la [práctica de los doce pozos](https://hadox-research-labs.github.io/quantum-week-play/clase.html) y 15 a la [prueba de salida](https://hadox-research-labs.github.io/quantum-week-play/clase.html#prueba). Los módulos 2 a 8 están en producción.
 
+En la [agenda personal](https://hadox-research-labs.github.io/quantum-week-play/#semana) puedes elegir una fecha de inicio y marcar tus tres pasos. El navegador conserva la agenda en este dispositivo. En la [libreta de la práctica](https://hadox-research-labs.github.io/quantum-week-play/clase.html#dictamen) puedes descargar tu dictamen para compararlo con la decisión del último módulo. El texto no se envía al servidor.
+
 ## Laboratorio opcional · Turno de noche de Hadox Games
 
 | Partida | Qué haces | Qué puedes cambiar |
