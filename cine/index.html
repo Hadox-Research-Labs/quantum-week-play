@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Una camioneta, doce pozos | Una clase de Edgar Valdés</title>
+<meta name="description" content="Una clase visual de cinco minutos sobre sensores cuánticos. Sigue el mapa, elige adónde irías y haz una predicción con luz.">
+<meta property="og:image" content="https://hadox-research-labs.github.io/quantum-week-play/cine/valle.jpg">
+<meta property="og:title" content="Una camioneta, doce pozos · Edgar Valdés">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../estilo.css">
+<style>
+main{width:min(100%,980px);padding:clamp(12px,3vw,38px) clamp(14px,4vw,38px) 44px}
+header{margin-bottom:20px;line-height:1.2;letter-spacing:.04em}
+header span{font-size:12px;text-align:right}
+a{color:var(--green);text-underline-offset:4px}
+h1{font:normal clamp(32px,5vw,56px)/1.04 Georgia,serif;letter-spacing:-.035em;margin:7px 0 16px}
+h2{font:normal clamp(26px,4vw,37px)/1.13 Georgia,serif;margin:26px 0 13px}
+h3{color:var(--sun);font-size:20px}
+video{display:block;width:100%;background:#001621;aspect-ratio:16/9;border-radius:13px;border:1px solid #365861}
+.author{font-size:18px;margin:8px 0 12px;color:var(--green)}
+.note{font-size:14px;padding:0;color:var(--muted)}
+.chs,#choice{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+.chs button,#choice button{text-align:left;padding:11px 10px;border:1px solid #46727b;background:var(--panel);color:var(--paper);line-height:1.25;font:600 15px system-ui}
+.chs button[aria-current=true],#choice button[aria-pressed=true]{background:var(--green);color:var(--night)}
+.chs b{display:block;font:600 12px monospace;margin-bottom:4px}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+details{margin:12px 0 8px;max-width:none;border-top:1px solid #46727b;border-bottom:1px solid #46727b;padding:0 0 4px}
+summary{padding:14px 0;cursor:pointer;color:var(--green);font-size:17px}
+details p{max-width:64ch;line-height:1.6}
+#answer{color:var(--sun)}
+#answer:empty{display:none}
+.end{color:var(--muted);font-size:13px;margin-top:32px}
+@media(min-width:640px){.chs{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head><body><main>
+<header><b>NEUROLITIKS<br>ADVANCED STUDIES</b><span>QUANTUM WEEK<br>CLASE 01</span></header>
+<div class="series">TECNOLOGÍAS CUÁNTICAS APLICADAS</div>
+<h1>Una camioneta, doce pozos</h1>
+<video aria-label="Una camioneta, doce pozos. Clase visual con texto en pantalla." id="film" playsinline controls preload="none" poster="valle.jpg" src="valle.mp4"></video>
+<p class="author">Una clase de Edgar Valdés</p>
+<p class="note">5 min · Caso simulado · Edición visual con texto en pantalla, música y efectos, sin locución.</p>
+<div class="chs" role="group" aria-label="Reproducir desde el capítulo">
+<button data-start="0" aria-current="true"><b>00:00</b>La apuesta</button>
+<button data-start="68.21"><b>01:08</b>El sensor</button>
+<button data-start="147.17"><b>02:27</b>El veredicto</button>
+<button data-start="249.05"><b>04:09</b>Tu primer reto</button>
+</div>
+<p><a href="../clase.html">Decidir a qué pozo ir →</a></p>
+<details id="texto"><summary>Leer la clase a mi ritmo</summary>
+<h3>La apuesta</h3>
+<p>Te presto una camioneta. Tiene gasolina para visitar un solo pozo. En el valle hay doce. Y en tres de ellos urge saber cuánto va a bajar el agua.</p>
+<p>Tú diriges la brigada. Antes de salir, recibes un mensaje del equipo que trajo el sensor cuántico. Dice así.</p>
+<p>Nueve pronósticos. Nueve aciertos. Cien por ciento de efectividad. ¿Les confiarías los pozos más importantes del valle? Guarda tu respuesta.</p>
+<p>Bienvenido a Quantum Week. Soy tu guía en este curso de tecnologías cuánticas de Edgar Valdés. Vamos a investigar ese cien por ciento.</p>
+<p>El valle es imaginario. Los datos son simulados. La pregunta sí te la puedes llevar al trabajo. ¿Qué tendría que medir una máquina para hacerte cambiar de decisión?</p>
+<p>Tres equipos reciben los mismos datos de lluvia, bombeo y geología. Usan el mismo modelo. El primero trabaja con esa información. Los otros dos agregan una medición de gravedad.</p>
+<h3>El sensor</h3>
+<p>Uno deja caer un pequeño reflector dentro de una cámara de vacío. Un láser sigue la caída. El otro hace algo bastante peculiar. Deja caer átomos.</p>
+<p>Aquí tienes un gravímetro de átomos fríos. Dentro de la cámara, los láseres enfrían una nube de átomos. Así reducen la dispersión de sus velocidades.</p>
+<p>Ahora viene lo extraño. Un pulso de luz prepara dos caminos posibles para la onda de cada átomo. Otro pulso los redirige. El último vuelve a reunirlos.</p>
+<p>Cuando las ondas se encuentran, importa cómo llegan sus crestas. Pueden reforzarse o cancelarse en una salida. A ese efecto lo llamamos interferencia.</p>
+<p>La aceleración respecto a la referencia del láser afecta la diferencia de fase. Al contar cuántos átomos terminan en cada estado y repetir la medición, podemos estimar la gravedad.</p>
+<p>¿Y dónde quedó el agua? Bajo tus pies. Si cambia la cantidad de agua almacenada, cambia la distribución de masa. Y eso modifica un poquito la gravedad local.</p>
+<p>También cuentan la roca y la altura del instrumento. Para pasar de una señal de gravedad al nivel de un pozo, necesitas más información del terreno y un modelo.</p>
+<h3>El veredicto</h3>
+<p>Abramos la libreta. Para el primer pozo, el equipo cuántico pronosticó un descenso de entre treinta y cinco y cuarenta y cinco centímetros. ¿Qué dirías si bajó cuarenta y dos?</p>
+<p>Acierto. El valor que habíamos reservado para la prueba cayó dentro del intervalo. En los ocho pozos siguientes ocurrió lo mismo. Hasta aquí, todo perfecto.</p>
+<p>Pero espera. Cuenta los pozos del mapa. ¿Cuáles faltan? Justo los tres críticos. En el diez cambió el bombeo. En el once, al reinstalar el instrumento, quedaron fuera de tolerancia.</p>
+<p>Y en el doce, el pronóstico llegó tarde. Nueve aciertos entre nueve entregas útiles, sí. Entre los doce sitios que encargaste, ¿cuántos tienen un acierto a tiempo?</p>
+<p>Nueve de doce. Setenta y cinco por ciento. El equipo del reflector entregó los doce pronósticos y acertó once. Incluso podemos mirar en qué se equivocó.</p>
+<p>En el último pozo esperaba un descenso de dieciséis a veintiséis centímetros. Bajó quince. Falló por un centímetro. ¿Ves por qué conviene abrir la libreta?</p>
+<p>Volvamos a tu camioneta. Si quieres comprobar si el sensor da resultados consistentes al volver a montarlo, ¿a qué pozo irías? Elige uno.</p>
+<p>Yo iría al once. Repetiría el montaje varias veces y compararía cada lectura con una referencia estable. Antes de arrancar, dejaría por escrito cuánto desacuerdo aceptaría.</p>
+<h3>Tu primer reto</h3>
+<p>Te toca hacer una prueba. Esta vez con luz. En el simulador del curso hay dos caminos, una perilla que cambia la fase y dos detectores.</p>
+<p>A noventa grados registramos cuatrocientos fotones. Doscientos en cada salida. Podría haber interferencia. También podría ser un reparto que siempre da mitad y mitad en promedio.</p>
+<p>Gira la perilla hasta cero. En nuestro modelo con interferencia esperamos trescientos sesenta de un lado y cuarenta del otro. Sin contraste seguimos esperando doscientos y doscientos.</p>
+<p>Ahora predice qué pasará a ciento ochenta grados. Anota tus dos apuestas y abre el simulador. Al terminar, tendrás que defender tu respuesta con datos. Nos vemos en el laboratorio.</p>
+</details>
+<h2>¿Y si giramos hasta 180°?</h2>
+<p>El modelo con interferencia predice un promedio de 360 clics en D0 y 40 en D1 a 0°. A 90° empatan. ¿Qué reparto esperas a 180° en 400 intentos ideales?</p>
+<div id="choice" role="group" aria-label="Predicción para D0 y D1">
+<button>200 y 200</button><button>40 y 360</button>
+</div>
+<p id="answer" role="status"></p>
+<p><a href="../index.html#fase">Ajustar la luz en Fase →</a></p>
+<details><summary>Ver el cálculo y sus límites</summary>
+<p>Con una detección por ensayo, el modelo da P(D0) = (1 + V cos φ) / 2. V es el contraste y φ la fase. A 180° el coseno vale −1. Con V = 0.8 se obtiene P(D0) = 0.1 y P(D1) = 0.9. Las medias son 40 y 360. Con V = 0 se mantienen en 200 y 200.</p>
+<p>Un lote concreto puede apartarse de esas medias. El contraste por sí solo tampoco demuestra que la fuente produzca fotones individuales. El ejemplo de luz y el gravímetro de átomos representan aparatos distintos.</p>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/31523711/">Leer el estudio de campo de Ménoret y colaboradores</a> sobre gravimetría con átomos fríos. Los datos del valle son ficticios.</p>
+</details>
+<p class="end">Hadox Research Labs · <a href="valle.mp4">Abrir el video Full HD</a> · <a href="../index.html">Tres juegos de Hadox Games</a><br>La licencia MIT de los juegos excluye la obra audiovisual, su portada y el guion.</p>
+</main>
+<script>
+const film=document.querySelector('#film'),chapters=[...document.querySelectorAll('.chs button')];
+chapters.forEach(b=>b.onclick=async()=>{
+  film.currentTime=Number(b.dataset.start);
+  try {await film.play()} catch {film.focus()}
+});
+film.addEventListener('timeupdate',()=>{
+  const active=chapters.filter(b=>Number(b.dataset.start)<=film.currentTime).pop();
+  chapters.forEach(b=>b.setAttribute('aria-current',String(b===active)));
+});
+const opts=[...document.querySelectorAll('#choice button')];
+opts.forEach((b,i)=>b.onclick=()=>{
+ opts.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ document.querySelector('#answer').textContent=i?'Se invierten. Con ese contraste, la probabilidad de D0 cae a 0.1 y esperamos 40 clics. ¿Qué cambiaría si la luz perdiera el contraste?':'Esa predicción encaja con un modelo sin contraste. Con interferencia, media vuelta intercambia el máximo y el mínimo. Inténtalo otra vez.';
+});
+</script></body></html>

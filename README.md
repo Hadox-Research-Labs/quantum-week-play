@@ -3,7 +3,7 @@
 **Hadox Games × Neurolitiks Advanced Studies**  
 Tecnologías cuánticas aplicadas · Una clase de Edgar Valdés
 
-[Entra al valle de los doce pozos](https://hadox-research-labs.github.io/quantum-week-play/clase.html) y decide dónde llevarías el instrumento. O empieza con un reto de hoy.
+[Entra al valle de los doce pozos](https://hadox-research-labs.github.io/quantum-week-play/clase.html) y decide dónde llevarías el instrumento. También puedes [ver la clase visual de cinco minutos](https://hadox-research-labs.github.io/quantum-week-play/cine/) y comprobar tu predicción sobre los dos detectores.
 
 | Partida | Qué haces | Qué puedes cambiar |
 |---|---|---|
@@ -21,4 +21,4 @@ Prueba este cambio en `motor.js`. En la primera opción cuántica reemplaza `[6,
 
 Antes de mover la primera ficha, anota tu predicción. Al terminar, explica qué dato te llevó a mantenerla o corregirla. En Fase trabajamos con medias de 400 ensayos. En Rastro cada intervención parte de la condición inicial. En Relevo los servicios trabajan en paralelo, con lotes en serie dentro de cada servicio. Las comparaciones de tiempo son ficticias. En la clase del valle la cobertura y el acierto responden preguntas diferentes. El [estudio de Ménoret y colaboradores](https://pubmed.ncbi.nlm.nih.gov/31523711/) muestra un ejemplo real de gravimetría de campo.
 
-El código original y su documentación se distribuyen bajo la [licencia MIT](LICENSE) de Hadox Research Labs. Las marcas, los videos del curso, los exámenes y las credenciales quedan fuera de esta licencia. Las partidas son de práctica libre y no otorgan acreditaciones.
+El código original y su documentación se distribuyen bajo la [licencia MIT](LICENSE) de Hadox Research Labs. Las marcas, las [obras audiovisuales, portadas y guiones de la clase](https://github.com/Hadox-Research-Labs/quantum-week-play/blob/main/cine/DERECHOS.md), los exámenes y las credenciales quedan fuera de esta licencia. Para modificar solo los juegos basta con los archivos de la raíz. El directorio cine es opcional. Las partidas son de práctica libre y no otorgan acreditaciones.
