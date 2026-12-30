@@ -1,17 +1,18 @@
 <!doctype html>
 <html lang="es-MX"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Una camioneta, doce pozos · Una clase de Edgar Valdés</title>
-<meta name="description" content="¿A qué pozo llevarías el instrumento? Haz una apuesta y revisa el mapa. Una clase interactiva de tecnologías cuánticas de Edgar Valdés.">
+<title>Práctica 1 · Tecnologías cuánticas aplicadas con Edgar Valdés</title>
+<meta name="description" content="Elige un pozo, prueba el montaje de un gravímetro y contrasta tu decisión con una solución. Módulo 1 del curso de Neurolitiks Advanced Studies.">
 <link rel="stylesheet" href="estilo.css">
 <style>
 main{max-width:840px}header{margin-bottom:24px}header b{letter-spacing:.04em}header span{font-size:11px}h1{font-family:Georgia,serif;font-size:clamp(40px,8vw,74px);font-weight:500;letter-spacing:-.045em}h2{font-size:25px;line-height:1.13;margin-top:26px;letter-spacing:-.03em}a{color:var(--green)}.name{font-size:19px;color:var(--sun);margin:14px 0 20px}.sky{display:block;width:100%;border-radius:18px}#wells{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:16px 0}#wells b{border-radius:10px;text-align:center;padding:10px 0;background:var(--green);color:var(--night);font-family:monospace}#wells .miss{background:var(--sun)}#wells .hide{background:#19485c;color:#fff}section{margin-bottom:20px}a.next{display:block;margin:12px 0}.answer{color:var(--sun);margin-top:14px}button[aria-pressed=true]{background:var(--sun)}.kicker{color:var(--muted);font:14px/1.4 monospace}.links{font-size:14px;margin-top:22px;color:var(--muted)}.links a{display:inline-block;margin:4px 0;padding:8px 0}
+
+header{flex-wrap:wrap}section{padding-top:20px;border-top:1px solid #426274;margin-top:32px}fieldset{margin:20px 0;padding:0;border:0;min-width:0}legend{color:var(--paper);font-weight:700;line-height:1.4;margin-bottom:8px}label{cursor:pointer;display:flex;gap:9px;align-items:baseline;border-radius:8px;color:#d5e8e8;padding:10px;background:#103447;margin:4px 0}label:has(input:checked){outline:2px solid var(--green)}input{accent-color:var(--green);flex-shrink:0}summary{font-size:17px;color:var(--green)}#score{color:var(--sun);font-weight:bold}#wells b{font-size:15px}button{flex:initial}.choices button{flex:1;min-width:0}p{line-height:1.55}.feedback{margin-top:10px;color:var(--sun)}.feedback:empty{display:none}.correct{color:var(--green)}@media(max-width:500px){#wells{grid-template-columns:repeat(4,1fr)}.choices button{padding:12px 4px}h2{font-size:23px}}
 </style></head><body><main>
-<header><b>NEUROLITIKS<br>ADVANCED STUDIES</b><span>QUANTUM WEEK / 01</span></header>
-<div class="series">TECNOLOGÍAS CUÁNTICAS APLICADAS</div>
-<h1>Una camioneta.<br>Doce pozos.</h1><p class="name">Una clase de Edgar Valdés</p>
-<p style="margin-bottom:20px"><a href="https://hadox-research-labs.github.io/quantum-week-play/cine/" style="font-weight:650;text-underline-offset:4px">▶ Ver la clase visual de 5 minutos</a><br>
-<a class="lesson" href="https://www.youtube.com/playlist?list=PLMNqS-mVQdIU">Lista en YouTube · Tecnologías cuánticas aplicadas con Edgar Valdés</a></p>
+<header><b>NEUROLITIKS<br>ADVANCED STUDIES</b><a href="index.html#mapa">Mapa del curso</a></header>
+<div class="series">CURSO DE TECNOLOGÍAS CUÁNTICAS APLICADAS · MÓDULO 1 DE 8</div>
+<h1>Una camioneta.<br>Doce pozos.</h1><p class="name">Edgar Valdés · Práctica 1 · 25 min</p>
+<p>¿Llegas por primera vez? <a href="index.html#bienvenida">Empieza por la bienvenida</a> y <a href="cine/index.html">ve la clase 1 de 17:18</a>. Aquí vas a tomar una decisión con datos simulados. Al final encontrarás la <a href="#prueba">prueba de salida</a>.</p>
 <svg class="sky" viewBox="0 0 760 300" role="img" aria-label="Al caer el sol, una camioneta cruza el valle hacia un pozo.">
 <defs><linearGradient id="c" x2="0" y2="1"><stop stop-color="#554377"/><stop offset=".58" stop-color="#ff9563"/><stop offset="1" stop-color="#ffe4a1"/></linearGradient></defs>
 <rect width="760" height="300" fill="url(#c)"/><circle cx="542" cy="132" r="89" fill="#ffe2a2"/>
@@ -22,10 +23,10 @@ main{max-width:840px}header{margin-bottom:24px}header b{letter-spacing:.04em}hea
 <path d="M0 254H760" stroke="#ce8962" stroke-width="6"/>
 <g transform="translate(310 165)"><path d="M0 28H87L93 0H153L180 34 224 39V69H0Z" fill="#ff8750" stroke="#102334" stroke-width="5"/><path d="M101 9H146L166 31H101Z" fill="#204456"/><path d="M5 48H222" stroke="#ffde9b" stroke-width="6"/><g fill="#92afa9" stroke="#061927" stroke-width="13"><circle cx="43" cy="71" r="19"/><circle cx="176" cy="71" r="19"/></g><path fill="#ffde9b" opacity=".42" d="M222 45L381 26V83L222 55Z"/></g>
 </svg>
-<p class="kicker">CASO SIMULADO · 5 MIN DE PRÁCTICA</p>
-<p>Tienes gasolina para una visita. Un equipo que usa un gravímetro cuántico anuncia nueve aciertos en nueve pronósticos útiles. Un segundo equipo entregó doce y acertó once.</p>
-<h2>¿A quién le darías los tres pozos críticos?</h2>
-<div class="choices" id="bet"><button>Al del 9 de 9</button><button>Al del 11 de 12</button></div>
+<p class="kicker">01 / RECONSTRUYE EL CASO · 5 MIN</p>
+<p>Tienes gasolina para una visita. El equipo C, que usa un gravímetro de átomos fríos, anuncia nueve aciertos en nueve pronósticos útiles. El equipo B, que usa un reflector, entregó doce y acertó once. Los dos recibieron los mismos doce encargos. Un acierto exige un intervalo de 10 cm de ancho que llegue a tiempo y contenga el descenso observado.</p>
+<h2>¿A quién confiarías los pozos 10, 11 y 12?</h2>
+<div class="choices" id="bet"><button>C · 9 de 9</button><button>B · 11 de 12</button></div>
 <div id="wells" aria-label="Mapa del primer equipo"></div>
 <div aria-live="polite" id="response"></div>
 <section hidden id="next">
@@ -35,13 +36,28 @@ main{max-width:840px}header{margin-bottom:24px}header b{letter-spacing:.04em}hea
 <div class="choices" id="trip"><button>Pozo 10</button><button>Pozo 11</button><button>Pozo 12</button></div>
 <p class="answer" aria-live="polite" id="reply"></p>
 </section>
-<section>
-<h2>Juega otro caso</h2><p>Dos servicios compiten por resolver tres encargos. El cálculo más corto dura dos segundos. ¿También será el primero en entregar?</p>
-<a class="next" href="index.html#reloj">Jugar Relevo →</a>
-<p class="links"><a href="index.html#fase">Fase</a> · <a href="index.html#rastro">Rastro</a> · <a href="https://github.com/Hadox-Research-Labs/quantum-week-play">Modificar los juegos en GitHub</a></p>
+
+<section><div class="kicker">02 / NUEVA PRUEBA · 10 MIN</div>
+<h2>¿Aceptarías esta serie?</h2>
+<p>El equipo vuelve a instalar el gravímetro sobre la misma marca. Antes de repetir acuerdan que <b>cada diferencia con la referencia</b> debe estar entre −3 y +3 unidades ficticias, incluidos los extremos. Llegan tres resultados.</p>
+<p class="name">Primer montaje +2 &nbsp; · &nbsp; Segundo −2 &nbsp; · &nbsp; Tercero −4</p>
+<p>Anota el promedio con signo y la mayor distancia a cero. ¿Cuál responde a la regla? Decide qué investigarías.</p>
+<div class="choices" id="serie"><button>Aceptar la serie</button><button>Revisar el montaje</button></div>
+<p id="check" class="answer" aria-live="polite"></p>
+<details><summary>Ver cálculo y solución</summary><p>El promedio es (2 − 2 − 4) / 3 ≈ −1.33. Las distancias a cero son 2, 2 y 4. La tercera rebasa 3. Revisa la altura, la nivelación y la referencia. Guarda la lectura y repite. Un promedio cercano a cero puede esconder un error grande.</p></details>
 </section>
-<details><summary>Qué estamos midiendo</summary><p>Un acierto exige que el descenso observado quede dentro del intervalo pronosticado y que la respuesta llegue a tiempo. La tasa de aciertos sobre doce encargos cambia si se excluyen los tres sin entrega útil. La cobertura de sitios críticos es una condición adicional. Estos datos inventados sirven para ensayar una decisión y no describen el rendimiento de un instrumento real.</p><p><a href="https://pubmed.ncbi.nlm.nih.gov/31523711/">Estudio de campo sobre gravimetría por interferometría atómica · Ménoret y colaboradores</a></p></details>
-<p class="kicker">HADOX GAMES × NEUROLITIKS ADVANCED STUDIES<br>Práctica libre · Sin registro ni calificación oficial</p>
+<section><div class="kicker">03 / DICTAMEN · 10 MIN</div><h2>¿A quién le das las llaves?</h2>
+<p>Escribe tres frases en tu libreta. En la primera indica qué estima el instrumento. En la segunda explica qué hace falta para estimar el descenso. En la tercera elige un servicio para los sitios críticos y justifica tu decisión con dos cifras. Añade qué dato cambiaría tu respuesta.</p>
+<details><summary>Compara tu dictamen con un ejemplo</summary><p>«Ambos gravímetros estiman aceleración local. Para pronosticar el nivel del agua necesito un modelo del subsuelo, datos de bombeo y una medición independiente para verificarlo. Elegiría a B hoy porque acertó a tiempo en dos de los tres sitios críticos y C en ninguno».</p><p>«Reconsideraría a C si en una nueva prueba con los mismos plazos y sitios críticos iguala o supera a B y la reinstalación cumple la tolerancia».</p><p>Comprueba que separaste instrumento y servicio. Los doce casos inventados no permiten generalizar a todos los gravímetros.</p></details>
+<a class="next" href="#prueba">Siguiente · Prueba de salida ↓</a></section>
+<section id="prueba"><div class="kicker">CIERRE DEL MÓDULO 1 · 15 MIN</div><h2>¿Puedes explicarlo en otro valle?</h2>
+<p>Contesta las cinco preguntas. Recibirás una explicación y un capítulo de repaso por respuesta. Puedes repetir la prueba. Tus respuestas se quedan en esta página. Esta actividad no emite credenciales.</p>
+<form id="test"><div id="items"></div><button type="submit">Revisar respuestas</button> <button type="reset">Reintentar</button></form>
+<p id="score" role="status" tabindex="-1"></p>
+</section>
+<section><div class="kicker">SIGUIENTE · MÓDULO 2</div><h2>Dos detectores, un empate</h2><p>Guarda tu dictamen y anota una predicción. Dos detectores marcan 200 y 200. ¿Qué cambiarías para saber si hay interferencia? En el segundo módulo compararás dos modelos que producen ese empate.</p><p>El módulo 2 está en producción. Mientras tanto, revisa <a href="cine/index.html#cap3">fase e interferencia</a> o vuelve a la ruta del curso.</p>
+<a class="next" href="index.html#mapa">Volver al mapa del curso →</a>
+<p class="kicker">TECNOLOGÍAS CUÁNTICAS APLICADAS · EDGAR VALDÉS<br>NEUROLITIKS ADVANCED STUDIES</p></section>
 </main><script>
 function map(reveal){document.querySelector('#wells').innerHTML=Array.from({length:12},(_,i)=>'<b class="'+(!reveal?'hide':i>8?'miss':'')+'">'+String(i+1).padStart(2,'0')+(reveal?i>8?' ×':' ✓':'')+'</b>').join('')}
 map(false);
@@ -51,4 +67,26 @@ bind('#bet',i=>{
  document.querySelector('#next').hidden=false;
 });
 bind('#trip',i=>document.querySelector('#reply').textContent=['El bombeo también mueve el agua. Busca el pozo donde cambió el montaje.','Al 11. Repite el montaje con una referencia estable. Fija antes el desacuerdo máximo que aceptarías. ¿Qué resultado te haría cambiar de equipo?','Aquí interesa medir la demora. Para estudiar repetibilidad, busca dónde se reinstaló el aparato.'][i])
+bind('#serie',i=>document.querySelector('#check').textContent=i?'Correcto. −4 queda fuera del intervalo acordado. Abre la solución para contrastar tu cálculo.':'Revisa la distancia a cero del tercer montaje. La regla se aplica a cada intento.');
+const items=[
+ ['1. En el modelo de caída libre desde el reposo, el tiempo se triplica. ¿Cómo cambia la distancia?',['Se triplica.','Se multiplica por nueve.','Se divide entre tres.'],1,'La distancia es proporcional al cuadrado del tiempo. Tres al cuadrado es nueve.',2],
+ ['2. Dos amplitudes de tamaño ½ llegan a una salida ideal con media vuelta de diferencia. ¿Qué probabilidad tiene esa salida?',['0','½','1'],0,'La suma de amplitudes es ½ − ½. El cuadrado de su magnitud es cero.',3],
+ ['3. Cambió la gravedad estimada en el valle. ¿Qué falta para atribuirlo a un descenso del agua?',['Redondear la lectura.','Observar más dígitos en la pantalla.','Un modelo del lugar y mediciones independientes del nivel.'],2,'La altura del aparato y otras masas también influyen. Para inferir el nivel hacen falta controles y verificación.',4],
+ ['4. De 30 pedidos, 24 llegan a tiempo y 18 de esos 24 aciertan. ¿Qué proporción del total recibió un acierto a tiempo?',['75 %','60 %','80 %'],1,'18 de 30 equivalen al 60 %. El 75 % es el acierto entre las entregas a tiempo. El 80 % mide la puntualidad.',5],
+ ['5. Se admite una distancia máxima de 3 por montaje. ¿Qué serie cumple?',['−3, 0, +3','−4, 0, +4','+1, +1, −5'],0,'En la primera serie todas las distancias son menores o iguales a 3. Los extremos se admiten.',6]
+];
+const form=document.querySelector('#test'),score=document.querySelector('#score');
+document.querySelector('#items').innerHTML=items.map(([title,options],i)=>'<fieldset><legend>'+title+'</legend>'+options.map((v,j)=>'<label><input required type="radio" name="p'+i+'" value="'+j+'">'+v+'</label>').join('')+'<p class="feedback" id="fb'+i+'"></p></fieldset>').join('');
+function clearResult(){score.textContent='';document.querySelectorAll('.feedback').forEach(el=>el.textContent='')}
+form.onreset=()=>{clearResult();document.querySelector('#prueba').scrollIntoView()};
+form.onchange=clearResult;
+form.onsubmit=e=>{
+ e.preventDefault();let n=0;const answers=new FormData(form);
+ items.forEach(([title,options,correct,why,cap],i)=>{
+  const ok=Number(answers.get('p'+i))===correct;n+=Number(ok);
+  const el=document.getElementById('fb'+i);el.classList.toggle('correct',ok);
+  el.innerHTML=(ok?'Correcto. ':'Revisa esta respuesta. ')+why+' <a href="cine/index.html#cap'+cap+'">Capítulo '+cap+' →</a>';
+ });
+ score.textContent=n+' de 5 aciertos. '+(n===5?'Vuelve a tu dictamen. ¿Qué evidencia cambiaría tu decisión?':'Sube para revisar cada explicación. Vuelve a intentar las preguntas después del repaso.');score.focus();
+};
 </script></body></html>
