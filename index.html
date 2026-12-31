@@ -98,7 +98,7 @@ function progreso(){
 function laboratorio(n){
  const box=$('lab'); box.replaceChildren();box.hidden=![1,2,5].includes(n);if(n===2){parejas(box);laboratorioMarcas(box);return}
  if(n===1){
- box.innerHTML='<h3>Ensaya con los dos detectores</h3><p>Simulación de 400 intentos. Prueba 90° y después 0°. Cambia el contraste y repite.</p><label for="fase">Fase <output id="ang"></output></label><input type="range" id="fase" min="0" max="180" step="5" value="90"><label for="vis">Contraste <output id="val"></output></label><input type="range" id="vis" min="0" max="100" value="80"><div class="meter"><div id="d0"></div></div><p id="espera" aria-live="polite"></p><small>Promedios del modelo, redondeados al clic más cercano.</small>';
+ box.innerHTML='<h3>Ensaya con los dos detectores</h3><p>Simulación de 400 intentos. Prueba 90° y después 0°. Cambia el contraste y repite.</p><label for="fase">Fase <output id="ang"></output></label><input type="range" id="fase" min="0" max="180" step="5" value="90"><label for="vis">Contraste <output id="val"></output></label><input type="range" id="vis" min="0" max="100" value="80"><div class="meter"><div id="d0"></div></div><p id="espera" aria-live="polite"></p><small>Promedios del modelo, redondeados al clic más cercano.</small><p><a href="#clase-2-c-13">Continuar en el día 2, capítulo 13 · Contraste parcial</a></p>';
  const calc=()=>{let a=+$('fase').value,v=$('vis').value/100,k=Math.round(200*(1+v*Math.cos(a*Math.PI/180)));$('ang').textContent=a+'°';$('val').textContent=v.toFixed(2).replace('.',',');$('d0').style.width=k/4+'%';$('espera').textContent='D0 · '+k+' clics     /     D1 · '+(400-k)+' clics';};
  $('fase').oninput=$('vis').oninput=calc;calc();
  }else if(n===5){
@@ -158,7 +158,7 @@ function prepararVideo(n){
  v.poster=m+'.jpg';v.src=m+'.mp4';
  v.setAttribute('aria-label','Clase '+n+' · '+dias[n-1].t+' con subtítulos');
  $('accesos').innerHTML='36 min'+' · <a href="'+m+'.mp4">Abrir el video</a> · '+
- (n===1?'<a href="https://youtu.be/jwffhPzn6jQ">Versión breve en YouTube · 17:06</a> · <a href="clase36.srt" download>Subtítulos</a> · <a href="#dia-1-c-1">24 cortos</a>':'<a href="#mandos-2">Probar los dos mandos</a> · <a href="guia-2.pdf">Guía móvil</a> · <a href="clase2-36.srt" download>Subtítulos</a> · <a href="lectura-2.txt" download>Lectura</a> · <a href="#dia-2-c-1">24 cortos</a> · <a href="clase02.mp4">Versión breve · 17:52</a>')+
+ (n===1?'<a href="https://youtu.be/jwffhPzn6jQ">Versión breve en YouTube · 17:06</a> · <a href="clase36.srt" download>Subtítulos</a> · <a href="#dia-1-c-1">24 cortos</a>':'<a href="#mandos-2">Probar los dos mandos</a> · <a href="#simulador-1">Capítulo 13 · Probar el contraste en el simulador del día 1</a> · <a href="guia-2.pdf">Guía móvil</a> · <a href="clase2-36.srt" download>Subtítulos</a> · <a href="lectura-2.txt" download>Lectura</a> · <a href="#dia-2-c-1">24 cortos</a> · <a href="clase02.mp4">Versión breve · 17:52</a>')+
  ' · <a href="#simulador-'+n+'">Probar el simulador</a> · <a href="#practica-'+n+'">Práctica '+n+'</a>';
  $('cap').replaceChildren();$('locucion').replaceChildren();
  capitulos.forEach((c,i)=>{
