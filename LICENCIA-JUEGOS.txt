@@ -1,4 +1,4 @@
-La licencia MIT se aplica al código original de los juegos en juegos.js y sus estilos en luz.css. Quedan fuera las marcas, los materiales audiovisuales, las evaluaciones y el resto del contenido docente.
+La licencia MIT se aplica al código original de los juegos en juegos.js y fantasma.js y sus estilos en luz.css y fantasma.css. Quedan fuera las marcas, los materiales audiovisuales, las evaluaciones y el resto del contenido docente.
 
 MIT License
 

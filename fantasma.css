@@ -1,0 +1,23 @@
+.premiosLuz{padding-top:18px;margin-top:20px;border-top:1px solid #447077;line-height:1.5}
+.premiosLuz strong{color:#ffcb94}
+.premiosLuz details{margin:10px 0;padding:0;border:0;border-bottom:1px solid #285063}
+.premiosLuz summary{padding:12px 0;font-size:19px;cursor:pointer;color:#96f9e5;font-weight:600}
+.premiosLuz .giros,.premiosLuz .signosF{display:flex;gap:6px;flex-wrap:wrap}
+#mesa .premiosLuz button:not(.guardarF){flex:1;min-width:0;padding:7px;color:#f0fbff;background:#11344a;border:1px solid #46788b}
+#mesa .premiosLuz button:not(.guardarF):enabled:hover{background:#175769}
+#mesa .premiosLuz button:disabled{opacity:.52;cursor:default}
+.premiosLuz .datos,.premiosLuz small{display:block;font-size:15px;color:#c4dfe9;margin:12px 0}
+.premiosLuz .lecturas{display:flex;height:10px;background:#0c2332;border-radius:12px;overflow:hidden;margin-top:18px}
+.premiosLuz i:first-child{background:#74fae1}
+.premiosLuz i:last-child{background:#ffca8b}
+.premiosLuz .otraF{margin-bottom:16px}
+.premiosLuz .tallerF{display:grid;grid-template-columns:38% minmax(0,1fr);align-items:center;gap:16px;padding-bottom:16px}
+.premiosLuz canvas{width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 1px #235164}
+.premiosLuz label{display:block}
+#observatorio .premiosLuz input{display:block;accent-color:#74fae1;width:100%;margin:0;padding:0}
+.premiosLuz .rescateF{overflow-wrap:anywhere}
+#enCurso{padding:12px 0 8px;line-height:1.5}
+#enCurso a{display:inline-block;padding-block:6px}
+#enCurso b{color:inherit}
+@media(max-width:380px){#mesa .premiosLuz button{font-size:14px}.premiosLuz .tallerF{gap:10px}.premiosLuz .guardarF{padding:4px}}
+

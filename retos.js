@@ -93,7 +93,9 @@ function index(){
 }
 const cmd=(k,v,c='')=>'<button type="button" class="'+c+'" data-action="'+k+'">'+v+'</button>'
 const learn=()=>'<details class="ayuda"><summary>¿Cómo funciona?</summary><p>'+misiones[n-1][2]+'</p><a href="#dia-'+n+'">Abrir la clase '+n+'</a></details>'
+let releaseReward
 function board(focus=false){
+ releaseReward?.();releaseReward=null
  index()
  let [title,description,how,skill,clue,q1,one,h1,q2,two,h2,closure]=misiones[n-1]
  let left='<div class="letra">DÍA '+String(n).padStart(2,'0')+' &nbsp; / &nbsp; '+dias[n-1].t+'</div>',right=''
@@ -113,10 +115,9 @@ function board(focus=false){
   const pista=stage===1
   left+='<h2>'+(pista?'Encuentra la pista':'Ponlo a prueba')+'</h2>'
   if(pista){
-   left+='<p>Busca la respuesta '+(n===1?'en el avance de redes o en la ficha «El empate».':'en la pista que te compartieron o en la ficha «'+dias[n-1].clips[clue-1].t+'».')+'</p>'
+   left+='<p>Busca la respuesta '+(n===1?'en la ficha «El empate» de esta clase.':'en la pista que te compartieron o en la ficha «'+dias[n-1].clips[clue-1].t+'».')+'</p>'
    left+='<a class="buscar" href="#dia-'+n+'-c-'+clue+'">Buscar en la clase '+n+' →</a>'
    if(recogidas.has(n))left+='<p class="hallada">Pista recuperada · '+dias[n-1].clips[clue-1].s+'</p>'
-   if(n===1)left+='<div class="fuentes"><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@hadox_research_labs/video/7725235009451330834">TikTok ↗</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7544171145852354560/">LinkedIn ↗</a></div>'
   }else left+='<p>Usa lo que descubriste en el juego para resolver un caso distinto. Al acertar podrás guardar tu microcredencial.</p>'+learn()
   let responses=pista?one:two
   if(!variant.length)variant=mix([0,1,2])
@@ -131,6 +132,7 @@ function board(focus=false){
  }
  el('panel').innerHTML=left
  el('escena').innerHTML=right
+ if(stage===3&&n===1&&medal(1))releaseReward=window.premioLuz(el('escena'))
  if(!stage&&state.n===5&&el('mando'))el('mando').setAttribute('aria-valuetext',el('universo').firstElementChild.getAttribute('aria-label')||el('mando').value+' MHz')
  if(focus){
   const dest=el('panel').querySelector('h2');dest.tabIndex=-1;dest.focus({preventScroll:true})

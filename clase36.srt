@@ -1,0 +1,2231 @@
+1
+00:00:00,600 --> 00:00:03,309
+Cuántica, tecnología y ciencia.
+
+2
+00:00:03,720 --> 00:00:07,564
+Un curso de Edgar Valdés para
+Neurolitiks Advanced Studies.
+
+3
+00:00:07,973 --> 00:00:09,664
+Clase uno de siete.
+
+4
+00:00:10,073 --> 00:00:11,623
+Luz y medición.
+
+5
+00:00:12,032 --> 00:00:15,231
+Imagina un laboratorio con dos contadores.
+
+6
+00:00:15,640 --> 00:00:19,226
+Al terminar la tarde, los dos marcan doscientos.
+
+7
+00:00:19,635 --> 00:00:23,788
+Tu colega apaga el equipo y dice,
+ya perdimos la interferencia.
+
+8
+00:00:24,197 --> 00:00:25,502
+¿Le crees?
+
+9
+00:00:25,924 --> 00:00:27,602
+Guarda tu respuesta.
+
+10
+00:00:28,011 --> 00:00:33,143
+Hoy vas a aprender qué significa esa palabra
+y cómo poner a prueba su diagnóstico.
+
+11
+00:00:33,553 --> 00:00:35,424
+Vamos desde el principio.
+
+12
+00:00:35,834 --> 00:00:40,975
+La física cuántica es la parte de la física
+que estudia cómo se comportan la materia y la luz
+
+13
+00:00:40,975 --> 00:00:45,914
+cuando importan fenómenos como el intercambio
+de energía en cantidades discretas.
+
+14
+00:00:46,323 --> 00:00:51,275
+Además nos permite calcular la probabilidad
+de cada resultado de una medición.
+
+15
+00:00:51,684 --> 00:00:53,828
+¿Cómo se ve eso en un caso concreto?
+
+16
+00:00:57,050 --> 00:01:00,752
+Para guardar tu respuesta,
+divide una hoja en dos.
+
+17
+00:01:01,162 --> 00:01:03,511
+A la izquierda escribe lo que viste.
+
+18
+00:01:03,920 --> 00:01:06,668
+A la derecha, lo que crees que pasó.
+
+19
+00:01:07,077 --> 00:01:09,761
+En la izquierda caben los dos números.
+
+20
+00:01:10,170 --> 00:01:12,712
+¿Dónde pondrías la frase de tu colega?
+
+21
+00:01:13,121 --> 00:01:14,452
+En la derecha.
+
+22
+00:01:14,861 --> 00:01:19,181
+Al final de esta clase harás una prueba
+para averiguar si tiene razón.
+
+23
+00:01:19,590 --> 00:01:20,959
+Mira el mapa.
+
+24
+00:01:21,369 --> 00:01:26,851
+Empezamos con luz, llegamos a un modelo y
+terminamos poniendo a prueba el propio detector.
+
+25
+00:01:30,500 --> 00:01:32,269
+Piensa en una escalera.
+
+26
+00:01:32,679 --> 00:01:37,631
+Para un electrón ligado a un átomo,
+ciertas energías están permitidas.
+
+27
+00:01:38,040 --> 00:01:40,402
+Puedes dibujarlas como escalones.
+
+28
+00:01:40,811 --> 00:01:42,670
+Atención a un detalle.
+
+29
+00:01:43,079 --> 00:01:45,943
+La altura en el dibujo representa energía.
+
+30
+00:01:46,352 --> 00:01:49,293
+No es la posición del electrón en el espacio.
+
+31
+00:01:49,703 --> 00:01:54,216
+Cuando el átomo pasa de un nivel alto
+a otro más bajo puede emitir luz.
+
+32
+00:01:54,625 --> 00:01:59,938
+En una transición de un solo fotón,
+ese fotón se lleva la diferencia de energía.
+
+33
+00:02:00,360 --> 00:02:04,345
+Un fotón es una unidad de excitación
+del campo electromagnético.
+
+34
+00:02:04,754 --> 00:02:07,963
+Si duplicamos la diferencia
+de energía entre niveles,
+
+35
+00:02:07,963 --> 00:02:11,046
+¿qué pasaría con la energía del fotón emitido?
+
+36
+00:02:11,455 --> 00:02:13,250
+También se duplicaría.
+
+37
+00:02:13,672 --> 00:02:18,123
+Así podemos relacionar una propiedad
+de la materia con la luz que recibimos.
+
+38
+00:02:19,936 --> 00:02:22,310
+Probemos con una escala inventada.
+
+39
+00:02:22,721 --> 00:02:26,771
+Arriba marca cinco unidades
+de energía y abajo, dos.
+
+40
+00:02:27,180 --> 00:02:28,729
+Sale un fotón.
+
+41
+00:02:29,139 --> 00:02:30,767
+¿Cuánta energía se lleva?
+
+42
+00:02:34,067 --> 00:02:37,614
+Tres unidades, la diferencia entre cinco y dos.
+
+43
+00:02:38,024 --> 00:02:40,837
+Ahora sube la línea de arriba hasta ocho.
+
+44
+00:02:41,246 --> 00:02:43,272
+La de abajo sigue en dos.
+
+45
+00:02:43,682 --> 00:02:46,430
+Tendríamos seis unidades, el doble.
+
+46
+00:02:46,839 --> 00:02:51,056
+Para esa transición, la frecuencia
+de la luz también se duplica.
+
+47
+00:02:51,465 --> 00:02:55,347
+Fíjate cómo el color del dibujo
+sirve para seguir la señal.
+
+48
+00:02:55,756 --> 00:02:58,352
+La escala de energía está a la izquierda.
+
+49
+00:03:00,500 --> 00:03:05,297
+Necesitamos pasar de una idea que no
+vemos a un dato que sí podemos leer.
+
+50
+00:03:05,708 --> 00:03:10,157
+Un detector puede convertir la absorción
+de luz en una señal eléctrica.
+
+51
+00:03:10,566 --> 00:03:13,482
+El aparato electrónico registra el pulso.
+
+52
+00:03:13,891 --> 00:03:16,433
+Llamaremos clic a ese registro.
+
+53
+00:03:16,842 --> 00:03:22,966
+En esta simulación usamos una fuente que prepara
+un solo fotón cada vez y dos detectores ideales.
+
+54
+00:03:23,375 --> 00:03:29,371
+Si todo funciona como suponemos, vamos
+a obtener exactamente un clic en uno de los dos.
+
+55
+00:03:29,780 --> 00:03:33,907
+Un clic no trae pegada una etiqueta
+con la historia del fotón.
+
+56
+00:03:34,316 --> 00:03:37,244
+Solo dice dónde se registró una señal.
+
+57
+00:03:37,654 --> 00:03:40,764
+Ya veremos por qué es tan
+importante esa diferencia.
+
+58
+00:03:42,159 --> 00:03:43,811
+Escucha el aparato.
+
+59
+00:03:44,222 --> 00:03:47,163
+Cada sonido representa un pulso simulado.
+
+60
+00:03:47,573 --> 00:03:50,310
+Observa en qué columna se enciende una luz.
+
+61
+00:03:56,390 --> 00:03:58,364
+El primero quedó en cero.
+
+62
+00:03:58,775 --> 00:04:00,853
+El segundo, también.
+
+63
+00:04:01,275 --> 00:04:03,894
+El tercero dejó una señal en uno.
+
+64
+00:04:04,304 --> 00:04:06,987
+Cuarto intento, otra vez en cero.
+
+65
+00:04:07,396 --> 00:04:10,802
+¿Cuántos fotones seguiste con
+la vista dentro del aparato?
+
+66
+00:04:11,211 --> 00:04:12,348
+Ninguno.
+
+67
+00:04:12,757 --> 00:04:16,601
+Reconstruimos una tabla a partir
+de los registros finales.
+
+68
+00:04:17,010 --> 00:04:20,631
+En un laboratorio, antes
+de atribuir un pulso a la fuente,
+
+69
+00:04:20,631 --> 00:04:25,028
+comprobaríamos cuántas veces se activa
+el detector con la fuente apagada.
+
+70
+00:04:25,438 --> 00:04:27,646
+Ese será nuestro control de fondo.
+
+71
+00:04:30,500 --> 00:04:35,336
+Preparamos la entrada, esperamos
+una respuesta y anotamos el resultado.
+
+72
+00:04:35,746 --> 00:04:38,378
+A esta secuencia la llamamos ensayo.
+
+73
+00:04:38,788 --> 00:04:42,296
+Repetimos la misma preparación
+cuatrocientas veces.
+
+74
+00:04:42,705 --> 00:04:45,350
+En nuestra libreta hay dos columnas.
+
+75
+00:04:45,759 --> 00:04:48,585
+Detector cero, doscientos clics.
+
+76
+00:04:48,994 --> 00:04:51,716
+Detector uno, doscientos clics.
+
+77
+00:04:52,125 --> 00:04:56,020
+Dividimos doscientos entre
+cuatrocientos y obtenemos un medio.
+
+78
+00:04:56,429 --> 00:04:59,448
+Esa es la frecuencia observada en una columna.
+
+79
+00:04:59,857 --> 00:05:04,268
+¿Significa que los siguientes dos
+clics tienen que ir uno de cada lado?
+
+80
+00:05:04,677 --> 00:05:07,128
+Pueden salir los dos del mismo lado.
+
+81
+00:05:07,538 --> 00:05:12,541
+Una probabilidad del cincuenta por ciento
+no obliga a que los resultados se alternen.
+
+82
+00:05:12,950 --> 00:05:16,125
+Predecimos la distribución
+de muchas repeticiones.
+
+83
+00:05:19,533 --> 00:05:22,307
+Te queda un minuto de uso del instrumento.
+
+84
+00:05:22,718 --> 00:05:25,698
+Puedes repetir el ajuste o mover una perilla.
+
+85
+00:05:26,107 --> 00:05:29,912
+Tienes veinte segundos para
+escribir tu elección y una razón.
+
+86
+00:05:30,321 --> 00:05:32,427
+Guárdala para el minuto veintiuno.
+
+87
+00:05:52,507 --> 00:05:54,185
+Conserva tu apuesta.
+
+88
+00:05:54,596 --> 00:05:58,415
+Para descubrir qué hace la perilla
+necesitamos abrir el aparato.
+
+89
+00:06:00,500 --> 00:06:02,410
+Construyamos el aparato.
+
+90
+00:06:02,821 --> 00:06:08,146
+La luz encuentra una pieza transparente con
+una capa delgada que transmite y refleja.
+
+91
+00:06:08,556 --> 00:06:10,402
+Es un divisor de haz.
+
+92
+00:06:10,811 --> 00:06:12,773
+Usamos uno equilibrado.
+
+93
+00:06:13,182 --> 00:06:16,884
+Hay dos caminos posibles,
+el de arriba y el de abajo.
+
+94
+00:06:17,293 --> 00:06:21,896
+Unos espejos dirigen ambas rutas
+a un segundo divisor, que las reúne.
+
+95
+00:06:22,306 --> 00:06:25,286
+A este conjunto se le llama interferómetro.
+
+96
+00:06:25,695 --> 00:06:29,925
+Se usa para detectar diferencias
+muy pequeñas entre las rutas.
+
+97
+00:06:30,334 --> 00:06:33,775
+Por ejemplo, si uno de los espejos
+se mueve un poquito,
+
+98
+00:06:33,775 --> 00:06:37,670
+puede cambiar la cantidad de luz
+que recibimos en cada salida.
+
+99
+00:06:38,079 --> 00:06:42,685
+Vamos a estudiar cómo reconocer ese cambio
+sin tener que ver el espejo moverse.
+
+100
+00:06:45,873 --> 00:06:49,588
+En el dibujo vas a ver
+una ruta turquesa y otra ámbar.
+
+101
+00:06:49,998 --> 00:06:52,102
+Recorre primero la de arriba.
+
+102
+00:06:52,511 --> 00:06:58,094
+Encuentra la primera superficie que desvía
+la luz, el espejo y el punto de reunión.
+
+103
+00:06:58,504 --> 00:07:00,120
+Ahora sigue la de abajo.
+
+104
+00:07:05,973 --> 00:07:09,430
+Coloreamos alternativas
+para poder hablar de ellas.
+
+105
+00:07:09,840 --> 00:07:12,588
+Las dos líneas son un mapa del montaje.
+
+106
+00:07:12,998 --> 00:07:17,859
+Enviamos un fotón por ensayo y en el modelo
+ideal solo un detector responde.
+
+107
+00:07:18,268 --> 00:07:21,918
+En la ruta de arriba añadiremos
+una placa transparente.
+
+108
+00:07:22,327 --> 00:07:27,178
+Con esa pieza haremos nuestra primera
+intervención sin cambiar los detectores de lugar.
+
+109
+00:07:30,500 --> 00:07:34,421
+Sigue con el dedo la línea
+de arriba hasta el segundo divisor.
+
+110
+00:07:34,831 --> 00:07:39,345
+¿Dónde podrías colocar un detector para
+saber que la luz llegó por esa ruta?
+
+111
+00:07:39,754 --> 00:07:42,940
+Tendrías que medir antes de reunir los caminos.
+
+112
+00:07:43,349 --> 00:07:45,518
+Ahora fíjate en nuestro esquema.
+
+113
+00:07:45,927 --> 00:07:49,061
+Los dos detectores están después de la reunión.
+
+114
+00:07:49,471 --> 00:07:52,463
+Las letras a y be identifican caminos.
+
+115
+00:07:52,873 --> 00:07:56,072
+Los números cero y uno identifican salidas.
+
+116
+00:07:56,481 --> 00:07:59,744
+Ambos caminos pueden
+contribuir al detector cero.
+
+117
+00:08:00,154 --> 00:08:03,237
+Un clic allí no identifica la ruta de arriba.
+
+118
+00:08:03,646 --> 00:08:06,674
+Si te dicen que observaron
+el camino de un fotón,
+
+119
+00:08:06,674 --> 00:08:10,584
+pregúntales primero dónde colocaron
+el instrumento que lo observó.
+
+120
+00:08:12,852 --> 00:08:15,781
+Te propongo un pequeño desafío de montaje.
+
+121
+00:08:16,191 --> 00:08:19,223
+Quiero saber si la luz
+llegó al espejo de arriba.
+
+122
+00:08:19,632 --> 00:08:23,540
+En la pantalla marco tres lugares
+para instalar un detector.
+
+123
+00:08:23,949 --> 00:08:26,929
+El primero está antes de separar las rutas.
+
+124
+00:08:27,338 --> 00:08:30,074
+El segundo, en el brazo superior.
+
+125
+00:08:30,496 --> 00:08:33,360
+El tercero, junto al contador final.
+
+126
+00:08:33,769 --> 00:08:34,934
+Elige uno.
+
+127
+00:08:39,078 --> 00:08:42,264
+El segundo permite detectar luz en ese brazo.
+
+128
+00:08:42,675 --> 00:08:43,992
+Hay un precio.
+
+129
+00:08:44,402 --> 00:08:49,224
+Si usamos un detector que absorbe ese
+fotón, ya no llegará a la reunión.
+
+130
+00:08:49,633 --> 00:08:54,018
+Hemos modificado el experimento para
+contestar una pregunta diferente.
+
+131
+00:08:54,427 --> 00:08:57,963
+Vuelve a colocar todos
+los elementos del montaje original.
+
+132
+00:09:00,500 --> 00:09:02,810
+Vamos a cambiar algo en tu dibujo.
+
+133
+00:09:03,221 --> 00:09:07,128
+Borra el segundo divisor y coloca
+un detector en cada camino.
+
+134
+00:09:07,538 --> 00:09:11,046
+Ahora la pregunta es cuál
+de las dos rutas detectamos.
+
+135
+00:09:11,455 --> 00:09:13,340
+Vuelve a poner el divisor.
+
+136
+00:09:13,749 --> 00:09:15,376
+La pregunta cambia.
+
+137
+00:09:15,785 --> 00:09:19,074
+¿Qué salida detectamos
+después de reunir las rutas?
+
+138
+00:09:19,484 --> 00:09:23,053
+Llamamos estado cuántico
+a la descripción que usamos para predecir
+
+139
+00:09:23,053 --> 00:09:27,257
+las probabilidades de los resultados
+de esas distintas mediciones.
+
+140
+00:09:27,667 --> 00:09:31,433
+Para hacer una predicción hay
+que especificar las dos cosas.
+
+141
+00:09:31,842 --> 00:09:35,002
+Cómo preparamos el sistema y qué vamos a medir.
+
+142
+00:09:35,411 --> 00:09:39,373
+Si alguien solo te da los doscientos
+clics, te faltan ambas.
+
+143
+00:09:42,186 --> 00:09:45,076
+Vamos a escribir una receta reproducible.
+
+144
+00:09:45,487 --> 00:09:46,882
+Primera línea.
+
+145
+00:09:47,291 --> 00:09:51,018
+Enviar luz por la misma
+entrada, un fotón por vez.
+
+146
+00:09:51,428 --> 00:09:52,938
+Segunda línea.
+
+147
+00:09:53,348 --> 00:09:56,366
+Conservar las dos rutas y ajustar la placa.
+
+148
+00:09:56,775 --> 00:09:58,222
+Tercera línea.
+
+149
+00:09:58,631 --> 00:10:03,211
+Elegir entre medir el camino o reunir
+las rutas antes de leer la salida.
+
+150
+00:10:08,368 --> 00:10:12,069
+Intercambia tu libreta con
+la de otra persona imaginaria.
+
+151
+00:10:12,480 --> 00:10:17,380
+Si en su hoja solo pone mitad y mitad,
+¿podrías reconstruir el montaje?
+
+152
+00:10:17,789 --> 00:10:20,512
+Hay al menos dos dibujos compatibles.
+
+153
+00:10:20,921 --> 00:10:23,614
+En el siguiente paso vas
+a ver que hasta con un mismo
+
+154
+00:10:23,614 --> 00:10:27,498
+montaje podemos tener dos
+preparaciones distintas que empatan.
+
+155
+00:10:30,500 --> 00:10:32,630
+Compara dos preparaciones.
+
+156
+00:10:33,040 --> 00:10:38,726
+En la primera lanzamos una moneda y alimentamos
+un camino o el otro según el resultado.
+
+157
+00:10:39,136 --> 00:10:41,471
+Perdemos la lista de elecciones.
+
+158
+00:10:41,880 --> 00:10:44,126
+Eso es una mezcla estadística.
+
+159
+00:10:44,535 --> 00:10:50,440
+En la segunda usamos el primer divisor para preparar
+una superposición equilibrada de los caminos.
+
+160
+00:10:50,850 --> 00:10:56,304
+Si medimos las rutas directamente, las dos
+preparaciones pueden dar mitad y mitad.
+
+161
+00:10:56,713 --> 00:11:00,131
+La diferencia aparece
+cuando volvemos a reunirlas.
+
+162
+00:11:00,540 --> 00:11:02,550
+En la superposición hay una relación
+
+163
+00:11:02,550 --> 00:11:06,909
+entre las dos alternativas que podemos
+ajustar antes de reunirlas.
+
+164
+00:11:07,319 --> 00:11:10,724
+Esa relación entra en la cuenta
+de las probabilidades.
+
+165
+00:11:11,133 --> 00:11:13,767
+Vamos a representarla con dos flechas.
+
+166
+00:11:16,581 --> 00:11:18,504
+Dibuja dos recuadros.
+
+167
+00:11:18,915 --> 00:11:21,208
+En el primero, cada tarjeta ordena
+
+168
+00:11:21,208 --> 00:11:25,387
+preparar únicamente la ruta
+superior o únicamente la inferior.
+
+169
+00:11:25,796 --> 00:11:29,743
+Si recuperas la lista,
+puedes clasificar los ensayos.
+
+170
+00:11:30,152 --> 00:11:34,229
+En el segundo, repetimos siempre
+la misma preparación coherente.
+
+171
+00:11:39,386 --> 00:11:42,894
+Traza una línea horizontal
+a la altura de doscientos.
+
+172
+00:11:43,305 --> 00:11:47,316
+Luego dibuja una curva que suba
+y baje pasando por esa línea.
+
+173
+00:11:47,725 --> 00:11:52,947
+Cada dibujo anticipa cómo responderá
+una de las preparaciones cuando movamos la placa.
+
+174
+00:11:53,356 --> 00:11:57,498
+Si miras solo donde se cruzan,
+¿puedes saber qué dibujo estás viendo?
+
+175
+00:12:00,500 --> 00:12:03,003
+Imagina dos manecillas de reloj.
+
+176
+00:12:03,414 --> 00:12:06,278
+Una apunta a las tres y otra a las doce.
+
+177
+00:12:06,687 --> 00:12:09,693
+El ángulo entre las dos es de noventa grados.
+
+178
+00:12:10,102 --> 00:12:12,602
+Llamamos fase relativa al ángulo que separa
+
+179
+00:12:12,602 --> 00:12:16,639
+las dos flechas que representan
+las contribuciones de los caminos.
+
+180
+00:12:17,048 --> 00:12:20,891
+Si giras ambas por igual,
+la separación se conserva.
+
+181
+00:12:21,301 --> 00:12:23,778
+Si mueves solo una, cambia.
+
+182
+00:12:24,187 --> 00:12:29,848
+En el instrumento podemos introducir una placa
+en una de las rutas y variar la fase relativa.
+
+183
+00:12:30,257 --> 00:12:33,559
+El ángulo que aparece
+en el simulador es ese ajuste.
+
+184
+00:12:33,968 --> 00:12:36,666
+No estamos girando uno de los detectores.
+
+185
+00:12:39,963 --> 00:12:42,002
+Hazlo con dos lápices.
+
+186
+00:12:42,413 --> 00:12:45,625
+Junta los extremos sin punta y forma una ele.
+
+187
+00:12:46,034 --> 00:12:49,310
+Gira el conjunto un cuarto
+de vuelta sobre la mesa.
+
+188
+00:12:49,720 --> 00:12:51,656
+La ele sigue intacta.
+
+189
+00:12:52,065 --> 00:12:56,050
+Ahora deja un lápiz quieto y
+acerca el otro hasta que coincidan.
+
+190
+00:12:56,459 --> 00:12:59,106
+Ahí sí cambiaste el ángulo entre los dos.
+
+191
+00:13:05,159 --> 00:13:08,835
+En el dibujo la letra griega
+fi representa ese ángulo.
+
+192
+00:13:09,246 --> 00:13:12,148
+Cero grados significa que apuntan igual.
+
+193
+00:13:12,558 --> 00:13:15,022
+Ciento ochenta, que se oponen.
+
+194
+00:13:15,431 --> 00:13:18,347
+Una vuelta completa te regresa al principio.
+
+195
+00:13:18,756 --> 00:13:21,994
+En la pantalla solo giran
+las flechas del modelo.
+
+196
+00:13:22,403 --> 00:13:27,086
+En el laboratorio cambiaría el retraso
+que adquiere la luz al atravesar la placa.
+
+197
+00:13:30,500 --> 00:13:35,349
+Supongamos que las contribuciones al
+detector cero tienen la misma longitud.
+
+198
+00:13:35,759 --> 00:13:39,216
+Cuando apuntan en la misma
+dirección, se refuerzan.
+
+199
+00:13:39,625 --> 00:13:42,799
+Cuando apuntan en direcciones
+opuestas se cancelan.
+
+200
+00:13:43,208 --> 00:13:45,054
+Eso es interferencia.
+
+201
+00:13:45,463 --> 00:13:49,380
+En nuestra convención, con contraste
+perfecto y fase cero esperamos
+
+202
+00:13:49,380 --> 00:13:53,494
+cuatrocientos clics en el primer
+detector y ninguno en el segundo.
+
+203
+00:13:53,904 --> 00:13:57,322
+Con noventa grados esperamos
+doscientos y doscientos.
+
+204
+00:13:57,731 --> 00:14:00,982
+Con ciento ochenta, ninguno y cuatrocientos.
+
+205
+00:14:01,391 --> 00:14:04,100
+La salida que queda oscura ha cambiado.
+
+206
+00:14:04,509 --> 00:14:06,458
+¿Se ha perdido energía?
+
+207
+00:14:06,880 --> 00:14:12,154
+En este modelo, el total de los dos
+contadores continúa siendo cuatrocientos.
+
+208
+00:14:12,563 --> 00:14:13,857
+Cambió el reparto.
+
+209
+00:14:15,580 --> 00:14:17,632
+Hagamos una segunda vuelta.
+
+210
+00:14:18,043 --> 00:14:20,508
+Esta vez pongo el contraste en cero.
+
+211
+00:14:20,917 --> 00:14:24,606
+Mira las barras mientras
+recorremos las tres posiciones.
+
+212
+00:14:25,015 --> 00:14:27,196
+Cero grados, empate.
+
+213
+00:14:27,605 --> 00:14:29,515
+Noventa, empate.
+
+214
+00:14:29,925 --> 00:14:32,634
+Ciento ochenta, otra vez empate.
+
+215
+00:14:33,043 --> 00:14:35,626
+Esta vez el reparto medio se quedó fijo.
+
+216
+00:14:38,757 --> 00:14:40,397
+Recupera tu hoja.
+
+217
+00:14:40,808 --> 00:14:44,999
+En las dos pruebas encontramos
+doscientos por lado a noventa grados.
+
+218
+00:14:45,408 --> 00:14:49,355
+El empate aparece incluso cuando
+la interferencia es perfecta.
+
+219
+00:14:49,764 --> 00:14:53,221
+Ya tienes un contraejemplo
+al diagnóstico de tu colega.
+
+220
+00:14:53,630 --> 00:14:58,429
+Ahora vamos a calcular de dónde salen esas
+barras y cuándo puedes confiar en ellas.
+
+221
+00:15:00,500 --> 00:15:02,874
+Pongamos números a las flechas.
+
+222
+00:15:03,285 --> 00:15:08,237
+Cada una representa una amplitud,
+una cantidad que tiene longitud y ángulo.
+
+223
+00:15:08,646 --> 00:15:13,907
+Para la salida cero, el camino de arriba
+aporta una flecha de longitud un medio.
+
+224
+00:15:14,316 --> 00:15:17,373
+El de abajo, otra de longitud un medio.
+
+225
+00:15:17,782 --> 00:15:22,193
+Para sumarlas, lleva el origen
+de la segunda a la punta de la primera.
+
+226
+00:15:22,602 --> 00:15:26,626
+Si apuntan para el mismo lado,
+la longitud total es uno.
+
+227
+00:15:27,035 --> 00:15:32,438
+Si apuntan para lados opuestos, vuelves
+al punto de partida y la longitud es cero.
+
+228
+00:15:32,847 --> 00:15:37,000
+En ambos casos las flechas
+individuales tenían el mismo tamaño.
+
+229
+00:15:37,409 --> 00:15:40,004
+Lo que cambió fue su orientación relativa.
+
+230
+00:15:43,583 --> 00:15:45,493
+¿De dónde sale ese medio?
+
+231
+00:15:45,904 --> 00:15:50,311
+Para un divisor ideal equilibrado,
+la probabilidad de cada alternativa,
+
+232
+00:15:50,311 --> 00:15:53,175
+al medir justo allí, vale un medio.
+
+233
+00:15:53,584 --> 00:15:57,415
+La amplitud en magnitud vale
+la raíz cuadrada de un medio.
+
+234
+00:15:57,824 --> 00:16:00,445
+Es la cantidad cuyo cuadrado da un medio.
+
+235
+00:16:07,023 --> 00:16:12,271
+Para llegar por una ruta a una salida
+concreta, intervienen dos divisores.
+
+236
+00:16:12,682 --> 00:16:16,783
+Multiplica uno sobre raíz de dos
+por uno sobre raíz de dos.
+
+237
+00:16:17,192 --> 00:16:18,806
+Obtienes un medio.
+
+238
+00:16:19,215 --> 00:16:22,479
+Ese es el largo de cada
+flecha que llegó a la suma.
+
+239
+00:16:22,888 --> 00:16:26,965
+Los signos y los giros recogen
+la fase que asignamos a cada camino.
+
+240
+00:16:30,500 --> 00:16:35,091
+La regla de Born nos indica cómo pasar
+de la amplitud a una probabilidad.
+
+241
+00:16:35,502 --> 00:16:39,590
+Toma la longitud de la flecha
+resultante y elévala al cuadrado.
+
+242
+00:16:39,999 --> 00:16:41,871
+Uno al cuadrado da uno.
+
+243
+00:16:42,280 --> 00:16:44,293
+Cero al cuadrado da cero.
+
+244
+00:16:44,703 --> 00:16:48,726
+¿Qué ocurre si las dos flechas
+de un medio quedan perpendiculares?
+
+245
+00:16:49,136 --> 00:16:51,433
+Dibuja el triángulo que forman.
+
+246
+00:16:51,842 --> 00:16:57,167
+Según el teorema de Pitágoras, la longitud
+al cuadrado es un cuarto más un cuarto.
+
+247
+00:16:57,576 --> 00:16:59,113
+Eso da un medio.
+
+248
+00:16:59,522 --> 00:17:02,141
+Es justo el empate de los contadores.
+
+249
+00:17:02,550 --> 00:17:06,352
+Si hubiéramos elevado cada longitud
+al cuadrado antes de sumar,
+
+250
+00:17:06,352 --> 00:17:10,816
+habríamos predicho un empate incluso
+cuando las flechas estaban alineadas.
+
+251
+00:17:14,185 --> 00:17:16,109
+Tienes treinta segundos.
+
+252
+00:17:16,519 --> 00:17:20,365
+Dibuja las tres sumas y calcula
+el cuadrado de cada resultante.
+
+253
+00:17:50,445 --> 00:17:52,033
+Comprueba tu hoja.
+
+254
+00:17:52,457 --> 00:17:54,612
+Uno, un medio y cero.
+
+255
+00:17:55,034 --> 00:17:58,415
+La clave fue decidir qué sumar
+antes de elevar al cuadrado.
+
+256
+00:18:00,500 --> 00:18:04,356
+Para leer el siguiente dibujo
+basta pensar en coordenadas.
+
+257
+00:18:04,767 --> 00:18:08,198
+Marca dos direcciones
+perpendiculares en una hoja.
+
+258
+00:18:08,607 --> 00:18:11,819
+Esas dos direcciones forman una base del plano.
+
+259
+00:18:12,228 --> 00:18:17,193
+Si giramos los ejes, las coordenadas
+de una misma flecha pueden cambiar.
+
+260
+00:18:17,602 --> 00:18:19,316
+En el espacio de estados,
+
+261
+00:18:19,316 --> 00:18:24,512
+elegir una base de medición permite expresar
+qué alternativas queremos distinguir.
+
+262
+00:18:24,935 --> 00:18:28,494
+Una opción es distinguir
+el camino de arriba y el de abajo.
+
+263
+00:18:28,904 --> 00:18:33,569
+Otra es distinguir dos combinaciones
+de los caminos, su suma y su diferencia,
+
+264
+00:18:33,569 --> 00:18:35,389
+con la escala adecuada.
+
+265
+00:18:35,798 --> 00:18:39,772
+Esta última es la pregunta que hacemos
+al colocar el segundo divisor.
+
+266
+00:18:42,916 --> 00:18:44,749
+Mira la flecha blanca.
+
+267
+00:18:45,160 --> 00:18:49,673
+Imagina que bajamos una perpendicular
+desde su punta hasta cada eje.
+
+268
+00:18:50,082 --> 00:18:52,779
+Esas sombras nos dan sus componentes.
+
+269
+00:18:53,188 --> 00:18:56,851
+Voy a girar los ejes hasta
+que uno coincida con la flecha.
+
+270
+00:18:57,260 --> 00:19:00,435
+Observa cómo una sombra
+crece y la otra se encoge.
+
+271
+00:19:06,205 --> 00:19:11,685
+Para una flecha de longitud uno, al final
+toda la longitud está sobre el primer eje.
+
+272
+00:19:12,095 --> 00:19:14,354
+La otra proyección vale cero.
+
+273
+00:19:14,763 --> 00:19:17,988
+En nuestro ejemplo cuántico
+ocurre algo parecido.
+
+274
+00:19:18,397 --> 00:19:20,849
+La pareja de rutas sirve de base.
+
+275
+00:19:21,258 --> 00:19:23,719
+La pareja de suma y diferencia también,
+
+276
+00:19:23,719 --> 00:19:27,217
+una vez que hacemos que ambas
+direcciones tengan longitud uno.
+
+277
+00:19:30,500 --> 00:19:34,794
+Proyectar es tomar la componente
+de una flecha en una dirección elegida.
+
+278
+00:19:35,205 --> 00:19:40,402
+La componente del estado en la dirección
+asociada a cada resultado nos da su amplitud.
+
+279
+00:19:40,811 --> 00:19:44,432
+En nuestro aparato ideal, para
+calcular la longitud al cuadrado
+
+280
+00:19:44,432 --> 00:19:48,778
+de la suma usamos los dos lados
+de medio y el ángulo entre ellos.
+
+281
+00:19:49,187 --> 00:19:54,023
+Son dos cuartos más dos veces un medio
+por un medio por el coseno del ángulo.
+
+282
+00:19:54,432 --> 00:19:58,971
+Al simplificar queda uno más
+el coseno, todo dividido entre dos.
+
+283
+00:19:59,380 --> 00:20:02,695
+Para el detector uno cambia
+el signo frente al coseno.
+
+284
+00:20:03,105 --> 00:20:06,576
+Suma ambas probabilidades y
+comprueba que obtienes uno.
+
+285
+00:20:11,202 --> 00:20:13,859
+Sigue la primera línea de la pantalla.
+
+286
+00:20:14,270 --> 00:20:18,796
+Cada símbolo entre una barra y una punta
+representa un estado de camino.
+
+287
+00:20:19,206 --> 00:20:24,260
+El factor exponencial representa una flecha
+de longitud uno girada un ángulo fi.
+
+288
+00:20:24,670 --> 00:20:27,613
+La raíz de dos mantiene normalizado el estado.
+
+289
+00:20:36,134 --> 00:20:38,354
+Ahora lee la segunda línea.
+
+290
+00:20:38,764 --> 00:20:42,685
+La salida cero recoge la suma
+y la uno, la diferencia.
+
+291
+00:20:43,094 --> 00:20:48,497
+Multiplicar la escala del estado por la de cada
+dirección deja un dos en el denominador.
+
+292
+00:20:48,906 --> 00:20:52,930
+Si prefieres el dibujo,
+reconoce las dos flechas de medio.
+
+293
+00:20:53,339 --> 00:20:56,965
+Las dos maneras de calcular
+tienen que dar la misma respuesta.
+
+294
+00:21:00,500 --> 00:21:03,158
+Volvamos al diagnóstico de tu colega.
+
+295
+00:21:03,569 --> 00:21:06,613
+A noventa grados, el coseno vale cero.
+
+296
+00:21:07,022 --> 00:21:12,116
+Así que el modelo con interferencia perfecta
+predice un medio para cada detector.
+
+297
+00:21:12,525 --> 00:21:16,033
+Ahora piensa en la mezcla
+que preparábamos con una moneda.
+
+298
+00:21:16,442 --> 00:21:21,909
+Cada ruta por separado entra en un divisor
+equilibrado y se reparte por mitades en promedio.
+
+299
+00:21:22,319 --> 00:21:25,196
+También esperamos doscientos clics por lado.
+
+300
+00:21:25,605 --> 00:21:29,770
+Dos explicaciones diferentes acaban
+de hacer la misma predicción.
+
+301
+00:21:30,179 --> 00:21:34,757
+¿Resolverías el desacuerdo repitiendo
+un millón de veces el mismo ajuste?
+
+302
+00:21:35,166 --> 00:21:40,159
+Estimarías mejor esa proporción, pero
+seguirías sin distinguir los dos modelos.
+
+303
+00:21:43,129 --> 00:21:46,431
+Ahora sí, abre tu libreta en la primera apuesta.
+
+304
+00:21:46,841 --> 00:21:49,203
+Imagina dos cajas cerradas.
+
+305
+00:21:49,612 --> 00:21:52,631
+Una tiene el montaje con contraste perfecto.
+
+306
+00:21:53,040 --> 00:21:55,028
+La otra prepara la mezcla.
+
+307
+00:21:55,437 --> 00:21:58,198
+Elegimos una caja sin decirte cuál.
+
+308
+00:21:58,607 --> 00:22:01,974
+Solo puedes consultar una fila
+adicional de la tabla.
+
+309
+00:22:02,383 --> 00:22:04,218
+Decide qué fila destapar.
+
+310
+00:22:09,665 --> 00:22:12,268
+Si pediste cero grados o ciento ochenta,
+
+311
+00:22:12,268 --> 00:22:16,511
+elegiste un caso en el que las medias
+difieren en doscientos clics.
+
+312
+00:22:16,921 --> 00:22:21,251
+Si pediste de nuevo noventa, descubriste
+por qué la precisión y la capacidad
+
+313
+00:22:21,251 --> 00:22:24,901
+de distinguir estas cajas
+son dos problemas diferentes.
+
+314
+00:22:25,311 --> 00:22:27,365
+Nos queda revisar la calibración.
+
+315
+00:22:30,500 --> 00:22:34,575
+En el aula, mueve la fase
+a cero y el contraste al máximo.
+
+316
+00:22:34,986 --> 00:22:36,896
+Mira el primer contador.
+
+317
+00:22:37,306 --> 00:22:40,801
+Ahora baja el contraste
+a cero, sin tocar la fase.
+
+318
+00:22:41,210 --> 00:22:43,894
+Pasaste de cuatrocientos a doscientos.
+
+319
+00:22:44,303 --> 00:22:48,830
+Acabas de encontrar una medición
+en la que las dos explicaciones discrepan.
+
+320
+00:22:49,239 --> 00:22:53,095
+El argumento depende de conocer
+bien el cero del instrumento.
+
+321
+00:22:53,504 --> 00:22:59,358
+Si la referencia estuviera corrida un cuarto
+de vuelta, podrías caer otra vez en un empate.
+
+322
+00:22:59,767 --> 00:23:04,190
+Para evitarlo, recorre varios
+ángulos y dibuja los resultados.
+
+323
+00:23:04,600 --> 00:23:09,334
+Una curva que sube y baja y una línea
+horizontal cuentan historias diferentes.
+
+324
+00:23:11,915 --> 00:23:15,333
+Imagina que la escala está
+corrida noventa grados.
+
+325
+00:23:15,744 --> 00:23:19,639
+Cuando crees seleccionar cero,
+el aparato usa noventa.
+
+326
+00:23:20,048 --> 00:23:24,162
+Cuando crees seleccionar ciento
+ochenta, usa doscientos setenta.
+
+327
+00:23:24,571 --> 00:23:28,120
+Las dos lecturas pueden empatar
+con un contraste perfecto.
+
+328
+00:23:32,845 --> 00:23:35,425
+Añade el punto intermedio en la perilla.
+
+329
+00:23:35,836 --> 00:23:39,447
+Marcamos noventa y el aparato
+trabaja en ciento ochenta.
+
+330
+00:23:39,856 --> 00:23:41,780
+Ahí aparece el mínimo.
+
+331
+00:23:42,189 --> 00:23:48,365
+En un barrido completo, desplazar la referencia
+mueve los máximos a lo largo del eje horizontal.
+
+332
+00:23:48,774 --> 00:23:53,532
+Reducir el contraste cambia la distancia
+vertical entre máximos y mínimos.
+
+333
+00:23:53,942 --> 00:23:57,697
+Distingue esos dos movimientos
+antes de interpretar una curva.
+
+334
+00:24:00,500 --> 00:24:03,338
+Hasta ahora comparamos los dos extremos.
+
+335
+00:24:03,749 --> 00:24:06,755
+En la práctica el contraste puede ser parcial.
+
+336
+00:24:07,164 --> 00:24:11,880
+Se llama visibilidad a la diferencia
+entre el máximo y el mínimo de una salida,
+
+337
+00:24:11,880 --> 00:24:13,649
+dividida entre su suma.
+
+338
+00:24:14,058 --> 00:24:17,799
+Usa siempre la misma salida
+y series comparables.
+
+339
+00:24:18,208 --> 00:24:20,363
+Hagamos un ejemplo juntos.
+
+340
+00:24:20,772 --> 00:24:24,190
+Trescientos clics como
+máximo y cien como mínimo.
+
+341
+00:24:24,600 --> 00:24:26,742
+La diferencia es doscientos.
+
+342
+00:24:27,151 --> 00:24:29,487
+La suma, cuatrocientos.
+
+343
+00:24:29,896 --> 00:24:32,747
+Dividimos y obtenemos cero punto cinco.
+
+344
+00:24:33,156 --> 00:24:38,018
+¿Qué ocurriría si repitiéramos el doble
+de ensayos y ambas cuentas se duplicaran?
+
+345
+00:24:38,440 --> 00:24:42,128
+Numerador y denominador
+crecerían por el mismo factor.
+
+346
+00:24:42,538 --> 00:24:45,172
+La visibilidad seguiría siendo la misma.
+
+347
+00:24:48,534 --> 00:24:50,805
+Prueba con un segundo registro.
+
+348
+00:24:51,216 --> 00:24:55,704
+Anota doscientos cuarenta como
+máximo y ciento sesenta como mínimo.
+
+349
+00:24:56,113 --> 00:24:59,286
+Calcula primero la diferencia y después la suma.
+
+350
+00:24:59,695 --> 00:25:01,118
+¿Qué fracción resulta?
+
+351
+00:25:07,294 --> 00:25:10,609
+La diferencia vale ochenta
+y la suma cuatrocientos.
+
+352
+00:25:11,019 --> 00:25:13,832
+La visibilidad vale cero punto dos.
+
+353
+00:25:14,241 --> 00:25:17,324
+El contraste es menor que en el primer ejemplo.
+
+354
+00:25:17,733 --> 00:25:22,595
+Si todos los conteos fueran cero,
+el denominador también sería cero.
+
+355
+00:25:23,004 --> 00:25:27,030
+Haría falta recuperar la señal
+antes de informar una visibilidad.
+
+356
+00:25:30,500 --> 00:25:33,815
+Ahora multiplicamos
+el coseno por la visibilidad.
+
+357
+00:25:34,226 --> 00:25:40,286
+Con una visibilidad de un medio, la fase cero
+nos da uno más un medio, dividido entre dos.
+
+358
+00:25:40,695 --> 00:25:43,146
+La probabilidad es tres cuartos.
+
+359
+00:25:43,556 --> 00:25:48,198
+En cuatrocientos ensayos esperamos
+trescientos clics en el detector cero.
+
+360
+00:25:48,607 --> 00:25:52,154
+La otra salida recibe el cuarto restante, cien.
+
+361
+00:25:52,563 --> 00:25:57,464
+A ciento ochenta grados el coseno vale
+menos uno y las cantidades se invierten.
+
+362
+00:25:57,873 --> 00:26:00,930
+A noventa grados el coseno vuelve a ser cero.
+
+363
+00:26:01,339 --> 00:26:06,497
+¿Ves por qué el empate tampoco podía decirnos
+si quedaba un poquito de interferencia?
+
+364
+00:26:06,906 --> 00:26:10,855
+Ese ángulo oculta cualquier valor
+de la visibilidad en este modelo.
+
+365
+00:26:12,876 --> 00:26:16,063
+Vuelve al caso de visibilidad cero punto cinco.
+
+366
+00:26:16,473 --> 00:26:18,951
+Esta vez elige sesenta grados.
+
+367
+00:26:19,360 --> 00:26:21,361
+El coseno vale un medio.
+
+368
+00:26:21,770 --> 00:26:25,007
+Primero, multiplica un medio por un medio.
+
+369
+00:26:25,417 --> 00:26:26,580
+Un cuarto.
+
+370
+00:26:26,989 --> 00:26:29,943
+Después suma uno y divide todo entre dos.
+
+371
+00:26:30,352 --> 00:26:32,136
+Obtenemos cinco octavos.
+
+372
+00:26:35,822 --> 00:26:39,356
+Cinco octavos de cuatrocientos
+son doscientos cincuenta.
+
+373
+00:26:39,767 --> 00:26:42,631
+Quedan ciento cincuenta para la otra salida.
+
+374
+00:26:43,040 --> 00:26:45,904
+Verifica las dos comprobaciones de siempre.
+
+375
+00:26:46,313 --> 00:26:49,293
+Las probabilidades están entre cero y uno.
+
+376
+00:26:49,702 --> 00:26:53,133
+Los dos conteos medios
+suman el total de intentos.
+
+377
+00:26:53,542 --> 00:26:58,174
+Guarda este procedimiento para el último
+problema, donde cambiará el contraste.
+
+378
+00:27:00,500 --> 00:27:05,784
+Imagina que hacemos tres tandas de cuatrocientos
+ensayos en las mismas condiciones y obtenemos
+
+379
+00:27:05,784 --> 00:27:11,392
+doscientos noventa y uno, trescientos cinco y
+trescientos cuatro clics en la primera salida.
+
+380
+00:27:11,803 --> 00:27:13,675
+Son números de ejemplo.
+
+381
+00:27:14,084 --> 00:27:19,693
+El promedio de las tres tandas da trescientos,
+pero ninguna dio trescientos por separado.
+
+382
+00:27:20,102 --> 00:27:24,023
+En el simulador del aula las barras
+muestran la media esperada.
+
+383
+00:27:24,432 --> 00:27:26,739
+En un experimento tendrías que registrar
+
+384
+00:27:26,739 --> 00:27:30,917
+también el tamaño de cada tanda y
+la dispersión de los resultados.
+
+385
+00:27:31,326 --> 00:27:37,182
+Una diferencia de dos clics puede ser perfectamente
+compatible con la variación entre repeticiones.
+
+386
+00:27:40,959 --> 00:27:44,364
+Anota arriba de las tres
+columnas el ajuste común.
+
+387
+00:27:44,775 --> 00:27:50,668
+Cero grados, visibilidad de un medio y
+cuatrocientos intentos independientes por tanda.
+
+388
+00:27:51,077 --> 00:27:56,299
+Con una probabilidad de tres cuartos podemos
+calcular la dispersión típica de la cuenta.
+
+389
+00:27:56,708 --> 00:28:00,951
+Multiplica cuatrocientos por tres
+cuartos y por el cuarto restante.
+
+390
+00:28:01,360 --> 00:28:04,999
+La raíz cuadrada de ese producto
+da cerca de nueve clics.
+
+391
+00:28:11,946 --> 00:28:17,993
+Por eso una primera tanda con nueve clics por debajo
+del promedio resulta razonable en este modelo.
+
+392
+00:28:18,403 --> 00:28:22,450
+Si todas las tandas se alejaran
+sistemáticamente hacia el mismo lado,
+
+393
+00:28:22,450 --> 00:28:26,965
+revisaríamos la fuente, el ajuste
+y la respuesta de los instrumentos.
+
+394
+00:28:30,500 --> 00:28:32,526
+Vamos a romper un supuesto.
+
+395
+00:28:32,937 --> 00:28:36,742
+Ahora el detector uno solo
+registra la mitad de lo que recibe.
+
+396
+00:28:37,151 --> 00:28:41,458
+A noventa grados la luz se sigue
+repartiendo por mitades en promedio.
+
+397
+00:28:41,868 --> 00:28:46,574
+De los cuatrocientos intentos,
+el detector cero registra doscientos.
+
+398
+00:28:46,984 --> 00:28:49,332
+El detector uno registra cien.
+
+399
+00:28:49,741 --> 00:28:51,098
+Faltan cien.
+
+400
+00:28:51,520 --> 00:28:54,396
+Esos ensayos sin clic también se cuentan.
+
+401
+00:28:54,806 --> 00:28:58,723
+Si pregunto qué fracción de los intentos
+terminó en el detector cero,
+
+402
+00:28:58,723 --> 00:29:02,206
+respondes doscientos entre
+cuatrocientos, un medio.
+
+403
+00:29:02,615 --> 00:29:06,288
+Si pregunto qué fracción de los clics
+registrados apareció allí,
+
+404
+00:29:06,288 --> 00:29:09,989
+respondes doscientos entre
+trescientos, dos tercios.
+
+405
+00:29:10,398 --> 00:29:14,592
+Antes de interpretar un porcentaje,
+identifica su denominador.
+
+406
+00:29:15,950 --> 00:29:20,438
+Podemos escribir esa pérdida como
+una medición con tres resultados.
+
+407
+00:29:20,849 --> 00:29:24,885
+La letra pi representa aquí
+el proyector de cada salida ideal.
+
+408
+00:29:25,295 --> 00:29:28,249
+El detector cero conserva todo su peso.
+
+409
+00:29:28,658 --> 00:29:33,186
+El de la salida uno reparte el suyo
+por mitades entre registro y ausencia.
+
+410
+00:29:35,640 --> 00:29:39,162
+Al sumar los tres efectos
+recuperamos la identidad.
+
+411
+00:29:39,572 --> 00:29:44,460
+Es una medida de operadores positivos,
+conocida por sus siglas en inglés.
+
+412
+00:29:44,869 --> 00:29:48,132
+Incluimos la ausencia como resultado del ensayo.
+
+413
+00:29:48,542 --> 00:29:54,705
+Solo suponemos pérdidas en el segundo detector,
+sin fondo y con un fotón emitido por intento.
+
+414
+00:29:55,114 --> 00:29:58,740
+Si la fuente también fallara,
+habría que ampliar el modelo.
+
+415
+00:30:00,600 --> 00:30:03,387
+Entramos a la discusión de investigación.
+
+416
+00:30:03,797 --> 00:30:05,769
+¿Podrían dos estados cuánticos puros
+
+417
+00:30:05,769 --> 00:30:10,038
+distintos describir a veces
+la misma realidad física subyacente?
+
+418
+00:30:10,447 --> 00:30:11,968
+El teorema de Pusey,
+
+419
+00:30:11,968 --> 00:30:17,164
+Barrett y Rudolph limita esa posibilidad
+en modelos con independencia de preparación.
+
+420
+00:30:17,573 --> 00:30:20,537
+Si dos sistemas se preparan independientemente,
+
+421
+00:30:20,537 --> 00:30:25,295
+se supone que sus estados físicos
+subyacentes también son independientes.
+
+422
+00:30:25,705 --> 00:30:30,228
+Bajo ese supuesto, el solapamiento
+de las distribuciones de estados físicos
+
+423
+00:30:30,228 --> 00:30:35,205
+para preparaciones puras distintas entra
+en conflicto con las predicciones cuánticas.
+
+424
+00:30:35,614 --> 00:30:39,524
+Nuestra tabla de clics por sí sola
+no pone a prueba ese supuesto.
+
+425
+00:30:40,884 --> 00:30:46,119
+Ya sabes predecir varias distribuciones
+a partir de una preparación y una medición.
+
+426
+00:30:46,530 --> 00:30:50,129
+¿Decide eso qué es en la naturaleza
+el estado cuántico?
+
+427
+00:30:50,538 --> 00:30:56,160
+Esta tabla es compatible con una regla
+de predicción, pero deja abierta esa discusión.
+
+428
+00:30:56,569 --> 00:30:59,974
+Hay algo que sí podemos
+investigar con nuestro aparato.
+
+429
+00:31:00,383 --> 00:31:03,231
+Ante un déficit de cien clics en una salida,
+
+430
+00:31:03,231 --> 00:31:07,294
+¿cómo averiguar si la causa está
+en el detector o en la luz que le llega?
+
+431
+00:31:07,716 --> 00:31:13,067
+Piensa en una operación que permita mover uno
+de los sospechosos y dejar el otro en su sitio.
+
+432
+00:31:13,476 --> 00:31:16,832
+Si puedes, dibuja tu propuesta antes de seguir.
+
+433
+00:31:19,050 --> 00:31:20,574
+Tienes un minuto.
+
+434
+00:31:20,985 --> 00:31:23,178
+Dibuja los dos detectores.
+
+435
+00:31:23,588 --> 00:31:27,755
+Pon una letra a cada aparato para
+poder reconocerlo si cambia de lugar.
+
+436
+00:31:39,050 --> 00:31:41,115
+Escribe dos hipótesis.
+
+437
+00:31:41,526 --> 00:31:44,209
+Una atribuye el déficit al instrumento.
+
+438
+00:31:44,619 --> 00:31:47,186
+La otra, a la luz que recibe.
+
+439
+00:31:47,595 --> 00:31:50,345
+Elige una sola modificación del montaje.
+
+440
+00:31:59,050 --> 00:32:03,808
+Antes de ver la solución, anota qué
+resultado esperarías en cada caso.
+
+441
+00:32:04,219 --> 00:32:06,750
+Conserva el mismo número de intentos.
+
+442
+00:32:19,400 --> 00:32:23,179
+Intercambia los detectores sin
+cambiar el resto del montaje.
+
+443
+00:32:23,590 --> 00:32:28,374
+Si la pérdida viaja con el instrumento,
+conviene revisar su eficiencia.
+
+444
+00:32:28,783 --> 00:32:33,941
+Si permanece en la misma salida,
+revisa el camino óptico y la alineación.
+
+445
+00:32:34,350 --> 00:32:38,168
+Comprueba que la fuente se mantuvo
+estable durante la comparación.
+
+446
+00:32:38,577 --> 00:32:41,196
+Este tipo de prueba se llama control.
+
+447
+00:32:41,605 --> 00:32:44,054
+Su utilidad está en que permite anticipar qué
+
+448
+00:32:44,054 --> 00:32:48,400
+debería cambiar y qué debería
+permanecer igual bajo cada explicación.
+
+449
+00:32:48,809 --> 00:32:52,971
+La misma costumbre nos va a servir
+cuando comparemos memorias cuánticas,
+
+450
+00:32:52,971 --> 00:32:57,564
+sensores de campo magnético y propuestas
+para resolver un problema industrial.
+
+451
+00:33:00,500 --> 00:33:02,333
+Una advertencia final.
+
+452
+00:33:02,744 --> 00:33:06,201
+La luz clásica también puede
+producir interferencia.
+
+453
+00:33:06,610 --> 00:33:11,523
+Ver una curva de intensidad con máximos
+y mínimos sirve para medir contraste.
+
+454
+00:33:11,932 --> 00:33:17,322
+Por sí sola, esa curva no certifica
+que la fuente entregue fotones de uno en uno.
+
+455
+00:33:17,731 --> 00:33:20,540
+Para estudiar esa propiedad
+se puede dividir la señal
+
+456
+00:33:20,540 --> 00:33:24,625
+y buscar coincidencias entre dos
+detectores en una ventana de tiempo,
+
+457
+00:33:24,625 --> 00:33:28,636
+considerando también el fondo y
+la respuesta de los instrumentos.
+
+458
+00:33:29,045 --> 00:33:32,438
+Aquí supusimos desde el inicio una fuente ideal.
+
+459
+00:33:32,847 --> 00:33:36,626
+Todo lo que acabamos de ver
+son cálculos y datos simulados.
+
+460
+00:33:37,035 --> 00:33:39,849
+No hemos observado una fuente de laboratorio.
+
+461
+00:33:42,243 --> 00:33:46,138
+Imagina dos sensores a la salida
+de un divisor adicional.
+
+462
+00:33:46,548 --> 00:33:51,191
+Abres una ventana muy corta y preguntas
+cuántas veces se activan juntos.
+
+463
+00:33:51,600 --> 00:33:57,557
+Un fotón individual ideal, sin fondo, solo
+puede producir un registro en uno de ellos.
+
+464
+00:33:57,966 --> 00:34:02,636
+En un ensayo real también necesitas
+conocer la tasa de pulsos de cada lado.
+
+465
+00:34:07,012 --> 00:34:12,969
+Una fuente muy débil puede producir poquísimas
+coincidencias simplemente porque casi nunca emite.
+
+466
+00:34:13,380 --> 00:34:16,447
+Por eso comparamos la frecuencia
+de detecciones conjuntas
+
+467
+00:34:16,447 --> 00:34:20,058
+con la que esperaríamos de dos
+detecciones independientes.
+
+468
+00:34:20,467 --> 00:34:24,350
+Esa comparación exige
+suficientes ensayos y controles.
+
+469
+00:34:24,759 --> 00:34:27,857
+El patrón de franjas respondía a otra pregunta.
+
+470
+00:34:30,590 --> 00:34:34,794
+Termina la primera clase de Cuántica,
+tecnología y ciencia.
+
+471
+00:34:35,205 --> 00:34:39,242
+Ya puedes explicar por qué
+un empate aislado era insuficiente.
+
+472
+00:34:39,651 --> 00:34:42,141
+Abre la práctica de luz y medición.
+
+473
+00:34:42,550 --> 00:34:46,561
+Te esperan cuatrocientos intentos
+por ajuste y nuevos extremos.
+
+474
+00:34:46,970 --> 00:34:51,394
+Calcula la visibilidad con el máximo
+y el mínimo del detector cero.
+
+475
+00:34:51,803 --> 00:34:55,685
+Usa el coseno de sesenta
+grados, que vale un medio.
+
+476
+00:34:56,094 --> 00:35:01,342
+Calcula cuántos clics esperas y elige
+la conclusión que defenderías ante tu colega.
+
+477
+00:35:01,751 --> 00:35:03,262
+Pulsa comprobar.
+
+478
+00:35:03,671 --> 00:35:08,121
+Si algo falla, tendrás una pista
+y podrás volver a intentarlo.
+
+479
+00:35:08,530 --> 00:35:12,640
+Al resolver los dos pasos podrás
+descargar tu insignia de práctica,
+
+480
+00:35:12,640 --> 00:35:15,455
+un logro personal sin verificación externa.
+
+481
+00:35:17,115 --> 00:35:19,695
+Te quedan dos caminos para practicar.
+
+482
+00:35:20,106 --> 00:35:24,517
+Primero, dedica quince minutos
+al ejercicio numérico del aula.
+
+483
+00:35:24,926 --> 00:35:28,962
+Busca «Apaga la salida B»
+en la sección de juegos.
+
+484
+00:35:29,372 --> 00:35:33,872
+Gana la partida, encuentra la pista
+y responde las dos preguntas.
+
+485
+00:35:34,281 --> 00:35:38,821
+Podrás descargar al instante tu
+microcredencial personal de autoevaluación.
+
+486
+00:35:39,230 --> 00:35:43,473
+Es distinta de la insignia de práctica
+y carece de validez oficial.
+
+487
+00:35:43,882 --> 00:35:46,928
+Los dos recorridos permiten volver a intentarlo.
+
+488
+00:35:50,050 --> 00:35:53,829
+En el día dos dejamos una pista
+sobre el camino de la luz.
+
+489
+00:35:54,238 --> 00:35:57,220
+¿Cambiará lo que vemos
+aunque nadie lea esa pista?
