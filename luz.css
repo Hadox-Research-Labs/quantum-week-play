@@ -1,0 +1,152 @@
+/* Hadox Games · Hadox Research Labs 2026 · MIT */
+:root{--tinta:#071723;--borde:#294554;--hielo:#eaf8ff;--aqua:#83f4dc;--plata:#b0c8d6;--cobre:#ffc08e}
+body{background:#f6f9fa;color:#132f3f}
+#observatorio{background:var(--tinta);color:var(--hielo);font-family:"Segoe UI",system-ui,sans-serif;overflow-wrap:break-word}
+#cabina,#jugar{max-width:1180px;padding-inline:clamp(17px,4vw,56px);margin:auto}
+#cabina{background:none;padding-block:27px 18px}
+.origen,.enlaces,.fila,#sel,#pasos,#camino,.obtenida,.piePremio,.luz-label,.mando,.enrutador,.paradas,.posiciones,.bits>div,#vitrina,.listaLogros a{display:flex;align-items:center}
+.origen,.fila,#pasos,.luz-label,.listaLogros a{justify-content:space-between}
+.origen{gap:9px 18px;flex-wrap:wrap}
+#cabina small,.firma,.letra,.obtenida span,#contador,.dosis,#camino{font:600 12px/1.4 'Cascadia Mono',Consolas,monospace;letter-spacing:.055em}
+#cabina small,.letra,.obtenida span{color:var(--aqua)}
+#cabina h1{font:normal clamp(26px,3.2vw,42px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:6px 0 9px}
+.autor{color:var(--plata);font-size:15px}.autor span,.firma b{color:var(--cobre)}
+#observatorio a,#observatorio summary{color:var(--aqua);text-decoration:none}
+#observatorio a:hover{text-decoration:underline}
+.enlaces{flex-wrap:wrap;gap:0 17px}
+#cabina .enlaces a{display:flex;align-items:center;padding:0;background:none;font:600 15px "Segoe UI",system-ui,sans-serif;color:var(--hielo);min-height:44px}
+#cabina #medallero{color:var(--aqua)}
+#jugar{padding-bottom:24px}
+.fila,#pasos{border-block:1px solid var(--borde);min-height:65px;gap:6px}
+.firma{color:var(--plata);white-space:nowrap}
+#sel{gap:5px}
+#sel a{height:44px;width:44px;display:grid;place-items:center;color:var(--plata);font:600 16px Consolas,monospace;position:relative}
+#sel a[aria-current]{color:var(--aqua);box-shadow:inset 0 -3px var(--aqua)}
+#sel .win:after{content:"";position:absolute;top:3px;right:6px;background:var(--cobre);width:6px;height:6px;border-radius:50%}
+#contador{color:var(--cobre);text-align:right;min-width:95px}
+#contador:before{content:"Logros   "}
+#mesa{display:grid;grid-template-columns:36% minmax(0,1fr);gap:7%;align-items:center;min-height:475px;padding-block:25px 29px}
+#mesa h2,#coleccion h2{font:650 clamp(36px,4.3vw,59px)/1.02 "Segoe UI",system-ui,sans-serif;letter-spacing:-.049em;text-wrap:balance;margin:15px 0 19px}
+#mesa h3{font-size:clamp(21px,2.2vw,29px);font-weight:600;letter-spacing:-.02em;line-height:1.22;text-wrap:balance}
+#mesa h2:focus{outline:none}
+#mesa p{font-size:clamp(16px,1.45vw,19px);line-height:1.46;color:#d8e7f0}
+#mesa .ayuda{border:0;font-size:16px}
+#mesa .ayuda p{font-size:16px;padding-left:15px;border-left:2px solid var(--cobre)}
+.ayuda summary,.fuentes a,.piePremio a{min-height:44px}
+.fuentes a{display:inline-flex;align-items:center}
+#mesa button,#mesa a,#observatorio input{font-size:16px}
+#mesa button,#observatorio input{min-height:46px}
+#mesa button,#registro button{border-radius:9px;transition:background-color .15s,color .15s}
+#observatorio button:hover{filter:brightness(1.12)}
+#observatorio button:disabled{opacity:.5;cursor:default}
+#escena{min-width:0}
+#universo{margin-bottom:7px}
+.mundo{display:block;width:100%;max-height:322px;font:600 18px "Segoe UI",system-ui,sans-serif}
+.objetivo{display:block;padding:12px 0 8px;font-size:15px;font-weight:500;line-height:1.35}
+.salto{display:none}
+#observatorio .buscar,.volverPista{display:flex;align-items:center;gap:12px;width:fit-content;text-decoration:none;border:1px solid #427382;border-radius:8px;padding:10px 14px;min-height:46px;margin:12px 0}
+.volverPista .gema{width:40px}
+#panel .hallada{font-size:16px;border-left:2px solid var(--cobre);padding-left:12px}
+.mundo .trazo{stroke-dasharray:10 14;animation:flujo 1.2s linear infinite}
+@keyframes flujo{to{stroke-dashoffset:-48}}
+@keyframes premio{from{transform:scale(.85) rotate(-20deg)}to{transform:scale(1)}}
+#escena .lanzar{width:100%;background:var(--aqua);color:#06212b;min-height:52px;margin:8px 0 0;font-weight:750}
+#escena .suave,#mesa .suave{background:#173347;color:var(--hielo);border:1px solid #3d6174}
+#escena .suave{width:100%}
+#escena input[type=text]{width:100%;background:#112f43;border-color:#426179;color:var(--hielo);display:block;margin:5px 0}
+#escena label{font-size:15px;font-weight:550}
+.luz-label output{font:650 20px 'Cascadia Mono',Consolas,monospace;color:var(--aqua)}
+.mando{gap:14px;color:var(--plata);font:14px Consolas,monospace}
+.mando input[type=range]{accent-color:var(--aqua);height:44px;min-width:0;margin:0;cursor:pointer}
+#camino{gap:clamp(14px,3vw,35px);color:var(--plata);text-transform:uppercase}
+#camino .active{color:var(--cobre)}
+#pasos{border-bottom:0;min-height:56px}
+#pasos a{display:flex;align-items:center;min-height:44px;font-size:15px;white-space:nowrap}
+#aviso{color:var(--cobre)}
+.informe:not(:empty){font-size:16px;line-height:1.4;color:var(--cobre);padding:10px 0}
+.acertado .informe:not(:empty){color:var(--aqua)}
+#escena .dosis{font-size:14px;text-align:center;color:var(--cobre);margin:10px 0}
+.enrutador,.paradas,.posiciones{gap:5px}
+#escena .paradas button,#escena .posiciones button{padding:0;flex:1}
+#escena .enrutador button{padding-inline:6px}
+.bits>div{justify-content:center;gap:12px;margin-bottom:11px}
+.bits span{font:600 22px Consolas,monospace;width:28px;color:var(--plata)}
+#escena .bit{font:500 32px Consolas,monospace;width:21%;max-width:100px;padding:13px 0}
+.b1{color:var(--aqua);background:#0f3c40;border:1px solid #328d82}.b0{color:var(--cobre);background:#432f2c;border:1px solid #a46342}
+.opcionesLuz{display:grid;gap:10px;margin:20px 0 8px}
+#escena .elegir{display:flex;gap:14px;align-items:center;text-align:left;line-height:1.35;min-height:57px;color:var(--hielo);background:#122f41;border:1px solid #355567}
+.elegir b{color:var(--aqua);font-family:Consolas,monospace}
+#escena .elegir.fallo{border-color:var(--cobre)}
+.obtenida{gap:21px;margin-bottom:12px}.obtenida .gema{width:110px;flex:none;animation:premio .6s ease-out}
+.obtenida h3{margin:4px 0 0}.piePremio{gap:16px;flex-wrap:wrap}
+.piePremio a{display:inline-flex;align-items:center}
+#escena .imagenGuardada{margin:15px 0}
+#escena .imagenGuardada img,#registro img{width:100%;height:auto}
+#enlaceLogro{margin-top:12px}
+#escena .retoAmigos{margin-top:16px;border-color:var(--borde)}
+#escena .retoAmigos p{font-size:15px;white-space:pre-line;overflow-wrap:anywhere;user-select:all}
+#escena .retoAmigos div{display:flex;gap:10px}
+#escena .retoAmigos button{padding:8px 4px}
+#estadoReto{font-size:15px;color:var(--cobre)}
+#coleccion,#bienvenida,#mapa{padding-top:41px}
+#coleccion h2{font-size:clamp(28px,3vw,38px);margin-top:10px}
+#vitrina{gap:10px;justify-content:space-around;margin:22px 0}
+#vitrina a{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;min-height:60px;font-size:14px;text-decoration:none}
+#vitrina svg{width:100%;max-width:86px}
+.listaLogros a{min-height:50px;gap:8px;padding-block:7px;font-size:16px;color:#19384a;text-decoration:none;border-bottom:1px solid #d0dce0}
+.listaLogros b{color:#05675c;white-space:nowrap}
+#registro{margin-bottom:16px}#registro button{margin-top:14px}
+#mapa,#bienvenida{border-top:1px solid #d2dee2}
+#ruta em{font-size:.95rem}
+#conceptos{padding-bottom:20px}
+#observatorio :is(button,input,a,summary):focus-visible{outline:3px solid #ffbf7d;outline-offset:3px}
+@media(max-width:900px){
+ #mesa{grid-template-columns:40% minmax(0,1fr);gap:4%}
+ #contador{min-width:40px}
+ #contador:before{content:""}
+ #camino{gap:16px}
+ #cabina{padding-bottom:5px}
+ #escena .posiciones{display:grid;grid-template-columns:repeat(5,1fr)}
+}
+@media(max-width:730px){
+ #cabina{padding-top:15px}
+ .origen{display:block}
+ #cabina h1{font-size:clamp(21px,6.3vw,34px);margin:3px 0 6px}
+ .autor{font-size:clamp(12px,3.4vw,15px)}
+ .enlaces{justify-content:space-between;gap:0 10px;margin-top:4px}
+ #cabina .enlaces a{font-size:14px}
+ #cabina .enlaces a{font-size:clamp(12px,3.3vw,15px)}
+ .enlaces{column-gap:4px}
+ #cabina small,.letra,.firma,#contador{font-size:11px}
+ .fila{min-height:48px;justify-content:center;margin-inline:-10px}
+ #sel{width:100%;justify-content:space-between;gap:0;max-width:430px}
+ #sel a{flex:1}
+ .firma,#contador{display:none}
+ #mesa{display:block;min-height:0;padding-block:8px 17px}
+ .salto{display:block}
+ #observatorio .objetivo{font-size:clamp(12px,3.45vw,15px)}
+ #mesa h2{font-size:clamp(28px,7.6vw,38px);margin:5px 0 10px}
+ #mesa p{font-size:16px;line-height:1.34;margin-bottom:2px}
+ #mesa summary{padding:10px 0}
+ #mesa .ayuda p{margin-bottom:8px}
+ #escena{margin-top:8px}
+ .paso0 #escena{margin-top:0}
+ #camino{letter-spacing:0;font-size:11px;gap:0;justify-content:space-between;width:100%}
+ #pasos{flex-wrap:wrap;padding-top:12px}
+ #jugar{padding-bottom:6px}
+ #vitrina{gap:4px}
+ #vitrina a{font-size:11px}
+ .obtenida .gema{width:74px}
+ .obtenida{gap:12px}
+ .obtenida span{font-size:10px}
+ #mesa .obtenida h3{font-size:22px}
+ #escena .informe:not(:empty){font-size:15px}
+ .listaLogros a{font-size:14px}
+ #escena .posiciones{grid-template-columns:repeat(5,1fr)}
+ #coleccion,#bienvenida,#mapa{padding-top:26px}
+ #escena .lanzar{min-height:48px}
+ .piePremio{margin-top:12px}
+}
+@media(max-width:360px){#cabina .enlaces a{font-size:12px}.enlaces{column-gap:5px}#camino{font-size:10px}#cabina,#jugar{padding-inline:14px}#vitrina a{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#observatorio *{animation:none!important;transition:none!important}}
+
