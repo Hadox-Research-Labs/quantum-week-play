@@ -1,0 +1,147 @@
+Cuántica, tecnología y ciencia
+Día 2 de 7 · Entrelazamiento y entorno
+Edgar Valdés · Neurolitiks Advanced Studies · Hadox Research Labs
+Narración sintética de Jorge · Simulaciones y datos construidos
+
+01  ·  00:00  ·  La pista invisible
+Te voy a dar dos mandos. Con el azul puedes repartir la luz entre dos salidas. Con el amarillo puedes quitarle ese poder al azul. Vas a seguir viendo la misma cantidad de luz en total. ¿Qué cambió?
+Estás en Cuántica, tecnología y ciencia, el curso de Edgar Valdés en Neurolitiks Advanced Studies. Llegaste al día dos de siete. Entrelazamiento y entorno. Si empiezas aquí, un clic es un registro de un detector. En esta simulación enviamos luz por dos caminos que vuelven a juntarse. Ayer vimos que al girar el mando azul cambia la relación entre las ondas que llegan por esos caminos. Mira cómo sube una barra y baja la otra. A esa diferencia angular la llamamos fase. Ahora suma las dos barras.
+Tu turno · Suma los clics de ambas salidas.
+Voy a girar el mando amarillo. Deja una marca distinta en cada camino. Vuelve a probar el azul. ¿Perdimos luz o perdimos la posibilidad de repartirla con este control? Guarda tu respuesta. Hoy vas a aprender a leer la información que se esconde al sumar. Y después, en una segunda mesa, tendrás que decidir si un titular que promete mensajes instantáneos se sostiene con cuatro números.
+
+02  ·  01:30  ·  Sistema y entorno
+Traza un círculo en tu hoja. Dentro escribe camino. Fuera escribe polarización, mesa y aire. Acabas de tomar una decisión de física. Has elegido qué parte del mundo vas a describir en detalle. La llamaremos sistema. Las otras cosas que pueden interactuar con ella forman parte de su entorno. La frontera depende de la pregunta. Podríamos agrandar el círculo e incluir la polarización. En ese caso tendríamos que llevar dos cuentas. Dónde se detectó la luz y con qué polarización. Recuerda ese círculo. Cuando parezca que se ha perdido información, conviene preguntar de cuál de los dos dibujos estamos hablando.
+Vamos a darle un oficio a cada dibujo. Con el círculo pequeño trabajas en la recepción del laboratorio. Tu pantalla tiene dos contadores. Pregunto cuántas veces sonó el primero y puedes contestar. Pregunto cómo estaba orientada la luz en cada uno de esos registros y te faltan datos. En la mesa de al lado han instalado un instrumento que también analiza esa orientación. Ellos pueden agrupar las detecciones de otra manera. Si te pasan sus registros, ¿puedes reconstruir tu pantalla?
+Tu turno · ¿Puedes reconstruir el total a partir de los grupos?
+Sí, sumando grupos. Prueba a hacer el viaje de regreso.
+
+03  ·  03:00  ·  Un sistema abierto
+Imagina que dejas una bandeja de hielo sobre la mesa. Intercambia energía con la habitación. Es un sistema abierto. Ahora viene una posibilidad menos familiar. Un aparato puede quedar en estados diferentes según el camino de la luz, aunque en la salida sigamos contando el mismo número de fotones. Algo ha cambiado en el aparato y ese cambio contiene información. La tarea de hoy consiste en separar dos fenómenos. Una cosa es perder fotones. Otra cosa es perder el patrón que aparece cuando cambiamos el ángulo. Para distinguirlas anotaremos el total de clics y también la diferencia entre los dos detectores.
+En el estante hay dos cajas cerradas. Entran cuatrocientos fotones en cada una. La caja roja absorbe la mitad en promedio, por igual en ambos caminos. La blanca marca las rutas sin absorber nada. Llegan los informes. Uno dice cien y cien. El otro dice doscientos y doscientos. ¿Cuál pondrías encima de la caja roja? Tienes unos segundos.
+Tu turno · ¿En cuál de los informes faltan fotones?
+La suma de cien y cien da doscientos. Ahí encontramos la pérdida. Para descubrir qué hizo la caja blanca todavía nos queda una prueba. Vamos a girar el azul.
+
+04  ·  04:30  ·  La marca de camino
+La polarización lineal indica la dirección en la que oscilaría el campo eléctrico de una onda de luz. En nuestro dibujo, una línea horizontal y una vertical representan dos estados de polarización que un instrumento ideal distingue perfectamente. Antes de reunir las rutas, ponemos en una de ellas una lámina que puede girar la polarización. En la primera ruta queda horizontal. En la segunda puede quedar horizontal, inclinada o vertical. Vamos a usar esas orientaciones como etiquetas. Ten cuidado con los ángulos. Aquí giramos una etiqueta. El control de fase que conoces del primer día sigue siendo otro control.
+Hazlo con dos lápices. Coloca ambos sobre la mesa apuntando a la derecha. Conserva quieto el de arriba y gira el de abajo un cuarto de vuelta.
+Tu turno · Gira solo el lápiz de abajo.
+El dibujo se parece a una esquina. Ese giro lo hiciste con el mando amarillo. Vamos a dejar los lápices en su sitio. Si ahora muevo el azul, cambio cómo llegan acompasadas las dos ondas a la salida. Fíjate. Los lápices siguen formando una esquina. Hay dos ángulos en esta mesa y cada uno responde a una pregunta distinta.
+
+05  ·  06:00  ·  Marcas idénticas
+Primera prueba. Deja horizontales las dos etiquetas. Te entrego una luz con polarización horizontal y te pregunto de cuál de las dos rutas vino. No tienes cómo distinguirlas usando esa etiqueta. En un montaje ideal, con los caminos equilibrados y la fase bien controlada, tenemos contraste completo. Al barrer la fase, el número esperado en el detector cero recorre valores entre cero y cuatrocientos. En el otro detector ocurre lo contrario. Detén un momento la clase y dibuja qué esperas si giro una sola etiqueta hasta dejarla vertical. ¿Cambiará la altura de la curva o cambiará el número total de clics?
+Tu turno · Dibuja tu predicción para dos marcas perpendiculares.
+Antes de probar tu dibujo, te propongo una apuesta. Tapo el mando azul y te enseño solamente las barras. Ves cuatrocientos en la primera y cero en la segunda. Apuesto a que las etiquetas se pueden distinguir perfectamente. ¿Aceptarías la apuesta? Si acabas de ver que el reparto alcanza un extremo, tienes una buena razón para desconfiar de mí. En nuestro montaje equilibrado ese extremo requiere que las dos contribuciones puedan cancelarse por completo en la salida vacía. Ahora sí, vamos a separar las etiquetas y ver si puedo ganar.
+
+06  ·  07:30  ·  Marcas distinguibles
+Hagamos la segunda prueba. Una etiqueta horizontal y otra vertical. Ahora sí podríamos distinguir por completo las rutas al leer las etiquetas. Volvemos a reunir los caminos y usamos detectores que cuentan sin separar por polarización. Para cualquier fase esperamos doscientos clics en cada salida de cuatrocientos intentos. Las dos curvas se vuelven planas y coinciden. El total esperado sigue siendo cuatrocientos. La sorpresa es que no hemos colocado a nadie junto al aparato para leer las etiquetas. Lo decisivo es que el montaje ha relacionado cada camino con un estado físicamente distinguible.
+Hay una silla vacía junto a la mesa. Te la ofrezco para que seas tú quien decida cuándo mirar. Cierra los ojos. Muevo el azul media vuelta.
+Tu turno · Abre los ojos y revisa el registro.
+Abre los ojos. El registro quedó guardado. Dos barras iguales. Podemos dejar correr el programa con la sala vacía y seguir obteniendo el mismo promedio. Ahora deshago el giro de la etiqueta antes de juntar los caminos. Observa la barra que estaba quieta. Ha vuelto a moverse al cambiar la fase. Eso nos da una forma de poner a prueba la explicación.
+
+07  ·  09:00  ·  Coherencia
+¿Qué eran las franjas? En esta gráfica son los máximos y mínimos que aparecen al recorrer la fase. Cuando las contribuciones se mantienen relacionadas y llegan al mismo resultado final, pueden reforzarse o cancelarse. Esa capacidad de interferir revela coherencia entre las alternativas que estamos comparando. Piensa en las flechas de ayer. Si coloco sus puntas en el mismo dibujo puedo ver cómo se suman. Para etiquetas perfectamente distinguibles tengo que llevar cuentas separadas. La fase que antes se manifestaba en el promedio de una salida deja de cambiar ese promedio.
+Recibes dos fotos de la misma pantalla. En ambas, la fase es de noventa grados y el marcador dice doscientos a doscientos. Te dejan tomar una foto más de cada montaje. ¿A qué ángulo?
+Tu turno · Elige una fase que distinga los dos montajes.
+Si repites la toma en el mismo punto, los dos modelos vuelven a pronosticar un empate. Prueba en cero grados. En la primera pantalla vemos cuatrocientos y cero. En la segunda, doscientos y doscientos. La clave fue hacer una pregunta para la cual los modelos ofrecieran respuestas distintas. Busca en las curvas otro ángulo que sirva para el mismo propósito.
+
+08  ·  10:30  ·  Decoherencia
+Cuando una interacción con el entorno reduce la coherencia que podemos observar en nuestro sistema, hablamos de decoherencia. En el ejemplo, la polarización actúa como un entorno diminuto y controlable. En un equipo real pueden intervenir muchas partes que ni siquiera registramos. Hay otra manera de obtener una curva plana. Imagina que el control de fase vibra tanto que recorre al azar todo el círculo durante cada medición. Al promediar también se borran las franjas. Si solo tengo la gráfica final, ¿puedo culpar a la lámina? Necesito controlar las vibraciones o medir las etiquetas. Una curva plana admite varias explicaciones.
+Eres responsable del turno de noche. Puedes hacer una intervención antes de que amanezca. En una mesa vas a sujetar el espejo que vibra. En la otra vas a deshacer la marca de polarización. Supón que en cada mesa hay una sola causa. Predice dónde volverás a ver franjas al fijar el espejo.
+Tu turno · ¿Qué cambiará al estabilizar el espejo?
+Si la fase se estabiliza y las marcas eran iguales, el contraste vuelve. Con las marcas perpendiculares puedes tener el espejo más firme del mundo y seguir viendo el empate. Una intervención bien elegida separa las hipótesis.
+
+09  ·  12:00  ·  Una pareja
+Cambiemos de mesa. Tengo una ficha verde y una naranja. Las barajo, guardo cada una en un sobre y mando un sobre a León y el otro a Guanajuato. Antes de abrir tu sobre, aciertas el color la mitad de las veces en promedio. En cuanto lo abres sabes el color del otro. ¿Hemos inventado una tecnología cuántica? En realidad nos basta una explicación muy corriente. Los colores ya se habían repartido en la mesa. Este ejemplo enseña una precaución importante. Dos resultados pueden estar perfectamente relacionados y ser difíciles de predecir por separado, incluso con un mecanismo clásico.
+Hagamos una transmisión en vivo entre las dos ciudades. En León abren el sobre y ven verde. En Guanajuato todavía están esperando. ¿Acaba de cambiar el color dentro del segundo sobre?
+Tu turno · ¿Cuándo se decidió el color del segundo sobre?
+Si preparaste tú las fichas, sabes perfectamente cuándo quedó decidido. Lo que acaba de cambiar es lo que sabe la persona de León. Dale ahora un encargo más difícil. Que mande la palabra verde a voluntad, abriendo su sobre. Le tocará naranja tantas veces como verde en promedio. Saber predecir el otro color y elegir cuál enviar son habilidades diferentes.
+
+10  ·  13:30  ·  Entrelazamiento
+Una receta clásica sería tomar una tarjeta al azar y preparar cada parte de acuerdo con sus instrucciones. A veces las instrucciones para las dos partes coinciden y a veces difieren. Si todas las predicciones del estado conjunto se pueden obtener mezclando preparaciones independientes de cada parte de esa manera, decimos que el estado es separable. Cuando ninguna mezcla de ese tipo reproduce el estado conjunto, hablamos de entrelazamiento. ¿Cómo distinguir los casos? Una sola comparación de colores se queda corta. Vamos a necesitar más de una pregunta por estación. Antes, volvamos a la mesa de la luz para ver dónde escondimos las correlaciones.
+Para imaginar una mezcla, saca una tarjeta y sigue sus dos instrucciones. Prepara una ficha verde aquí y una naranja allá. Devuélvela al montón. La próxima vez podrían tocarte los colores invertidos.
+Tu turno · Dibuja las dos tarjetas y sus instrucciones.
+Cada preparación por separado es muy sencilla. El azar compartido basta para que los dos sobres estén relacionados. En cuántica podemos preguntar si existe alguna colección así de preparaciones locales que funcione para todas las mediciones que podamos hacer. El reto consiste en descartar todas las colecciones posibles, incluso las que a nosotros nunca se nos ocurrirían.
+
+11  ·  15:00  ·  La parte que ignoramos
+En el ejemplo ideal podemos entrelazar dos propiedades de un solo fotón, el camino y la polarización. Imagina que en la salida analizamos la polarización en dos direcciones diagonales perpendiculares y anotamos cada grupo por separado. Un grupo puede mostrar máximos justo donde el otro muestra mínimos. Por ejemplo, en el detector cero contamos ciento ochenta en un grupo y veinte en el otro. Al cambiar la fase se intercambian. Si tiramos las etiquetas del cuaderno y sumamos, volvemos a ver doscientos y doscientos para esas dos fases. El patrón estaba en la relación entre las columnas. Clasificar los datos después tampoco altera los registros que ya tomamos.
+Toma una hoja y recorta una ventana que deje ver solamente el primer grupo. Ya puedes seguir la subida y la bajada en el detector cero. Desliza la ventana hacia el segundo grupo. Su montaña está donde el primero tenía un valle. Quita la hoja y mira la suma. ¿Dónde quedó la montaña?
+Tu turno · Suma las columnas de cada medición.
+Acabas de aprender una regla para leer este tipo de experimentos. Averigua qué midió el instrumento, en qué grupos se clasificaron los registros y cuántos había en cada grupo antes de interpretar la figura.
+
+12  ·  16:30  ·  Solapamiento
+¿Y si la segunda etiqueta queda inclinada? Llamamos solapamiento a una medida de cuánto se parecen dos estados. En nuestro caso, toma la dirección de una etiqueta como referencia y proyecta la otra sobre ella. Si ambas están normalizadas y son polarizaciones lineales, la longitud de esa sombra es el valor absoluto del coseno del ángulo entre las dos. Para rutas equilibradas y marcas puras, sin otras fuentes de pérdida de contraste, esa longitud nos da la visibilidad. Con marcas iguales da uno. Con marcas perpendiculares da cero. Una inclinación intermedia nos permite fabricar una predicción que puedes probar en el simulador de ayer.
+Hagamos la sombra con una regla de diez centímetros. Deja el extremo izquierdo en el origen y levanta el derecho hasta que la regla marque sesenta grados respecto a la mesa. Su proyección horizontal mide cinco centímetros. La mitad. Eso nos da una visibilidad de un medio. ¿Podría aparecer un cero en el contador al girar el azul?
+Tu turno · ¿Puede vaciarse una salida con medio contraste?
+Para llegar hasta cero haría falta contraste completo. Con medio contraste, las barras llegan hasta trescientos y cien. Prueba a bajar la regla y predice hacia dónde se moverán los extremos.
+
+13  ·  18:00  ·  Contraste parcial
+Abre el simulador de luz y medición del día uno. Lleva la visibilidad a cero coma seis y pon la fase en cero grados. Antes de mirar las barras, hagamos la cuenta. Uno más cero coma seis vale uno coma seis. Dividido entre dos da cero coma ocho. En cuatrocientos intentos, esperamos trescientos veinte clics en el detector cero y ochenta en el otro. Ahora gira la fase a ciento ochenta grados. Las barras intercambian sus alturas. A noventa grados volvemos al empate. Acabas de comprobar por qué una sola medición no bastaba para calcular la visibilidad.
+Ahora te quitaré la etiqueta del mando amarillo. Puedes averiguar la visibilidad usando solo el contador de la primera salida. Busca su valor más alto y el más bajo al recorrer la fase. Resta el pequeño del grande.
+Tu turno · Calcula la diferencia entre el máximo y el mínimo.
+Trescientos veinte menos ochenta da doscientos cuarenta. Ahora súmalos. Dan cuatrocientos. Divide la diferencia entre la suma y recuperas el cero coma seis. Atención a la foto del cuaderno. Esos dos valores pertenecen al mismo detector en dos posiciones distintas del mando. En la siguiente mesa cambiaremos por completo el tipo de registro.
+
+14  ·  19:30  ·  Dos estaciones
+Ahora sí, separemos físicamente dos estaciones. Una fuente envía una partícula de cada pareja a cada lado. Ana elige uno de dos ajustes de su instrumento, cero o uno. Bruno elige también entre cero y uno. Los ajustes pueden corresponder, por ejemplo, a orientaciones distintas de un analizador de polarización. El cero de Ana y el cero de Bruno son etiquetas locales. Pueden representar ángulos diferentes. Cada estación anota el número del ensayo, el ajuste elegido y su resultado. Evitamos que una estación pueda comunicar su elección a la otra a tiempo para influir en el resultado. Las dos listas se reúnen después.
+Mira la primera fila. Ensayo siete. Ana ha elegido el ajuste uno y obtiene menos uno. Bruno eligió cero y obtiene más uno. Tapa los resultados con la mano. ¿Aún puedes decir qué instrumentos se usaron y en qué posición?
+Tu turno · Localiza los ajustes en las dos columnas.
+Sí, los ajustes están en columnas propias. Destápalos y cubre los números de ensayo. Ahora intenta unir las dos listas si a Bruno le faltó una detección a la mitad. Basta desplazar un renglón para formar parejas falsas. La identificación de cada intento merece tanto cuidado como los signos.
+
+15  ·  21:00  ·  Resultados con signo
+Dibuja dos columnas y escribe los resultados de Ana en cuatro filas. Más, menos, más, menos. Para Bruno escribe más, menos, menos, menos. Cada signo representa el número uno con ese signo. Multiplica fila por fila. En la primera, dos positivos dan más uno. En la segunda, dos negativos también dan más uno.
+Tu turno · Calcula el producto de la tercera pareja.
+En la tercera, los signos difieren y sale menos uno. La cuarta vuelve a dar más uno. Hemos convertido una pregunta sobre coincidencias en una cuenta que cabe en una línea. Conserva estos cuatro productos. En seguida calcularemos su promedio.
+Te han entregado una hoja con un error de imprenta. El único signo que cambió fue el último de Bruno. Ahora dice más. ¿Qué productos necesitas volver a calcular? Solo el cuarto. Ana obtuvo menos y Bruno ahora tiene más. Aquella coincidencia se convirtió en diferencia. Haz una raya debajo de los dos productos positivos y un círculo alrededor de los dos negativos. Se cancelan por parejas. Guarda esa versión a un lado y recupera los cuatro resultados originales para hacer la cuenta juntos.
+
+16  ·  22:30  ·  Correlación
+Sumamos los cuatro productos. Uno más uno menos uno más uno da dos. Al dividir entre cuatro ensayos obtenemos cero coma cinco. Llamaremos a este promedio correlación y lo representaremos con la letra e. En esta convención, si todos coinciden, el promedio vale uno. Si todos difieren, vale menos uno. Con la mitad de cada tipo obtenemos cero. Aquí coincidieron tres de cuatro. La fracción de coincidencias es cero coma setenta y cinco, mientras que la correlación es cero coma cinco. Si confundes esas cifras, la prueba que viene te dará otra respuesta.
+Te propongo una regla para hacer la conversión sin volver a multiplicar. Dibuja una línea de menos uno a más uno. El centro representa la mitad de coincidencias. Marca tres cuartos del camino desde la izquierda.
+Tu turno · Marca tres cuartos del recorrido entre −1 y +1.
+Llegas justo a la mitad del tramo positivo. La receta consiste en duplicar la fracción de coincidencias y quitar uno. Vamos a comprobarla con la hoja que tenía el error. Dos coincidencias de cuatro. El doble de la mitad es uno. Le restas uno y queda cero, tal como anticipamos al cancelar los productos.
+
+17  ·  24:00  ·  Cuatro combinaciones
+Imagina cuatro cajas sobre una mesa. Si Ana usó el ajuste cero y Bruno el ajuste uno, la fila va a la caja cero uno. Si Ana eligió uno y Bruno cero, va a la caja uno cero. En cada caja calculamos un promedio de productos como el anterior. Solo uno por caja. Importa que cada promedio se calcule con su propio número de ensayos. Si vuelcas las cuatro cajas antes de sacar los promedios, borras la pregunta que se hizo en cada estación. Conserva también el tamaño de cada grupo. Lo necesitaremos para juzgar si las diferencias son convincentes.
+Te toca organizar un envío de resultados. Llegan ocho parejas medidas con los dos ajustes en cero. Seis coinciden y dos difieren. En la caja vecina apenas llegaron dos parejas y coincidieron ambas. ¿Cuál es la correlación de la primera caja?
+Tu turno · Calcula el promedio de la primera caja.
+Seis menos dos, dividido entre ocho. Medio punto. La segunda marca uno, pero depende de apenas dos intentos. Si uno de esos dos productos cambiara de signo, el promedio se iría hasta cero. Anota el tamaño junto a cada resultado. El número más vistoso puede ser también el más frágil.
+
+18  ·  25:30  ·  La expresión CHSH
+Esta versión de una prueba de Bell lleva las iniciales de Clauser, Horne, Shimony y Holt. Elige la convención de signos antes de mirar los datos. Vamos a sumar las tres primeras correlaciones y restar la cuarta. Llamemos ese al resultado. Supón que las tres primeras son cero coma cinco y la última es menos cero coma cinco.
+Tu turno · Suma los tres primeros promedios y resta el último.
+Las tres primeras suman uno coma cinco. Al restar menos cero coma cinco, sumamos medio punto más. Obtenemos dos. Es una buena ocasión para revisar el último signo con lápiz y papel. ¿Por qué nos importa justamente ese número?
+Primero una trampa. Cambio de lugar la cuarta caja y la primera sin cambiar los rótulos de la fórmula. Si restas la caja que tienes a la derecha por costumbre, terminas restando un valor positivo. Con los datos del ejemplo ahora te da cero. Sigue las etiquetas. En la convención que elegimos, el signo menos corresponde al caso en que ambos eligieron el ajuste uno. Regresa las cajas a su sitio. Ya puedes reconocer el término que lleva el signo menos aunque te entreguen las filas en otro orden.
+
+19  ·  27:00  ·  La cota de Bell
+Probemos la mejor estrategia con instrucciones locales escritas de antemano. Bruno trae dos posibles respuestas, una por ajuste. Pueden ser iguales u opuestas. Agrupa la cuenta de antes. La primera respuesta de Ana multiplica la suma de las dos de Bruno. La segunda respuesta de Ana multiplica su diferencia. Si las respuestas de Bruno son iguales, la diferencia se anula y la suma vale dos o menos dos. Si son opuestas, se anula la suma y sobrevive la diferencia. Ana solo puede cambiar el signo. Cada tarjeta produce dos o menos dos. Mezclar tarjetas con la misma distribución para todos los ajustes deja el promedio dentro de esos límites. Esa es la cota local. La física cuántica permite alcanzar dos por la raíz de dos con el estado y las mediciones adecuados.
+Ensaya una tarjeta concreta. Bruno responde más al primer ajuste y menos al segundo. Al sumar, sus respuestas se anulan. Al restar, dan dos. Ahora decides tú. ¿Qué respuesta de Ana determina el signo final?
+Tu turno · ¿Qué respuesta de Ana decide el signo?
+La segunda. Cambia la primera cuantas veces quieras y siempre estarás multiplicando por cero. Ahí tienes la razón de que ninguna tarjeta alcance cuatro.
+
+20  ·  28:30  ·  Un mensaje imposible
+Supón que Ana quiere mandar un sí o un no a Bruno eligiendo el ajuste. En el ejemplo de una pareja máximamente entrelazada, las mediciones de Bruno por sí solas siguen dando los dos signos con igual probabilidad para cualquiera de las dos elecciones de Ana. Si Bruno recibe una secuencia de signos, ¿cómo distingue el mensaje? No puede hacerlo con esa lista. Para observar la relación deben intercambiar los registros por algún medio ordinario y comparar cada ensayo. Superar la cota local en un experimento bien controlado es un hallazgo profundo. Usarlo para enviar una instrucción instantánea sería otra cosa.
+Vamos a hacer una prueba a ciegas. Ana elige entre dos ajustes y guarda su elección en un sobre. A Bruno le llega esta serie corta. Más, más, menos, más. ¿Cuál eligió Ana?
+Tu turno · Intenta deducir el ajuste con la lista de Bruno.
+Si repetimos el ejemplo con parejas independientes, esa secuencia tiene la misma probabilidad con cualquiera de las dos elecciones. Aunque alargues la lista, la distribución local sigue siendo la misma. Para ver la diferencia tendrás que recibir por un canal ordinario los ajustes y resultados de Ana. Ese envío también tarda y pone un límite a la comunicación.
+
+21  ·  30:00  ·  Ensayos perdidos
+Regresa a las cuatro filas de tu hoja. Tres coincidencias y una diferencia daban una correlación de cero coma cinco. Ahora cubre con un dedo justo la fila donde los signos diferían. Si analizas solo las tres restantes, el promedio sube a uno. Los detectores no tienen dedos, pero las pérdidas pueden depender del ajuste y de lo que reciben. Por eso hay que declarar cómo se define cada ensayo, qué ocurre cuando no hay clic y qué regla decide si dos registros forman una pareja. Pide los conteos de intentos además de los promedios. Una selección sesgada puede producir un resultado muy llamativo.
+Recuperemos el cuaderno original. Hay cuatro intentos y cuatro parejas registradas. En una segunda copia solo aparecen tres parejas y una casilla vacía. Si te entregan únicamente la segunda, ¿puedes asegurar que en la casilla vacía había una diferencia?
+Tu turno · ¿Sabes qué resultado falta en la copia?
+Nosotros lo sabemos porque vimos la primera. Un laboratorio que pierde una detección desconoce ese resultado. Por eso tampoco sirve inventar el signo que falta. Hay que decidir de antemano cómo tratar esas pérdidas y usar una prueba estadística que respete esa decisión. Pregunta siempre por el cuaderno completo.
+
+22  ·  31:30  ·  Elecciones independientes
+Hay una segunda condición en la demostración con tarjetas. Las elecciones de ajuste deben ser independientes de las instrucciones compartidas en la fuente. Si al preparar cada tarjeta alguien sabe en qué caja acabará, puede preparar una respuesta especial para esa caja y otra para las demás. Ya no estamos promediando la misma colección de tarjetas en los cuatro grupos. En un experimento preguntaríamos cómo se eligieron los ajustes, cuándo se tomaron esas decisiones y qué comunicaciones eran posibles. Además, una muestra pequeña puede rebasar dos por fluctuación. Hace falta cuantificar la incertidumbre antes de anunciar un descubrimiento.
+Imagina que las estaciones siguen un calendario que se repite cada cuatro ensayos y que la fuente tiene una copia. Ni siquiera necesita llamar a nadie. Puede averiguar de antemano qué pregunta vendrá y fabricar una coincidencia en tres cajas y una diferencia en la cuarta. Haz la cuenta con esos promedios perfectos.
+Tu turno · Calcula S si la fuente conoce el calendario.
+Sale cuatro. Acabamos de superar incluso el máximo cuántico del ejemplo anterior usando una agenda de papel. ¿Qué falló? La selección de preguntas estaba conectada con la preparación. Por eso importa tanto el orden temporal de los acontecimientos.
+
+23  ·  33:00  ·  Memoria del entorno
+Volvamos a la primera mesa. La placa dejó una marca y desaparecieron las franjas. ¿Eso demuestra que el entorno devolverá información más tarde? Imagina dos preparaciones que al principio distingues fácilmente. Las observas en varios momentos y parecen cada vez más parecidas. Si después recuperas capacidad de distinguirlas bajo condiciones controladas, tendrías una pista para investigar un retorno de información. Haría falta descartar cambios del aparato y precisar qué criterio de memoria estás usando. Una foto de la visibilidad en un solo instante no cuenta esa historia. Tampoco se responde esa pregunta midiendo las correlaciones de Bell de la segunda mesa.
+Mira las dos películas a la vez. En ambas usamos una escala donde uno significa que las dos preparaciones se distinguen perfectamente y cero significa que resultan idénticas para el sistema que observamos. La primera baja de uno a ocho décimas y termina en seis décimas. La segunda baja de uno a dos décimas y vuelve a subir hasta seis décimas. El último cuadro es idéntico. ¿En cuál buscarías una recuperación?
+Tu turno · ¿En cuál de las dos curvas buscarías un retorno?
+Rebobina la segunda. Ahí está la subida que habría quedado oculta si hubieras conservado solo el final.
+
+24  ·  34:30  ·  Una cifra mayor que dos
+Te toca decidir qué noticia publicarías. Un equipo afirma que puede enviar mensajes instantáneos. Entrega cuatro correlaciones y una foto de dos estaciones. Te faltan los registros originales. Antes de creer el titular, separa tres preguntas. ¿Qué valor obtienes al combinar los cuatro números? ¿Qué necesitarías saber para juzgar la calidad de esa evidencia? Y si fueras Bruno, ¿cómo sabrías qué eligió Ana antes de recibir su lista? Dedica unos segundos a escribir tu propia versión del titular.
+Tu turno · Escribe un titular que puedas defender.
+Vuelve al mapa de Cuántica, tecnología y ciencia, el curso de Edgar Valdés. Abre la práctica de quince minutos del día dos, Entrelazamiento y entorno. Encontrarás las cuatro correlaciones simuladas. Haz la cuenta, elige la conclusión que puedes defender y pulsa comprobar. Si algo falla, usa la pista y prueba otra vez. Al resolver la práctica puedes descargar tu insignia.
+Juega Borra la marca. Al ganar, busca la pista en la ficha. Vuelve y acierta las dos preguntas para descargar al instante tu microcredencial personal de autoevaluación. Puedes reintentar. En la siguiente clase, ¿usar más piezas ayudará a proteger un solo dato?

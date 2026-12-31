@@ -133,6 +133,7 @@ function board(focus=false){
  el('panel').innerHTML=left
  el('escena').innerHTML=right
  if(stage===3&&n===1&&medal(1))releaseReward=window.premioLuz(el('escena'))
+ if(stage===3&&n===2&&medal(2))releaseReward=window.premioMarca(el('escena'))
  if(!stage&&state.n===5&&el('mando'))el('mando').setAttribute('aria-valuetext',el('universo').firstElementChild.getAttribute('aria-label')||el('mando').value+' MHz')
  if(focus){
   const dest=el('panel').querySelector('h2');dest.tabIndex=-1;dest.focus({preventScroll:true})

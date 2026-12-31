@@ -1,0 +1,21 @@
+#grabado{padding:1.1rem;margin:1.4rem 0 0;border-radius:20px;background:#071c2e;color:#fff8e6;text-align:left;min-width:0}
+#grabado h3,#grabado p,#grabado summary,#grabado label{color:#fff8e6;line-height:1.45;overflow-wrap:anywhere}
+#grabado canvas,#grabado img{display:block;margin:.8rem auto;width:100%;height:auto;border-radius:14px}
+#grabado canvas{max-width:280px}
+#grabado label,#grabado input{display:block;width:100%;margin:8px 0;accent-color:#77ddc9}
+#grabado input{min-height:36px}
+#grabado output,#grabado small,#grabado #contraste{color:#8be3d6}
+#grabado button{background:#8be3d6;color:#081d30;padding:.7rem 1rem;border-radius:20px;max-width:100%;white-space:normal}
+#grabado details{background:#081d30;color:#fff8e6;margin:14px 0}
+#grabado summary{cursor:pointer}
+
+#mandos{margin-bottom:2em;border-bottom:1px solid #4c6b75;padding-bottom:1em;scroll-margin:20px}
+#mandos label{display:block;font-weight:bold}
+#mandos input{width:100%;min-height:36px;margin:.4rem 0}
+#azul{accent-color:#65baff}
+#amarillo{accent-color:#ffda69}
+#mandos .cuenta{height:1rem;margin:.6rem 0;border-radius:1rem;overflow:hidden;background:#29404e}
+#salidaA,#salidaB{height:100%;background:#77ddc9}
+#salidaB{background:#ffad78}
+#reparto{white-space:pre-wrap;font-weight:bold}
+#laboratorioParejas{scroll-margin:18px}
