@@ -1,8 +1,8 @@
 /* Aula · un paso visible a la vez */
 #trayecto:empty,#salidaPaso:empty,#leccionPaso:empty,body:not([data-guia]) #salirGuia,
 [data-guia] #cabina .enlaces,[data-guia="aula"] #repaso,
-[data-guia="aula"] #clase>:not(#leccionPaso,#salidaPaso,#verclase),
-[data-guia="aula"]:not([data-paso="2"]) #verclase,[data-guia="aula"] :is(#puente,#repro a),
+[data-guia="aula"] #clase>:not(#leccionPaso,#salidaPaso,#verclase,#textoG),
+[data-guia="aula"] :is(#puente,#repro a),
 [data-guia="juego"] #jugar :is(#otros,#pasos,.objetivo,.letra,.buscar,.ayuda a){display:none!important}
 [data-guia]{background:var(--noche);color:var(--claro)}
 [data-guia] #cabina,[data-guia] #trayecto,[data-guia] #clase,[data-guia] #pie{max-width:850px;margin-inline:auto;padding-inline:clamp(17px,4vw,44px)}
@@ -96,4 +96,63 @@ table.registroG{border-collapse:collapse;width:100%;max-width:35rem;color:#e2f4f
 .registroG thead th{font-size:.91rem;color:var(--luz)}
 .registroG td{font:600 1.22rem var(--dato)}
 @media(max-width:360px){.registroG thead th{font-size:.84rem}.registroG :is(td,th){padding-inline:4px}}
+
+
+/* La película es la entrada al curso */
+#video{aspect-ratio:16/9;object-fit:contain}
+#clase #leccionPaso p{font-size:clamp(1rem,1.4vw,1.15rem);margin-bottom:14px}
+#clase #leccionPaso h2{margin-bottom:9px}
+#clase #repro{display:block;margin-bottom:12px}
+#clase #repro.repetir button{background:transparent;color:var(--luz);border:1px solid #436276}
+#clase .datos{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px;color:#d6e9f4;font-size:.94rem}
+#clase #minutos{font:600 1rem var(--dato);color:var(--luz)}
+#clase progress{display:block;width:100%;height:8px;accent-color:var(--luz);margin:7px 0}
+#clase progress::-webkit-progress-bar{border-radius:6px;background:#264754}
+#clase progress::-webkit-progress-value{border-radius:6px;background:#81f4d9}
+#mensajeVideo:not(:empty),#clase .bloqueo{color:#ffcb9a;font-size:.98rem;line-height:1.38;margin:10px 0}
+#fases{padding:0;margin:0 0 14px;list-style:none}
+#fases li{font-size:1rem;line-height:1.4;color:#c5dbe6;padding:5px 0 5px 23px;position:relative}
+#fases li:before{position:absolute;left:0;content:'○';color:var(--guia)}
+#fases li:first-child:not(.listo){color:#fce4cd}
+#fases li.listo:before{content:'✓';color:var(--luz)}
+#fases li.listo{color:#96d4c9}
+.notaCurso,.origenReel{font-size:.93rem;color:var(--guia);line-height:1.4}
+#clase #textoG b{color:var(--b)}
+#clase #textoG p{font-size:1rem;margin-top:6px}
+#siguiente{margin-top:13px}
+body[data-guia=otros]{background:#f5f9fa;color:#102d40}
+[data-guia=otros] #trayecto{padding-bottom:18px}
+body[data-guia=otros] #pie{color:#365063;border-color:#bbd3df}
+body[data-guia=otros] #pie :is(a,summary){color:#075d5d}
+#cabina #salirGuia{color:#ecf8ff}
+#cabina #menuCurso{z-index:20;max-height:74vh;overflow:auto}
+#cabina #menuCurso a{color:#9bf5df}
+#finJuego{display:block;min-height:52px;margin-top:14px}
+#previo{font-weight:600}
+#anteriores button{margin:5px}
+#ruta a .mini{line-height:1.35}
+#ruta em{font-size:.85rem}
+#taller #lab{margin:0 0 22px}
+#coleccion #registro .listaLogros a{flex-wrap:wrap}
+#clase button:focus-visible,#cabina :focus-visible,#clase :focus-visible{outline:3px solid var(--b);outline-offset:3px}
+@media(max-width:430px){
+ #clase #leccionPaso h2{font-size:1.78rem}
+ #clase #leccionPaso p{font-size:1rem}
+ #repro #escuchar{font-size:1rem;padding-inline:8px}
+ #fases li{font-size:.96rem}
+ #ruta a{grid-template-columns:25px auto}
+ #ruta a em{grid-column:2}
+ #ruta a b{font-size:1rem}
+}
+
+
+#ruta a b{white-space:nowrap;min-width:1.5em}
+#ruta a em{font-style:normal}
+#ruta a{display:grid;grid-template-columns:2.3em 1fr auto;column-gap:8px}
+#ruta a span{min-width:0}
+#lab button#alCaso{background:var(--luz);color:var(--noche);width:100%;min-height:50px}
+#lab details summary{color:var(--luz);min-height:48px}
+#lab #datoCaso:not(:empty){color:#ffdfc1}
+#casoNuevo{scroll-margin-top:16px}
+@media(max-width:520px){#ruta a{grid-template-columns:1.7em 1fr}#ruta a em{grid-column:2}}
 

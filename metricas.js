@@ -115,7 +115,7 @@ function route(){
  const m=h.match(/^#clase-([1-7])-c-(\d+)$/)
  if(m)record('capitulo',+m[1],+m[2])
  const p=h.match(/^#practica-([1-7])$/)
- if(p)record('practica',+p[1])
+ if(p&&curso.practica?.(+p[1]))record('practica',+p[1])
 }
 addEventListener('hashchange',route)
 document.addEventListener('DOMContentLoaded',route)

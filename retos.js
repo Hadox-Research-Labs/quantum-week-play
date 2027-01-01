@@ -52,8 +52,8 @@ const pistasSociales=[
  'Tienes siete horas y cinco destinos. El equipo decidió antes de salir que debe pasar por el hospital. ¿Qué otros dos sitios caben en tu ruta?'
 ]
 function retoSocial(i){
- const texto=pistasSociales[i-1]+'\n\nJuega el día '+i+' de «Cuántica, tecnología y ciencia», el curso gratuito de Edgar Valdés en Neurolitiks Advanced Studies. Resuelve el reto y el test para descargar tu microcredencial personal de autoevaluación.'
- const url='https://hadox-research-labs.github.io/quantum-week-play/?utm_source=reto&utm_campaign=ctc1#juego-'+i
+ const texto=pistasSociales[i-1]+'\n\nAbre la clase '+i+' de «Cuántica, tecnología y ciencia», el curso gratuito de Edgar Valdés en Neurolitiks Advanced Studies. Ve la clase completa, resuelve la práctica, gana el juego y acierta dos preguntas para descargar tu microcredencial personal de autoevaluación.'
+ const url='https://hadox-research-labs.github.io/quantum-week-play/?utm_source=reto&utm_campaign=ctc1#dia-'+i
  return {texto,url}
 }
 async function compartir(k){
@@ -71,7 +71,15 @@ try{
  for(let i=1;i<=7;i++)if(history?.[i]?.level>=1&&[1,2,3].includes(history[i].level)&&Number.isFinite(history[i].time))earned[i]=history[i]
  localStorage.setItem(keyGame,JSON.stringify(earned))
 }catch{persistent=false}
+function sincronizar(){
+ try{
+  const a=JSON.parse(localStorage.getItem(keyGame)||'{}')
+  for(let i=1;i<=7;i++)if([1,2,3].includes(a[i]?.level)&&a[i].level>(earned[i]?.level||0)&&Number.isFinite(a[i].time))earned[i]=a[i]
+ }catch{}
+}
 function keep(l){
+ if(!curso.juego(n))return
+ sincronizar()
  if(l>(earned[n]?.level||0)){
   earned[n]={level:l,time:Date.now()}
   if(l===1)window.ctcPaso?.('ganado',n)
@@ -150,7 +158,7 @@ function board(focus=false){
  el('escena').innerHTML=right
  if(stage===3&&n===1&&medal(1))releaseReward=window.premioLuz(el('escena'))
  if(stage===3&&n===2&&medal(2))releaseReward=window.premioMarca(el('escena'))
- if(stage===3)el('escena').insertAdjacentHTML('beforeend','<div class="piePremio"><a href="'+(n===7?'#mapa':'#dia-'+(n+1))+'">'+(n===7?'Volver al mapa':'Siguiente clase · '+dias[n].t)+' →</a>'+cmd('repetir','Volver a jugar','suave')+'</div>')
+ if(stage===3)el('escena').insertAdjacentHTML('beforeend','<div class="piePremio"><a href="'+(n>=2?'#mapa':'#dia-'+(n+1))+'">'+(n>=2?'Ver el programa':'Siguiente clase · '+dias[n].t)+' →</a>'+(curso.juego(n)?cmd('repetir','Volver a jugar','suave'):'')+'</div>')
  if(el('pistaLocal'))el('pistaLocal').ontoggle=e=>{if(e.target.open)window.ctcPaso?.('pista_leida',n)}
  if(!stage&&state.n===5&&el('mando'))el('mando').setAttribute('aria-valuetext',el('universo').firstElementChild.getAttribute('aria-label')||el('mando').value+' MHz')
  if(focus){
@@ -165,7 +173,7 @@ function select(i,scroll=false,reset=false){
 }
 function route(){
  const h=location.hash.match(/^#(?:juego|pista)-([1-7])$/)
- if(h){document.querySelectorAll('video').forEach(v=>v.pause());select(+h[1],true)}
+ if(h&&(curso.juego(+h[1])||medal(+h[1]))){document.querySelectorAll('video').forEach(v=>v.pause());select(+h[1],true)}
  colocarPista()
 }
 function colocarPista(){
@@ -188,7 +196,7 @@ function setStage(l){
 }
 el('escena').addEventListener('input',e=>{
  const id=e.target.dataset.knob
- if(!id)return
+ if(!id||!curso.juego(n))return
  window.ctcPaso?.('juego',n)
  state[id]=id==='sweep'?(+e.target.value-2820)/10:+e.target.value
  el('grado').textContent=e.target.value+(id==='input'?'°':'')
@@ -199,6 +207,7 @@ document.addEventListener('click',e=>{
  const button=e.target.closest('[data-action],[data-move]')
  if(!button)return
  let {action,move}=button.dataset
+ if(action!=='serie'&&!(stage===3&&medal(n)&&action!=='repetir')&&!curso.juego(n))return
  if(action==='audio'){
    const activo=window.juegosLuz.activar()
    button.setAttribute('aria-pressed',String(activo))
@@ -281,9 +290,5 @@ function diploma(i,b){
  d.append(img,a);box.append(d);a.click()
  window.ctcPaso?.(i?'descarga':'serie',i)
 }
-window.addEventListener('hashchange',route)
-const initial=location.hash.match(/^#(?:juego|pista)-([1-7])$/)
-select(initial?+initial[1]:(misiones.findIndex((a,i)=>!medal(i+1))+1||1),false)
-colocarPista()
+Object.assign(curso,{nivel:i=>{sincronizar();return earned[i]?.level||0},tablero:route,coleccion:index})
 })()
-
