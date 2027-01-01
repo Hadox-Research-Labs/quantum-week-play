@@ -1,0 +1,99 @@
+/* Aula · un paso visible a la vez */
+#trayecto:empty,#salidaPaso:empty,#leccionPaso:empty,body:not([data-guia]) #salirGuia,
+[data-guia] #cabina .enlaces,[data-guia="aula"] #repaso,
+[data-guia="aula"] #clase>:not(#leccionPaso,#salidaPaso,#verclase),
+[data-guia="aula"]:not([data-paso="2"]) #verclase,[data-guia="aula"] :is(#puente,#repro a),
+[data-guia="juego"] #jugar :is(#otros,#pasos,.objetivo,.letra,.buscar,.ayuda a){display:none!important}
+[data-guia]{background:var(--noche);color:var(--claro)}
+[data-guia] #cabina,[data-guia] #trayecto,[data-guia] #clase,[data-guia] #pie{max-width:850px;margin-inline:auto;padding-inline:clamp(17px,4vw,44px)}
+[data-guia] #cabina{padding-block:12px}
+[data-guia] #cabina .origen{flex-wrap:nowrap;position:relative;gap:10px}
+[data-guia] #cabina .sello{min-width:0}
+[data-guia] #cabina small{font-size:11px}
+[data-guia] #cabina h1{font-size:clamp(17px,4.85vw,26px)}
+[data-guia] #salirGuia{border:0;flex:none}
+#salirGuia summary{font-size:.91rem;color:#d2e3ec;display:flex;align-items:center;min-height:48px;min-width:48px;justify-content:center}
+#salirGuia summary::-webkit-details-marker{display:none}
+#salirGuia>div{position:absolute;z-index:6;top:100%;right:0;background:#102c3f;padding:12px 19px;max-width:min(330px,100%);border-radius:10px;border:1px solid #38546a;box-shadow:0 12px 20px #0006}
+#salirGuia>div b{display:block;font-size:.9rem;color:#d3e5ee;margin-bottom:10px}
+#salirGuia :is(button,a){display:flex;align-items:center;text-align:left;color:var(--luz);width:100%;background:transparent;border-radius:0;border-top:1px solid #365168;text-decoration:none;padding:9px 0;min-height:48px;font:600 1rem/1.25 var(--texto)}
+#trayecto{padding-block-start:20px;color:var(--guia);font-size:.92rem}
+#trayecto .avanceG{display:flex;gap:10px;justify-content:space-between;align-items:baseline;line-height:1.22}
+#trayecto .avanceG strong{color:var(--claro);white-space:nowrap}
+.marcasG{display:flex;gap:5px;margin:10px auto 8px}
+.marcasG i{height:5px;background:#365468;flex:1;border-radius:2px}
+.marcasG .actual{background:var(--b)}
+.marcasG .hecho{background:var(--luz)}
+.ahoraG{color:var(--b);font-weight:650}
+[data-guia="aula"] #clase{padding-block:18px 30px;min-height:min(600px,67vh)}
+#leccionPaso h2{color:var(--claro);letter-spacing:-.043em;font:680 clamp(30px,4.3vw,49px)/1.08 var(--texto);text-wrap:balance;margin:0 0 15px;letter-spacing:-.043em;outline:none}
+#leccionPaso p,#textoG p{color:#d2e4ef;font-size:clamp(1.045rem,1.5vw,1.26rem);line-height:1.47;max-width:62ch;margin:0 0 20px}
+#leccionPaso .notaG,#leccionPaso .elegida{font-size:.96rem;color:#b2cbda;line-height:1.38;margin:15px 0 0}
+#leccionPaso .elegida{margin:0 0 14px;color:var(--b)}
+.banco{padding:18px 22px 16px;background:#0e293a;border-radius:13px;margin:18px 0 20px;font-variant-numeric:tabular-nums}
+.banco .anotacion{color:#e0eff6;font-weight:630;margin-bottom:12px;font-size:1rem}
+.banco small{display:block;margin-top:10px;font:400 .87rem/1.32 var(--texto);letter-spacing:0;color:#b6ceda}
+.canal{display:grid;grid-template-columns:1.35em auto 3.1ch;align-items:center;gap:12px;font:600 1.6rem/1.25 var(--dato);color:var(--luz);min-height:42px}
+.canal:nth-of-type(3){color:var(--b)}
+.canal>div{background:#24485a;height:15px;border-radius:3px}
+.canal i{display:block;border-radius:3px;height:100%;background:currentColor}
+.canal b{text-align:right}
+.modelos .canal{grid-template-columns:min(40%,148px) auto 3.1ch}
+.modelos .canal span{font:600 1rem/1.1 var(--texto)}
+#leccionPaso .eleccion{display:flex;gap:12px;margin-top:8px}
+#leccionPaso .eleccion.texto{flex-direction:column}
+#leccionPaso .eleccion button{flex:1;display:flex;align-items:center;justify-content:center;background:#102e40;border:1px solid #64b8b5;color:#d8fff6;min-height:56px;padding:13px 12px;text-align:center;border-radius:9px;line-height:1.22}
+#leccionPaso .texto button{text-align:left;justify-content:space-between;padding-inline:18px;gap:8px}
+#leccionPaso .texto button:after{content:'→';color:var(--luz)}
+#leccionPaso .eleccion button:is(:hover,:focus-visible){background:#1b4c58;color:white}
+[data-guia] #clase .avanzar,[data-guia] #repro button,#bienvenida .volverG{background:var(--luz);color:var(--noche);border:0;border-radius:9px;text-decoration:none;display:flex;align-items:center;min-height:54px;width:100%;padding:13px 18px;font:680 1.05rem/1.25 var(--texto);justify-content:space-between;gap:10px}
+[data-guia] #repro button{justify-content:center}
+[data-guia] #turnoG:not(:empty){margin:4px 0 17px}
+[data-guia] #clase :is(.avanzar,button):active{filter:brightness(.85)}
+[data-guia] #clase:has(#turnoG .avanzar) #repro button{background:transparent;color:var(--luz);min-height:48px}
+[data-guia] #video{margin:0 0 14px;max-height:50vh}
+[data-guia] #verclase{padding-bottom:10px}
+[data-guia] #textoG{border-color:#305365;margin-top:6px}
+[data-guia] #textoG summary,.reanudaG{color:var(--luz);display:block;padding:14px 0;min-height:48px}
+[data-guia] #textoG p{white-space:pre-line}
+.registroG{font:500 1rem/1.5 var(--dato);margin:13px 0 19px;color:#c7deeb}
+#intentoG:not(:empty){color:var(--b);margin-top:13px}
+[data-guia] #pie{color:var(--guia);border-color:#284252;padding-bottom:max(26px,env(safe-area-inset-bottom))}
+[data-guia] #pie :is(a,summary){color:var(--luz);min-height:48px}
+[data-guia="juego"] #trayecto{max-width:1180px;padding-inline:clamp(17px,4vw,56px)}
+[data-guia="juego"] #cabina{max-width:1180px;padding-inline:clamp(17px,4vw,56px)}
+[data-guia="juego"] #jugar{padding-top:12px}
+[data-guia="juego"] #panel h2{margin-top:0}
+#bienvenida #retomar.volverG{margin-bottom:12px}
+#bienvenida #retomar.volverG + #aceptar{color:var(--guia);background:transparent;padding:8px 0}
+@media(max-width:640px){
+ [data-guia] #cabina{padding-block:7px}
+ #trayecto{padding-top:14px;font-size:.875rem}
+ [data-guia="aula"] #clase{padding-top:12px;min-height:64vh}
+ #leccionPaso h2{font-size:clamp(1.76rem,7.5vw,2.22rem);margin-bottom:12px}
+ #leccionPaso p,#textoG p{line-height:1.4;margin-bottom:14px}
+ #leccionPaso .notaG{font-size:.915rem}
+ .banco{padding:13px 15px;margin:14px 0 17px}
+ .banco .anotacion{margin-bottom:5px}
+ .canal{font-size:1.36rem;min-height:36px;gap:7px}
+ .modelos .canal{min-height:45px}
+ #leccionPaso .eleccion{gap:9px}
+ #leccionPaso .eleccion button{padding-inline:9px}
+ [data-guia="juego"] #cabina,[data-guia="juego"] #trayecto{padding-inline:15px}
+}
+@media(max-width:345px){[data-guia] #cabina small{font-size:9px}#leccionPaso .eleccion{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){[data-guia] *{transition:none!important;animation:none!important}}
+
+[data-guia] #cabina .origen{display:flex}
+[data-guia] #salirGuia>div{max-height:73vh;overflow:auto}
+#salirGuia #extrasG summary{display:list-item;text-align:left;color:var(--luz)}
+#extrasG>div{font-size:0}
+#salirGuia #extrasG a{font-size:1rem}
+table.registroG{border-collapse:collapse;width:100%;max-width:35rem;color:#e2f4ff;font:500 1rem/1.25 var(--texto)}
+.registroG caption{text-align:left;color:var(--guia);font-size:.95rem;margin:0 0 6px}
+.registroG :is(th,td){padding:9px 6px;text-align:right;border-bottom:1px solid #315060}
+.registroG th:first-child{text-align:left}
+.registroG thead th{font-size:.91rem;color:var(--luz)}
+.registroG td{font:600 1.22rem var(--dato)}
+@media(max-width:360px){.registroG thead th{font-size:.84rem}.registroG :is(td,th){padding-inline:4px}}
+
