@@ -49,7 +49,7 @@ async function flush(){
  let again=false
  try{
   if(!allowed())return
-  const m=read();save(m)
+  const m=read();if(m.q.length)save(m)
   if(!m.q.length)return
   const lote=m.q.slice(0,24).map(x=>x.e)
   const res=await fetch(endpoint,{method:'POST',body:JSON.stringify({qa,lote}),
@@ -133,15 +133,34 @@ const reached=new WeakMap()
 function played(e){
  const v=e.target,m=clip(v.dataset?.archivo)
  if(!m&&v.id!=='video'||!Number.isFinite(v.duration)||v.duration<=0)return
- let t=0
- for(let i=0;i<v.played.length;i++)t+=v.played.end(i)-v.played.start(i)
- const p=t/v.duration,d=m?+m[1]:dia(),c=m?+m[2]:0
+ const d=m?+m[1]:dia(),c=m?+m[2]:0
  let steps=reached.get(v)
- if(!steps||steps.d!==d){steps={d};reached.set(v,steps)}
+ if(!steps||steps.d!==d||steps.src!==v.currentSrc){
+  steps={d,src:v.currentSrc,spans:[],last:null};reached.set(v,steps)
+ }
+ // Un salto antes de cargar metadatos puede hacer que played incluya minutos sin ver.
+ // Sumar la unión de intervalos contiguos entre muestras reales de reproducción.
+ const now=performance.now(),end=v.currentTime
+ if(v.seeking||e.type==='seeking'||e.type==='emptied'){steps.last=null;return}
+ if(e.type==='playing'||e.type==='seeked'){
+  steps.last=v.paused?null:end;steps.at=now;return
+ }
+ if(steps.last===null)return
+ const start=steps.last,max=(now-steps.at)*Math.max(1,v.playbackRate)/1000+.35
+ steps.last=v.paused||v.ended?null:end;steps.at=now
+ if(end<=start||end-start>max)return
+ const all=steps.spans.concat([[start,end]]).sort((a,b)=>a[0]-b[0])
+ steps.spans=[]
+ for(const part of all){
+  const tail=steps.spans[steps.spans.length-1]
+  if(tail&&tail[1]>=part[0])tail[1]=Math.max(tail[1],part[1])
+  else steps.spans.push(part)
+ }
+ const t=steps.spans.reduce((v,[a,b])=>v+b-a,0),p=t/v.duration
  const marks=m?{corto3:t>=3,corto50:p>=.50,corto90:p>=.90}:{clase25:p>=.25,clase50:p>=.50,clase75:p>=.75,clase90:p>=.90}
  for(const [k,ok] of Object.entries(marks))if(ok&&!steps[k]){record(k,d,c);steps[k]=true}
 }
-for(const ev of ['timeupdate','pause','ended'])document.addEventListener(ev,played,true)
+for(const ev of ['playing','seeking','seeked','timeupdate','pause','ended','emptied'])document.addEventListener(ev,played,true)
 function action(e){
  const el=e.target
  if(el.closest('#lab,#laboratorioParejas,#mandos'))record('simulador',dia())
