@@ -1,0 +1,134 @@
+/* Neurolitiks · Aula de óptica */
+:root{--noche:#061621;--plano:#0d2737;--claro:#eff9fd;--luz:#81f4d9;--b:#ffb679;--guia:#a9c5d5;--texto:"Segoe UI",system-ui,sans-serif;--dato:"Cascadia Mono",Consolas,monospace}
+body{font-family:var(--texto);background:#f5f9fa}
+body:is([data-vista="bienvenida"],[data-vista="caso"],[data-vista="jugar"]){background:var(--noche)}
+body:is([data-vista="bienvenida"],[data-vista="caso"],[data-vista="jugar"]) #pie{color:var(--guia);border-color:#284252}
+body:is([data-vista="bienvenida"],[data-vista="caso"],[data-vista="jugar"]) #pie :is(a,summary){color:var(--luz)}
+#observatorio{background:var(--noche)}
+#cabina{padding-block:15px;border-bottom:1px solid #284352}
+#cabina h1{font:650 clamp(19px,2.1vw,30px)/1.13 var(--texto);margin:2px 0;letter-spacing:-.04em;color:var(--claro)}
+#cabina small,.marca{font:600 12px/1.4 var(--dato);letter-spacing:.075em;color:var(--luz)}
+#cabina .sello{text-decoration:none}
+#cabina .enlaces a{color:#cbe1ed;padding:0 5px}
+#bienvenida{max-width:1180px;padding:clamp(26px,4.3vw,64px) clamp(17px,4vw,56px) 38px}
+.inicioCaso{display:grid;grid-template-columns:minmax(0,1fr) min(38%,358px);gap:0 clamp(32px,6vw,110px);grid-template-rows:1fr 1fr}
+.pre{align-self:end}
+#bienvenida h2,#caso h2{font:670 clamp(42px,5.8vw,82px)/.99 var(--texto);letter-spacing:-.058em;text-wrap:balance;color:var(--claro);margin:18px 0 25px}
+#bienvenida .pre p,#caso p{color:#c3d9e6;font-size:clamp(18px,1.65vw,23px);line-height:1.42;max-width:47ch}
+#bienvenida .pre strong{color:var(--b);font-weight:600}
+#proyector{grid-column:2;grid-row:1/3;align-self:center;text-align:center}
+.vertical{position:relative;aspect-ratio:9/16;max-height:72vh;margin:auto;overflow:hidden;border-radius:15px;background:#04131d;outline:1px solid #24404f}
+#inicio{width:100%;height:100%;margin:0;border-radius:0;object-fit:contain}
+#verCorto{position:absolute;inset:0;width:100%;padding:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(0deg,#03101af0,transparent 42%);color:white}
+#verCorto:focus-visible{outline-offset:-5px}
+#verCorto span{display:grid;place-items:center;width:66px;height:66px;border-radius:100%;background:var(--luz);box-shadow:0 3px 22px #00172155}
+#verCorto span:after{content:"";border-left:20px solid var(--noche);border-block:12px solid transparent;margin-left:6px}
+#verCorto b{position:absolute;bottom:7%;font-size:16px}
+#observatorio a.redReal{display:inline-flex;align-items:center;min-height:44px;color:var(--guia);font-size:14px}
+#observatorio .primario{background:var(--luz);color:var(--noche);padding:14px 19px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;justify-content:space-between;gap:16px;line-height:1.2;font-weight:700;min-height:52px}
+.primario span{font-size:22px}
+#observatorio .primario:hover{background:#bcffed}
+.accionCaso{grid-column:1;align-self:start;padding-top:10px}
+#trasCorto:not(:empty){margin:0 0 13px;max-width:40ch;color:var(--b)}
+.pieCaso{font-size:15px;color:var(--guia);margin:12px 0 22px}
+#observatorio details{border-color:#284352}
+#observatorio summary{font-weight:550}
+#alternos button{border:1px solid #315569;border-radius:6px;padding:10px 12px;margin-bottom:7px;display:block;text-align:left;width:100%;background:var(--plano);font-size:15px;min-height:44px}
+#observatorio .retomar{display:block;margin-bottom:14px;min-height:44px;color:var(--b)}
+#caso{max-width:760px;padding-block:42px}
+#caso h2{font-size:clamp(32px,4.6vw,58px)}
+#caso p{font-size:18px;max-width:none}
+.lecturas{background:var(--plano);padding:14px clamp(10px,2.5vw,32px);display:flex;justify-content:space-between;align-items:center;font-family:var(--dato);border-radius:8px;margin:20px 0}
+.lecturas span{color:var(--luz);font-size:clamp(16px,2vw,28px)}
+.lecturas b{font-size:clamp(30px,6vw,54px);vertical-align:middle}
+.lecturas span:last-child{color:var(--b)}
+.lecturas em{font-style:normal;color:var(--guia)}
+#decidir{display:flex;gap:10px;margin:20px 0}
+#decidir button{flex:1;background:transparent;border:1px solid #608694;font-size:16px;line-height:1.25;color:var(--claro)}
+#decidir button:is(:hover,[aria-pressed="true"]){color:var(--luz);border-color:var(--luz);background:#083532}
+#respuesta{color:var(--b);font-weight:550;margin-bottom:16px}
+#caso #aClase p,.desdeCero{margin-top:12px;font-size:15px;display:block}
+#clase{padding-top:25px}
+#clase #nombre{font-size:clamp(30px,4.5vw,48px);letter-spacing:-.045em;line-height:1.06}
+#pregunta{font-weight:650;margin:9px 0}
+#rol{line-height:1.4;margin-bottom:17px}
+#irJuego,#repro{display:flex;gap:8px 19px;align-items:center;flex-wrap:wrap}
+#repro button{background:var(--noche)}
+#repro a,#irJuego a{display:inline-flex;align-items:center;min-height:44px}
+#irJuego{margin-block:18px;border-top:1px solid #b6c7ce;padding-top:18px}
+#condiciones{font-size:15px;color:#335263;margin:0}
+#puente:not(:empty){margin-top:20px;font-weight:650}
+#recursos,#resumen{margin-block:18px}
+#pie{padding-block:28px;margin-top:16px}
+#privacidad{font-size:15px;border:0}
+#pie a{display:inline-block;padding-block:8px}
+#observatorio .objetivo{font:600 14px/1.4 var(--texto);color:var(--guia);padding:18px 0 0}
+#otros{margin-top:10px}
+#pasos{border-bottom:0}
+#mesa{padding-top:12px}
+#mesa .botonSonido{font:600 14px/1 var(--texto);display:inline-flex;align-items:center;gap:8px;min-height:44px;border:0;padding:6px 0;background:none;color:var(--luz)}
+#mesa .historial{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:8px 0;color:#d0e7f2;font:600 13px/1.45 var(--dato)}
+#mesa .historial b{color:var(--b)}
+#mesa .historial span{padding:3px 0}
+#mesa .historial i{font-style:normal;color:var(--luz)}
+#mesa .ayuda summary{min-height:44px}
+#mesa .luz-label{margin-top:3px}
+#mesa .resultadoCaso{color:var(--b);line-height:1.4}
+#mesa #jugador{display:block}
+#mesa .piePremio{margin-top:16px;display:flex;gap:10px 18px;flex-wrap:wrap}
+#mesa .piePremio a{display:flex;align-items:center}
+#mesa .piePremio button{width:auto}
+#mesa #avisoTurno{font-size:14px;color:var(--guia)}
+#jugar .mundo .trazo{animation:none;stroke-dasharray:none}
+#universo.midiendo .trazo{stroke-dasharray:11 12;animation:flujo .4s linear 3}
+#universo.midiendo .mundo{filter:brightness(1.16)}
+@media(max-width:730px){
+ #cabina{padding-block:12px 0}
+ #cabina small,.marca{font-size:10.5px}
+ #cabina .enlaces{margin-top:0}
+ #cabina .enlaces a{font-size:14px;padding:0 2px}
+ #bienvenida{padding-top:19px}
+ .inicioCaso{display:flex;flex-direction:column}
+ #bienvenida h2{font-size:clamp(33px,9.6vw,49px);margin:9px 0 12px}
+ #bienvenida .pre p,#caso p{font-size:16px;line-height:1.38;margin-bottom:14px}
+ #proyector{width:100%}
+ .vertical{width:clamp(163px,24vh,258px);max-height:none;border-radius:10px}
+ #verCorto span{width:52px;height:52px}
+ #verCorto b{font-size:14px}
+ .accionCaso{width:100%;padding:0}
+ #observatorio .primario{display:flex;width:100%;font-size:16px}
+ .pieCaso{text-align:center;font-size:13px;margin:9px 0 15px}
+ #caso{padding-top:23px}
+ #caso h2{margin:10px 0 15px}
+ #decidir{flex-direction:column}
+ #decidir button{padding:12px}
+ #clase{padding-top:18px}
+ #rol,#pregunta{font-size:16px}
+ #repro,#irJuego{gap:0 14px}
+ #repro a,#irJuego a{font-size:15px}
+ #repro button,#irJuego .btn{width:100%;justify-content:center}
+ #observatorio .objetivo{padding-top:12px;font-size:13px}
+ #panel .ayuda{display:inline-block;margin-right:17px}
+ #mesa .historial{font-size:12px;gap:6px 12px}
+ #pie{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){#universo.midiendo .trazo{animation:none}*{scroll-behavior:auto!important}}
+
+#bienvenida,#caso,#mapa,#coleccion{scroll-margin-top:160px}
+#origenCorto{font-size:16px;line-height:1.35;color:var(--guia);max-width:46ch;margin:0 0 17px}
+#redEntrada{display:inline-block;font-size:15px;margin-bottom:8px}
+#prediccion{display:flex;gap:9px;margin:12px 0 18px}
+#prediccion button{flex:1;font-size:16px;line-height:1.2;background:transparent;color:#16445b;border:1px solid #456884;padding:11px}
+#prediccion button:hover{background:#e0f9f4}
+#puente .btn{display:block;text-align:center;margin-top:12px}
+#pruebaInicial p{font-weight:600;color:#006058}
+#lab input[type=range]{min-height:35px}
+@media(max-width:730px){
+ #origenCorto{font-size:14px;margin-bottom:10px}
+ .vertical.enPlay{width:min(100%,44vh)}
+ .vertical:not(.enPlay){width:clamp(156px,21.4vh,248px)}
+ #prediccion button{font-size:14px}
+ #redEntrada{min-height:33px}
+}
+
+@media(max-width:730px){#origenCorto{margin-top:12px}}

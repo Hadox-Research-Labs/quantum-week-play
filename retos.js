@@ -4,7 +4,7 @@
 const {iniciar,pinta,mover,mix}=window.juegosLuz
 const el=id=>document.getElementById(id)
 const misiones=[
- ['Apaga la salida B','Cada detector suma un clic por cada fotón, un paquete de luz. Cambia el ángulo y pulsa «Enviar luz». ¿Puedes dejar a B en cero en tres intentos?',
+ ['Apaga la salida B','Tu colega cree que las salidas siempre empatan. Mueve el ángulo y pulsa «Enviar luz». Tienes tres intentos para dejar a B en cero.',
  'Un fotón es un paquete de luz. Un detector suma un clic cuando registra uno. En nuestro modelo hay dos caminos para llegar a cada detector. El ángulo, llamado fase relativa, cambia cómo se combinan las dos señales. Los contadores indican promedios simulados después de cada envío.',
  'Interferencia de la luz',15,
  'En el ejemplo de 400 intentos, ¿cuántos clics marca cada detector cuando empatan?',['200','400','100'],'Busca la cifra de una sola salida. Entre ambas reúnen 400.',
@@ -40,7 +40,7 @@ const misiones=[
  '¿Cuándo debe la brigada acordar qué sitios son indispensables?',['Antes de salir','Al publicar resultados','Después de ver qué sitios faltan'],'Fijar las prioridades al final permitiría ocultar una ausencia importante.',
  'Un sensor acierta en los tres sitios visitados de cinco previstos. ¿Qué cobertura obtuvo?',['60 %','100 %','40 %'],'Divide los sitios visitados entre todos los previstos, incluidos los dos que faltan.','Tres de cinco equivalen al 60 %. Acertar en las tres visitas no cambia la cobertura.']
 ]
-const keyGame='ctc-hallazgos-1',temp={},earned={},steps=['Juego','Pista','Test','Descarga']
+const keyGame=claveCurso('ctc-hallazgos-1'),temp={},earned={},steps=['Juego','Pregunta 1','Pregunta 2','Descarga']
 const recogidas=new Set()
 const pistasSociales=[
  'Dos detectores empatan a 200 clics cada uno. ¿Puedes dejar a uno a oscuras en tres intentos?',
@@ -91,8 +91,7 @@ function gem(i,on){
 function index(){
  el('contador').textContent=count()+' / 7'
  const meta=document.querySelector('#jugar .objetivo')
- if(!meta.dataset.original)meta.dataset.original=meta.innerHTML
- meta.innerHTML=stage===3?'Mis microcredenciales de autoevaluación · '+count()+' de 7 →':meta.dataset.original
+ meta.textContent='Día '+n+' · '+(stage===3?'Microcredencial obtenida':stage?'Pregunta '+stage+' de 2 · Puedes reintentar':'Para tu microcredencial, gana y acierta dos preguntas.')
  el('sel').innerHTML=misiones.map((a,i)=>'<a class="'+(medal(i+1)?'win':'')+'" href="#juego-'+(i+1)+'" aria-label="Día '+(i+1)+' · '+a[0]+(medal(i+1)?' · logrado':'')+'" '+(i+1===n?'aria-current="step"':'')+'>'+(i+1)+'</a>').join('')
  el('coleccion').querySelector('h2').textContent=count()?count()+' de 7 microcredenciales':'Gana tu primera microcredencial'
  el('vitrina').innerHTML=misiones.map(([t,,,skill],i)=>'<a href="#juego-'+(i+1)+'" aria-label="Día '+(i+1)+' · '+skill+' · '+(medal(i+1)?'Descargar':'Jugar')+'">'+gem(i+1,medal(i+1))+'<span>'+(medal(i+1)?'✓ ':'')+'Día '+(i+1)+'</span></a>').join('')
@@ -113,26 +112,35 @@ function board(focus=false){
  el('mesa').className='paso'+stage+(!stage&&state.won?' acertado':'')
  if(!stage){
   const {world,tools}=pinta(state)
-  left+='<h2>'+title+'</h2><p>'+description+'</p>'+learn()
+  left+='<h2>'+(state.won?'¡Reto superado!':title)+'</h2>'
+  if(!state.won)left+='<p>'+description+'</p>'+learn()
+  if(n===1&&!state.won)left+='<button type="button" class="botonSonido" data-action="audio" aria-pressed="'+window.juegosLuz.conSonido()+'">'+(window.juegosLuz.conSonido()?'Silenciar detectores':'Activar sonido')+'</button>'
+  if(n===1&&state.won)left+='<p>Ya tienes un dato nuevo para responderle a tu colega. ¿El empate bastaba para mandar el aparato a reparar?</p>'
   right='<div id="universo">'+world+'</div>'
+  if(n===1){
+   const medidas=[{v:90,a:200},...state.serie]
+   right+='<div class="historial" aria-label="Comparación de promedios simulados">'+medidas.map((m,i)=>'<span>'+(i?m.v+'°':'Inicio 90°')+' · <i>A '+m.a+'</i> <b>B '+(400-m.a)+'</b></span>').join('')+'</div>'
+   if(!state.won&&!state.fail)right+='<div id="avisoTurno">Envío '+(state.serie.length+1)+' de 3 · Promedios simulados</div>'
+  }
   if(state.msg)right+='<div class="informe" role="status">'+state.msg+'</div>'
-  if(state.won)right+=cmd('pista','Buscar la pista →','lanzar')
+  if(state.won)right+=cmd('pista','Responder la pregunta 1 de 2 →','lanzar')
   else if(state.fail)right+=cmd('repetir','Volver a jugar','lanzar')
   else right+='<div class="herramientas">'+tools+'</div>'
  }else if(stage<=2){
   const pista=stage===1
-  left+='<h2>'+(pista?'Encuentra la pista':'Ponlo a prueba')+'</h2>'
+  left+='<h2>'+(pista?'¿Qué observaste?':'¿Qué harías ahora?')+'</h2>'
   if(pista){
-   left+='<p>Busca la respuesta '+(n===1?'en la ficha «El empate» de esta clase.':'en la pista que te compartieron o en la ficha «'+dias[n-1].clips[clue-1].t+'».')+'</p>'
-   left+='<a class="buscar" href="#dia-'+n+'-c-'+clue+'">Buscar en la clase '+n+' →</a>'
+   left+='<p>Elige una respuesta. Si tienes dudas, puedes consultar la pista aquí mismo.</p>'
+   left+='<details id="pistaLocal"><summary>Ver pista · '+dias[n-1].clips[clue-1].t+'</summary><p>'+dias[n-1].clips[clue-1].s+'</p><a class="buscar" href="#dia-'+n+'-c-'+clue+'">Abrir la ficha completa →</a></details>'
    if(recogidas.has(n))left+='<p class="hallada">Pista recuperada · '+dias[n-1].clips[clue-1].s+'</p>'
   }else left+='<p>Usa lo que descubriste en el juego para resolver un caso distinto. Al acertar podrás guardar tu microcredencial.</p>'+learn()
   let responses=pista?one:two
   if(!variant.length)variant=mix([0,1,2])
   right='<h3>'+ (pista?q1:q2)+'</h3><div class="opcionesLuz">'+variant.map((v,j)=>cmd('op-'+v,'<b>'+'ABC'[j]+'</b>'+responses[v],'elegir')).join('')+'</div><div class="informe" role="status">'+notice+'</div>'
  }else{
-  left+='<h2>'+ (wonNow?'¡Lo lograste!':'Tu microcredencial')+'</h2><p>'+closure+'</p><div class="piePremio">'+cmd('repetir','Volver a jugar','suave')+'<a href="#juego-'+(n%7+1)+'">'+(n===7?'Primer':'Siguiente')+' juego →</a></div>'
-  right='<div class="obtenida">'+gem(n,true)+'<div><span>MICROCREDENCIAL PERSONAL</span><h3>'+skill+'</h3></div></div><p>Autoevaluación · Juego, pista y test completados. Sin verificación externa ni validez oficial.</p><label for="jugador">Nombre opcional para la imagen</label><input id="jugador" autocomplete="off" type="text" maxlength="48">'+cmd('png','Descargar microcredencial','lanzar')+(count()===7?cmd('serie','Descargar resumen de los siete juegos','suave'):'')+'<div id="enlaceLogro" role="status"></div><a href="#coleccion">Ver mi colección</a> · <a href="#practica-'+n+'">Ir a la práctica</a>'
+  left+='<h2>'+ (wonNow?'¡Lo lograste!':'Tu microcredencial')+'</h2><p>'+closure+'</p>'
+  if(n===1)left+='<p class="resultadoCaso">Tu informe al equipo · El empate por sí solo no justifica una reparación. En la simulación, al cambiar el ángulo cambió el reparto. En el laboratorio también comprobarías la calibración.</p>'
+  right='<div class="obtenida">'+gem(n,true)+'<div><span>MICROCREDENCIAL PERSONAL</span><h3>'+skill+'</h3></div></div><p>Juego ganado · 2 de 2 respuestas correctas. Autoevaluación personal sin validez oficial.</p><label for="jugador">Nombre opcional para la imagen</label><input id="jugador" autocomplete="off" type="text" maxlength="48">'+cmd('png','Descargar microcredencial','lanzar')+(count()===7?cmd('serie','Descargar resumen de los siete juegos','suave'):'')+'<div id="enlaceLogro" role="status"></div><a href="#coleccion">Ver mi colección</a> · <a href="#practica-'+n+'">Ir a la práctica</a>'
  }
  if(stage===3){
   const {texto,url}=retoSocial(n)
@@ -142,6 +150,8 @@ function board(focus=false){
  el('escena').innerHTML=right
  if(stage===3&&n===1&&medal(1))releaseReward=window.premioLuz(el('escena'))
  if(stage===3&&n===2&&medal(2))releaseReward=window.premioMarca(el('escena'))
+ if(stage===3)el('escena').insertAdjacentHTML('beforeend','<div class="piePremio"><a href="'+(n===7?'#mapa':'#dia-'+(n+1))+'">'+(n===7?'Volver al mapa':'Siguiente clase · '+dias[n].t)+' →</a>'+cmd('repetir','Volver a jugar','suave')+'</div>')
+ if(el('pistaLocal'))el('pistaLocal').ontoggle=e=>{if(e.target.open)window.ctcPaso?.('pista_leida',n)}
  if(!stage&&state.n===5&&el('mando'))el('mando').setAttribute('aria-valuetext',el('universo').firstElementChild.getAttribute('aria-label')||el('mando').value+' MHz')
  if(focus){
   const dest=el('panel').querySelector('h2');dest.tabIndex=-1;dest.focus({preventScroll:true})
@@ -189,11 +199,19 @@ document.addEventListener('click',e=>{
  const button=e.target.closest('[data-action],[data-move]')
  if(!button)return
  let {action,move}=button.dataset
+ if(action==='audio'){
+   const activo=window.juegosLuz.activar()
+   button.setAttribute('aria-pressed',String(activo))
+   button.textContent=activo?'Silenciar detectores':'Activar sonido'
+   return
+ }
  if(move!=null&&!stage&&!state.fail&&!state.won){
   window.ctcPaso?.('juego',n)
+  const antes=state.a
   if(mover(state,move)==='reset'){select(n,false,true);return}
   if(state.won)keep(1)
   board()
+  if(n===1)window.juegosLuz.respuesta(el('universo'),antes,state.a)
   const b=el('escena').querySelector('[data-move="'+move+'"]:not([disabled])')||el('escena').querySelector('button:not([disabled])')
   if(b){b.focus({preventScroll:true});if(b.getBoundingClientRect().bottom>innerHeight-10)b.scrollIntoView({block:'center'})}
   return
@@ -242,10 +260,10 @@ function diploma(i,b){
  t(82,550,name||'Aprendizaje individual',41,mint)
  if(i){
   t(82,645,'Reto superado   ·   '+misiones[i-1][0],34,white,true)
-  t(82,710,'Partida resuelta, pista encontrada y pregunta de aplicación acertada.',31)
+  t(82,710,'Partida resuelta y dos preguntas respondidas correctamente.',31)
   t(82,771,'Clase '+i+'   ·   '+dias[i-1].t,31)
  }else{
-  t(82,636,'Siete partidas, siete pistas y siete preguntas de aplicación resueltas.',30)
+  t(82,636,'Siete partidas y catorce preguntas resueltas.',30)
   t(82,701,'Luz y medición   ·   Entorno   ·   Errores   ·   Química y materiales',30)
   t(82,759,'Sensores   ·   Fotónica   ·   Decisiones en campo',30)
  }

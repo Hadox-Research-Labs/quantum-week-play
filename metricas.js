@@ -5,7 +5,7 @@ const home='https://hadox-research-labs.github.io'
 const endpoint='https://hadox.org/lab/ctc-2027/registro.php'
 const query=new URLSearchParams(location.search)
 const qa=query.get('ctc_qa')==='1'||!!navigator.webdriver
-const key=qa?'ctc-conteo-prueba-1':'ctc-conteo-1'
+const key=claveCurso(qa?'ctc-conteo-prueba-1':'ctc-conteo-1')
 const pref='ctc-sin-conteo'
 const veto=navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'
 const control=document.getElementById('contar')
@@ -80,7 +80,7 @@ function begin(){
   if(active){
    const initial=!read().seen['entrada-0-0']
    record('entrada')
-   if(initial&&[1,2,3,4,5,6,7].some(d=>JSON.parse(localStorage.getItem('ctc-hallazgos-1')||'{}')?.[d]?.level))record('previo')
+   if(initial&&[1,2,3,4,5,6,7].some(d=>JSON.parse(localStorage.getItem(claveCurso('ctc-hallazgos-1'))||'{}')?.[d]?.level))record('previo')
    const v=key+'-visita',prev=JSON.parse(sessionStorage.getItem(v)||'{}'),ref=landing.join('/')
    if(initial||prev.ref!==ref||Date.now()-prev.t>=1800000)record('visita')
    sessionStorage.setItem(v,JSON.stringify({t:Date.now(),ref}))
@@ -96,7 +96,7 @@ control?.addEventListener('change',()=>{
   else{
    active=false;clearTimeout(timer);timer=0
    localStorage.setItem(pref,'1')
-   for(const k of ['ctc-conteo-1','ctc-conteo-prueba-1']){
+   for(const k of ['ctc-conteo-1','ctc-conteo-prueba-1','ensayo-v2-ctc-conteo-prueba-1']){
     localStorage.removeItem(k);sessionStorage.removeItem(k+'-visita')
    }
   }
@@ -126,7 +126,7 @@ document.addEventListener('toggle',e=>{
 document.addEventListener('playing',e=>{
  const v=e.target,m=clip(v.dataset?.archivo)
  if(v.id==='video')record('clase',dia())
- else if(v.id==='inicio')record('presentacion')
+ else if(v.id==='inicio'){record('presentacion');if(m)record('corto',+m[1],+m[2])}
  else if(m)record('corto',+m[1],+m[2])
 },true)
 const reached=new WeakMap()

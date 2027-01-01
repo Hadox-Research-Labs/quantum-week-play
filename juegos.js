@@ -23,7 +23,7 @@ window.juegosLuz=(()=>{
   const laser=ray('M70 239H167',sun)+ray('M167 239V139H396',teal)+ray('M167 239H396V139',teal)
   return svg('Media esperada en 400 intentos. '+(marca?'Aguja superior a '+referencia+' grados. ':'')+'A registra '+a+' y B registra '+b+'.',laser+ray('M396 139V52',teal,a/400)+ray('M396 139H529',sun,b/400)+
    glass(167,239)+glass(167,139)+glass(396,239)+glass(396,139)+lens(67,239,28,sun)+lens(396,51,30,teal,a>0)+lens(530,139,30,sun,b>0)+
-   text(68,296,'Luz',dim,23)+text(448,62,'A',teal,25)+text(511,65,a,teal,46)+text(486,220,'B',sun,25)+text(541,224,b,sun,44)+
+   text(68,296,'Luz',dim,23)+text(448,62,'A',teal,25)+'<g data-lectura="A">'+text(511,65,a,teal,46).replace('<text ','<text data-out="a" ')+'</g>'+text(486,220,'B',sun,25)+text(541,224,b,sun,44).replace('<text ','<text data-out="b" ')+
    (marca?disco(281,139,referencia)+disco(281,239,v):disco(280,239,v)+text(277,103,'Dos caminos',dim,21))+
    text(24,40,'400 intentos',milk,23,'start')+text(24,72,'Modelo ideal',dim,21,'start'))
  }
@@ -41,7 +41,7 @@ window.juegosLuz=(()=>{
   const corrupt=mix([0,1,2]),referencia=n===2?mix([30,45,60])[0]:0
   const net=[mix([60,90]),mix([50,80])]
   if(net[0][0]===90&&net[1][0]===80)net[Math.floor(Math.random()*2)].reverse()
-  return {n,referencia,a:Math.round(200*(1+Math.cos((90-referencia)*Math.PI/180))),used:0,input:90,mem:[1,0,1].map((x,i)=>[x,x,x].map((a,j)=>corrupt[i]===j?1-a:a)),tries:0,read:[],well:2+Math.floor(Math.random()*5),sweep:5,valleys:[1+Math.floor(Math.random()*3),7+Math.floor(Math.random()*3)],link:[0,0],net,visits:[],msg:''}
+  return {n,referencia,serie:[],a:Math.round(200*(1+Math.cos((90-referencia)*Math.PI/180))),used:0,input:90,mem:[1,0,1].map((x,i)=>[x,x,x].map((a,j)=>corrupt[i]===j?1-a:a)),tries:0,read:[],well:2+Math.floor(Math.random()*5),sweep:5,valleys:[1+Math.floor(Math.random()*3),7+Math.floor(Math.random()*3)],link:[0,0],net,visits:[],msg:''}
  }
  const range=(id,v,min,max,step,txt,unit)=>'<label class="luz-label" for="mando">'+txt+' <output id="grado">'+v+unit+'</output></label><div class="mando"><span>'+min+unit+'</span><input type="range" id="mando" data-knob="'+id+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+v+'" aria-label="'+txt+'"><span>'+max+unit+'</span></div>'
  function pinta(s){
@@ -85,7 +85,12 @@ window.juegosLuz=(()=>{
   if(s.n===1||s.n===2){
    const v=s.input
    s.a=Math.round(200*(1+Math.cos((v-s.referencia)*Math.PI/180)))
-   if(s.a===400){s.won=true;s.msg=s.n===1?'¡B quedó a oscuras! Al reunir los dos caminos, sus efectos se cancelan en B y se refuerzan en A. Eso es interferencia. Los 400 clics se esperan en A.':'¡Marcas alineadas! Con marcas iguales ya no se distingue el camino por esa señal. En este montaje se recupera la interferencia y B queda a oscuras.'}
+   if(s.n===1)s.serie.push({v,a:s.a})
+   if(s.a===400){s.won=true;s.msg=s.n===1?'¡B quedó a oscuras! Las dos señales se cancelan en B y se refuerzan en A. Eso es interferencia. En este modelo esperamos los 400 clics en A.':'¡Marcas alineadas! Con marcas iguales ya no se distingue el camino por esa señal. En este montaje se recupera la interferencia y B queda a oscuras.'}
+   else if(s.n===1){
+    const tip=v===90?'Volvió el empate. Cambia el ángulo para distinguir las dos explicaciones.':s.a===0?'Se apagó A. ¿Qué extremo del mando apagará B?':s.a>200?'B recibe menos luz que al inicio. Prueba un ángulo aún menor.':'B recibe más luz que al inicio. Prueba al otro lado de 90°.'
+    fail(3,tip+(s.used===2?' Se acabaron los tres intentos.':''))
+   }
    else fail(3,'A recibe '+s.a+' y B recibe '+(400-s.a)+'. Prueba con un giro '+(v>s.referencia?'menor. ':'mayor. ')+(s.used===0?'Te quedan dos envíos.':s.used===1?'Te queda un envío.':'El objetivo era '+s.referencia+'°.'))
   }else if(s.n===3){
    const r=Math.floor(i/3),j=i%3
@@ -121,6 +126,62 @@ window.juegosLuz=(()=>{
    else s.msg='Visita añadida. '+(s.visits.includes(2)?'Ya cubriste el sitio crítico.':'Falta cubrir C.')
   }
  }
- return {iniciar,pinta,mover,mix}
+// Respuesta de la mesa óptica. Los trazos representan amplitudes en el modelo.
+ let audio,sonido=false
+ function activar(){
+   if(sonido){sonido=false;return false}
+   try{
+     audio=audio||new (window.AudioContext||window.webkitAudioContext)()
+     audio.resume().catch(()=>{sonido=false})
+     sonido=true
+     clic(810,0,.032)
+   }catch{sonido=false}
+   return sonido
+ }
+ function clic(hz,offset,gain){
+   if(!audio||!sonido||!gain)return
+   const start=audio.currentTime+offset,osc=audio.createOscillator(),g=audio.createGain()
+   osc.type='sine';osc.frequency.value=hz
+   osc.frequency.exponentialRampToValueAtTime(hz*.48,start+.032)
+   g.gain.setValueAtTime(0,start);g.gain.linearRampToValueAtTime(gain,start+.002)
+   g.gain.exponentialRampToValueAtTime(.0001,start+.045)
+   osc.connect(g).connect(audio.destination);osc.start(start);osc.stop(start+.05)
+ }
+ function respuesta(box,antes,a){
+   if(sonido)for(let i=0;i<7;i++){
+     clic(1220,.26+i*.085,.052*Math.sqrt(a/400))
+     clic(590,.30+i*.085,.052*Math.sqrt((400-a)/400))
+   }
+   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return
+   const svg=box.querySelector('.mundo')
+   if(!svg)return
+   const ca=svg.querySelector('[data-out="a"]'),cb=svg.querySelector('[data-out="b"]')
+   const paths=['M70 239H167','M167 239V139H396','M167 239H396V139','M396 139V52','M396 139H529']
+   const rays=paths.map((d,i)=>{
+    let ray=document.createElementNS('http://www.w3.org/2000/svg','path')
+    const w=i===3?a/400:i===4?1-a/400:1
+    const attrs={d,stroke:i===4?'#ffbe7f':'#dbfff9','stroke-width':7,'stroke-linecap':'round',fill:'none',pathLength:100,'stroke-dasharray':'19 130',opacity:w**.5}
+    for(const k in attrs)ray.setAttribute(k,attrs[k])
+    svg.appendChild(ray);return ray
+   })
+   box.classList.add('midiendo')
+   const start=performance.now()
+   function frame(t){
+    if(!svg.isConnected)return
+    const u=Math.max(0,Math.min(1,(t-start)/1050))
+    const k=Math.min(1,Math.max(0,(u-.40)/.6))
+    const value=Math.round(antes+(a-antes)*(1-(1-k)**3))
+    ca.textContent=value;cb.textContent=400-value
+    rays.forEach((line,i)=>{
+      const progress=i===0?u/.14:i<3?(u-.14)/.29:(u-.43)/.30
+      line.setAttribute('stroke-dashoffset',19-Math.max(0,Math.min(1,progress))*139)
+      line.style.visibility=progress>=0&&progress<=1?'visible':'hidden'
+    })
+    if(u<1)requestAnimationFrame(frame)
+    else{box.classList.remove('midiendo');rays.forEach(x=>x.remove())}
+   }
+   frame(start)
+ }
+ return {iniciar,pinta,mover,mix,activar,respuesta,conSonido:()=>sonido}
 })()
 
