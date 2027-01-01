@@ -1,0 +1,44 @@
+1
+00:00:00,103 --> 00:00:01,974
+¿Y si fallan todos juntos?
+
+2
+00:00:02,645 --> 00:00:05,595
+En el curso tres casillas guardan
+el mismo bit.
+
+3
+00:00:06,276 --> 00:00:08,648
+Un pulso común invierte las tres.
+
+4
+00:00:09,329 --> 00:00:12,236
+La mayoría da la respuesta
+equivocada y las dos alarmas
+
+5
+00:00:12,250 --> 00:00:14,819
+siguen apagadas porque todos
+coinciden.
+
+6
+00:00:15,500 --> 00:00:18,460
+Para evaluar la protección,
+cuenta también las veces
+
+7
+00:00:18,474 --> 00:00:19,885
+que fallan juntas.
+
+8
+00:00:20,526 --> 00:00:24,206
+Escribe hadox.org/cuantica3
+
+9
+00:00:24,696 --> 00:00:27,496
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,106 --> 00:00:30,466
+Al terminar, abre la práctica.

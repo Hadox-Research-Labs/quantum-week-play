@@ -1,0 +1,44 @@
+1
+00:00:00,103 --> 00:00:01,830
+¿Ya conviene protegerlo?
+
+2
+00:00:02,513 --> 00:00:05,960
+En esta simulación del curso la
+memoria sencilla falla veinte
+
+3
+00:00:05,974 --> 00:00:07,674
+veces en mil intentos.
+
+4
+00:00:08,355 --> 00:00:11,398
+La protegida, ocho en el mismo
+intervalo.
+
+5
+00:00:12,066 --> 00:00:14,200
+Ahorramos doce fallos por mil.
+
+6
+00:00:14,882 --> 00:00:18,183
+Para decidir si vale la pena,
+todavía falta saber cuántos
+
+7
+00:00:18,197 --> 00:00:21,490
+componentes y cuánto tiempo extra
+exige la protección.
+
+8
+00:00:22,118 --> 00:00:25,798
+Escribe hadox.org/cuantica3
+
+9
+00:00:26,288 --> 00:00:29,088
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:29,698 --> 00:00:32,058
+Al terminar, abre la práctica.

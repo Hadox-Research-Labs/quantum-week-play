@@ -1,0 +1,47 @@
+1
+00:00:00,103 --> 00:00:02,145
+¿Qué le hizo ese pulso al cúbit?
+
+2
+00:00:02,829 --> 00:00:06,302
+En el curso llamamos equis a una
+operación que intercambia cero
+
+3
+00:00:06,316 --> 00:00:07,366
+y uno.
+
+4
+00:00:07,671 --> 00:00:11,223
+Si empiezas en cero, dos
+inversiones ideales te devuelven
+
+5
+00:00:11,237 --> 00:00:12,287
+al cero.
+
+6
+00:00:12,658 --> 00:00:14,582
+Cuidado con el diagnóstico.
+
+7
+00:00:15,263 --> 00:00:18,595
+Dos pulsos imperfectos también
+podrían compensarse.
+
+8
+00:00:19,263 --> 00:00:21,253
+Conviene probar cada paso.
+
+9
+00:00:21,881 --> 00:00:25,561
+Escribe hadox.org/cuantica3
+
+10
+00:00:26,051 --> 00:00:28,851
+Entra a la clase
+de 36 minutos.
+
+11
+00:00:29,461 --> 00:00:31,821
+Al terminar, abre la práctica.

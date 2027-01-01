@@ -1,0 +1,41 @@
+1
+00:00:00,103 --> 00:00:02,250
+¿Pueden hablar estos dos vecinos?
+
+2
+00:00:02,921 --> 00:00:06,793
+En el procesador del curso solo
+interactúan sitios contiguos.
+
+3
+00:00:07,474 --> 00:00:10,411
+Para conectar los extremos de
+esta fila de tres,
+
+4
+00:00:10,487 --> 00:00:13,424
+intercambiamos los estados de los
+primeros dos.
+
+5
+00:00:14,105 --> 00:00:16,766
+Ya quedaron juntos los que nos
+interesaban.
+
+6
+00:00:17,447 --> 00:00:21,411
+El recorrido cuesta operaciones y
+también puede introducir errores.
+
+7
+00:00:22,052 --> 00:00:25,732
+Escribe hadox.org/cuantica3
+
+8
+00:00:26,222 --> 00:00:29,022
+Entra a la clase
+de 36 minutos.
+
+9
+00:00:29,632 --> 00:00:31,992
+Al terminar, abre la práctica.

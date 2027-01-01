@@ -1,0 +1,44 @@
+1
+00:00:00,103 --> 00:00:03,185
+Una misma lectura puede esconder
+dos historias.
+
+2
+00:00:03,868 --> 00:00:07,056
+En el curso recibimos cero, uno,
+cero.
+
+3
+00:00:07,724 --> 00:00:10,960
+Pudo fallar el centro al mandar
+tres ceros o las dos orillas
+
+4
+00:00:10,974 --> 00:00:12,543
+al mandar tres unos.
+
+5
+00:00:13,224 --> 00:00:15,056
+La mayoría elige cero.
+
+6
+00:00:15,724 --> 00:00:18,841
+Para saber con qué frecuencia se
+equivoca, hay que probarla
+
+7
+00:00:18,855 --> 00:00:20,687
+con mensajes conocidos.
+
+8
+00:00:21,328 --> 00:00:25,008
+Escribe hadox.org/cuantica3
+
+9
+00:00:25,498 --> 00:00:28,298
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,908 --> 00:00:31,268
+Al terminar, abre la práctica.

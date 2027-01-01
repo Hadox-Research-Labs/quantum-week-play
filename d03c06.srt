@@ -1,0 +1,44 @@
+1
+00:00:00,103 --> 00:00:01,698
+¿Ves el hueco en la fila?
+
+2
+00:00:02,368 --> 00:00:05,907
+Las pinzas ópticas del curso son
+puntos de luz capaces de atrapar
+
+3
+00:00:05,921 --> 00:00:07,214
+átomos neutros.
+
+4
+00:00:07,895 --> 00:00:09,622
+Aquí una quedó vacía.
+
+5
+00:00:10,290 --> 00:00:13,753
+Podemos mover otra que tenga un
+átomo y completar la fila.
+
+6
+00:00:14,421 --> 00:00:17,108
+Para saber cuántos resultados
+entregamos por hora,
+
+7
+00:00:17,237 --> 00:00:19,990
+cuenta también el tiempo que
+tardamos en repararla.
+
+8
+00:00:20,631 --> 00:00:24,311
+Escribe hadox.org/cuantica3
+
+9
+00:00:24,801 --> 00:00:27,601
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,211 --> 00:00:30,571
+Al terminar, abre la práctica.

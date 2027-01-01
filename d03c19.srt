@@ -1,0 +1,40 @@
+1
+00:00:00,103 --> 00:00:01,974
+¿Treinta fallos son muchos?
+
+2
+00:00:02,645 --> 00:00:05,727
+En el curso dos memorias fallan
+treinta veces.
+
+3
+00:00:06,408 --> 00:00:08,924
+Una hizo cien intentos y la otra
+mil.
+
+4
+00:00:09,605 --> 00:00:12,450
+Eso da treinta por ciento frente
+a tres por ciento.
+
+5
+00:00:13,132 --> 00:00:16,328
+Pregunta siempre por el total y
+cuánto duró cada prueba antes
+
+6
+00:00:16,342 --> 00:00:17,885
+de elegir una memoria.
+
+7
+00:00:18,526 --> 00:00:22,206
+Escribe hadox.org/cuantica3
+
+8
+00:00:22,696 --> 00:00:25,496
+Entra a la clase
+de 36 minutos.
+
+9
+00:00:26,106 --> 00:00:28,466
+Al terminar, abre la práctica.

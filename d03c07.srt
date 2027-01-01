@@ -1,0 +1,44 @@
+1
+00:00:00,103 --> 00:00:02,264
+¿Por qué salida saldrá la luz?
+
+2
+00:00:02,947 --> 00:00:05,622
+En nuestro chip simulado hubo
+cien envíos,
+
+3
+00:00:05,724 --> 00:00:08,937
+cuarenta y tres registros arriba
+y treinta y siete abajo.
+
+4
+00:00:09,605 --> 00:00:10,924
+Faltan veinte.
+
+5
+00:00:11,592 --> 00:00:15,753
+Si solo cuentas los ochenta que
+llegaron, ocultas las pérdidas.
+
+6
+00:00:16,434 --> 00:00:19,710
+En el curso aprenderás a pedir
+las dos cifras antes de comparar
+
+7
+00:00:19,724 --> 00:00:20,774
+equipos.
+
+8
+00:00:21,263 --> 00:00:24,943
+Escribe hadox.org/cuantica3
+
+9
+00:00:25,433 --> 00:00:28,233
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,843 --> 00:00:31,203
+Al terminar, abre la práctica.

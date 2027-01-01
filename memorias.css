@@ -1,0 +1,40 @@
+.m3 {color:#f5f9fb;font-size:1rem;line-height:1.48;overflow-wrap:anywhere;min-width:0}
+.m3 .m3marca {font-size:.8rem;letter-spacing:.055em;color:#84f6db;font-weight:750}
+.m3 h3 {font:700 clamp(1.26rem,4.6vw,1.6rem)/1.17 system-ui;margin:10px 0 14px;color:white;text-wrap:balance}
+.m3 p {margin:12px 0 17px}
+.m3 small,.m3 .m3nota {display:block;margin:10px 0 0;color:#c4dce6;font-size:.95rem}
+.m3 button {display:block;color:#091c2c;background:#84f6db;border:1px solid transparent;font:700 1rem/1.2 system-ui;border-radius:10px;min-height:50px;min-width:0;padding:12px 8px;width:100%;cursor:pointer}
+.m3 button:focus-visible,.m3 summary:focus-visible {outline:3px solid #ffba79;outline-offset:3px}
+.m3 .m3eleccion,.m3 .m3bits {display:flex;gap:10px;margin:14px 0}
+.m3 .m3eleccion button {background:#113747;color:white;border-color:#65bea8}
+.m3 .m3eleccion button:hover {background:#195363}
+.m3 .m3barras {background:#0e3043;border-radius:14px;padding:14px 15px}
+.m3 .m3titulo {font-size:.98rem;font-weight:bold;border-bottom:1px solid #396071;padding-bottom:10px}
+.m3 .m3cuenta,.m3 .m3pie {display:flex;align-items:center;justify-content:space-between;margin-top:6px}
+.m3 .m3cuenta strong {font:700 1.4rem/1.4 ui-monospace,monospace}
+.m3 .m3escala {background:linear-gradient(90deg,#071b29 49.6%,#88a7b5 49.6% 50.4%,#071b29 50.4%);height:12px;border-radius:4px}
+.m3 .m3escala i {display:block;border-radius:inherit;width:var(--largo);height:100%;background:#ffb878;transform-origin:left}
+.m3 .m3escala:last-of-type i,.m3 .m3escala~.m3escala i {background:#81f3d6}
+.m3 .m3pie {font: .87rem/1 ui-monospace,monospace;color:#d6e6ed}
+.m3 .m3par {width:100%;border-collapse:collapse;color:white;font-size:1rem}
+.m3 .m3par caption {text-align:left;margin:0 0 9px}
+.m3 .m3par :is(th,td) {padding:6px 3px;text-align:center;border-bottom:1px solid #446476}
+.m3 .m3par tr th:first-child {text-align:left}
+.m3 .m3par strong {display:block;color:#84f6db;border-radius:6px;background:#163e46}
+.bits .m3restaurada span:last-child {color:#84f6db}
+#eco3 {background:radial-gradient(ellipse at 100% 0,#184349,transparent 60%),#0a2032;border-radius:15px;padding:clamp(14px,4vw,24px);margin:20px 0 0}
+#eco3 .m3bits button {font:700 2.3rem ui-monospace,monospace;color:#92ffdf;background:#0b2838;border:2px solid #7decd1;min-height:72px;box-shadow:inset 0 0 15px #7decd11c}
+#eco3 .m3bits [aria-pressed=true] {background:#ffc084;border-color:#ffd8b0;color:#0b1b2a}
+#eco3 .m3lector {border-left:3px solid #88ecd9;padding:4px 10px;margin:15px 0}
+#eco3 .m3lector[data-gana=true] {border-color:#ffbb7c;color:#ffdbb6}
+@media (max-width:355px){.m3 .m3eleccion{display:grid}#taller:has(.m3par) #previo{display:none}}
+@media (prefers-reduced-motion:no-preference){
+ .bits .m3cambio {animation:m3voltea .35s ease-out}
+ .bits .m3restaurada {animation:m3enciende .7s ease-out}
+ @keyframes m3voltea{from{transform:perspective(220px) rotateX(90deg)}to{transform:perspective(220px) rotateX(0)}}
+ @keyframes m3enciende{0%,100%{background:transparent}45%{background:#206061}}
+ .m3 .m3escala i{animation:m3crece .48s cubic-bezier(.2,.6,.3,1)}
+ #eco3 .m3bits button{transition:color .16s,background .16s,transform .15s}
+ #eco3 .m3bits button:active{transform:translateY(3px)}
+ @keyframes m3crece{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}

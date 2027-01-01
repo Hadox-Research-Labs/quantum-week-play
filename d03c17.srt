@@ -1,0 +1,47 @@
+1
+00:00:00,102 --> 00:00:02,408
+Ves cero, uno, cero.
+
+2
+00:00:03,078 --> 00:00:04,128
+Decide.
+
+3
+00:00:04,684 --> 00:00:08,394
+En este reto del curso envié tres
+bits iguales y pudo cambiar uno
+
+4
+00:00:08,408 --> 00:00:09,464
+como máximo.
+
+5
+00:00:10,145 --> 00:00:12,398
+Dos ceros aseguran la respuesta.
+
+6
+00:00:13,066 --> 00:00:16,118
+Para venir de tres unos tendrían
+que haber cambiado los dos
+
+7
+00:00:16,132 --> 00:00:17,182
+extremos.
+
+8
+00:00:17,776 --> 00:00:20,700
+Esa condición es lo que hace
+funcionar la mayoría.
+
+9
+00:00:21,342 --> 00:00:25,022
+Escribe hadox.org/cuantica3
+
+10
+00:00:25,512 --> 00:00:28,312
+Entra a la clase
+de 36 minutos.
+
+11
+00:00:28,922 --> 00:00:31,282
+Al terminar, abre la práctica.

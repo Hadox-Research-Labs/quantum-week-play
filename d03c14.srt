@@ -1,0 +1,40 @@
+1
+00:00:00,103 --> 00:00:01,987
+¿Cuántos usas para guardar uno?
+
+2
+00:00:02,658 --> 00:00:06,227
+En el curso repartimos un cúbit
+entre tres componentes.
+
+3
+00:00:06,908 --> 00:00:10,424
+Cero se codifica con tres ceros y
+uno con tres unos.
+
+4
+00:00:11,105 --> 00:00:13,845
+Una superposición se guarda en el
+conjunto.
+
+5
+00:00:14,526 --> 00:00:18,104
+Leer cada casilla revelaría la
+cadena y perderíamos la fase
+
+6
+00:00:18,118 --> 00:00:19,635
+que queremos conservar.
+
+7
+00:00:20,276 --> 00:00:23,956
+Escribe hadox.org/cuantica3
+
+8
+00:00:24,446 --> 00:00:27,246
+Entra a la clase
+de 36 minutos.
+
+9
+00:00:27,856 --> 00:00:30,216
+Al terminar, abre la práctica.

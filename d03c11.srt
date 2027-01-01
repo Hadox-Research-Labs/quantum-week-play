@@ -1,0 +1,48 @@
+1
+00:00:00,103 --> 00:00:01,540
+El bit sigue igual.
+
+2
+00:00:02,210 --> 00:00:03,261
+¿Y la fase?
+
+3
+00:00:03,895 --> 00:00:07,187
+En el curso preparamos dos
+caminos con igual peso.
+
+4
+00:00:07,855 --> 00:00:11,302
+Invertir el signo de uno deja
+intactas las frecuencias al medir
+
+5
+00:00:11,316 --> 00:00:12,372
+cada camino.
+
+6
+00:00:13,040 --> 00:00:14,911
+Combínalos antes de medir.
+
+7
+00:00:15,592 --> 00:00:19,069
+En este montaje ideal, toda la
+luz cambia de salida.
+
+8
+00:00:19,737 --> 00:00:22,214
+Así descubrimos el error
+escondido.
+
+9
+00:00:22,842 --> 00:00:26,522
+Escribe hadox.org/cuantica3
+
+10
+00:00:27,012 --> 00:00:29,812
+Entra a la clase
+de 36 minutos.
+
+11
+00:00:30,422 --> 00:00:32,782
+Al terminar, abre la práctica.

@@ -1,0 +1,43 @@
+1
+00:00:00,103 --> 00:00:01,593
+¿Dónde vive un cúbit?
+
+2
+00:00:02,276 --> 00:00:05,499
+En esta mesa del curso elegimos
+dos estados de un átomo
+
+3
+00:00:05,513 --> 00:00:07,253
+y los llamamos cero y uno.
+
+4
+00:00:07,934 --> 00:00:10,477
+El átomo tiene más posibilidades.
+
+5
+00:00:11,158 --> 00:00:13,937
+Si un pulso lo manda fuera de las
+dos elegidas,
+
+6
+00:00:13,987 --> 00:00:16,056
+el lector puede perder la pista.
+
+7
+00:00:16,737 --> 00:00:19,845
+Ese escape también cuenta al
+evaluar una memoria.
+
+8
+00:00:20,486 --> 00:00:24,166
+Escribe hadox.org/cuantica3
+
+9
+00:00:24,656 --> 00:00:27,456
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,066 --> 00:00:30,426
+Al terminar, abre la práctica.

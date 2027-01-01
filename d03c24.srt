@@ -1,0 +1,44 @@
+1
+00:00:00,103 --> 00:00:01,566
+Treinta contra doce.
+
+2
+00:00:02,250 --> 00:00:03,977
+¿Cuántos fallos evitas?
+
+3
+00:00:04,645 --> 00:00:07,604
+En la práctica del curso
+comparamos dos memorias durante
+
+4
+00:00:07,618 --> 00:00:10,700
+el mismo tiempo, con mil intentos
+cada una.
+
+5
+00:00:11,368 --> 00:00:14,793
+La cuenta de la protegida incluye
+los fallos al corregir.
+
+6
+00:00:15,460 --> 00:00:18,789
+Decide qué mejora puedes defender
+y después juega a rescatar
+
+7
+00:00:18,803 --> 00:00:19,853
+el mensaje.
+
+8
+00:00:20,447 --> 00:00:24,127
+Escribe hadox.org/cuantica3
+
+9
+00:00:24,617 --> 00:00:27,417
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,027 --> 00:00:30,387
+Al terminar, abre la práctica.

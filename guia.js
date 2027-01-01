@@ -3,7 +3,7 @@
 'use strict'
 const v=$('video'),body=document.body, lead=$('leccionPaso'), tail=$('salidaPaso')
 const secs=2160, labels=['Clase completa','Práctica','Juego','Dos preguntas','Microcredencial']
-const memory=new Map(),states={},lessons=[1,2]
+const memory=new Map(),states={},lessons=[1,2,3]
 let n=1,view='',canSave=saved,start=0,lastWhole=-1,sourceReady=false
 const stamp=k=>claveCurso('ctc-completa-v1-'+k)
 function get(k,fallback){
@@ -34,7 +34,7 @@ const ready=i=>seen(i)&&done.has(i)
 const explored=i=>ready(i)||seen(i)&&get('lab-'+i,false)===true
 const medal=i=>curso.nivel(i)===3
 const next=i=>!seen(i)?'#dia-'+i:!ready(i)?'#practica-'+i:'#juego-'+i
-const gameName=()=>n===1?'Apaga la salida B':'Borra la marca'
+const gameName=()=>n===3?'Rescata el mensaje':n===1?'Apaga la salida B':'Borra la marca'
 Object.assign(curso,{vista:seen,ejercicio:i=>curso.practica(i)&&explored(i),practica:i=>view==='taller'&&i===n&&seen(i),juego:ready,resuelta:i=>{
  if(!curso.practica(i))return
  showGameLink()
@@ -134,7 +134,7 @@ function lesson(c,blocked){
  const s=states[n],prior=seen(n)
  start=prior?(c?capitulos[c-1].t:0):Math.max(0,s.at-.2)
  const clue=c&&dias[n-1].clips[c-1]
- const mission=n===1?'Dos detectores marcan lo mismo. ¿Se rompió el equipo? Aprende qué es un fotón y cómo poner a prueba esa sospecha.':'¿Por qué deja de cambiar el reparto de luz? Descubre qué pistas deja cada camino y qué podemos concluir al comparar dos mediciones.'
+ const mission=n===3?'Guardaste un cero y ahora lees uno. ¿Qué pista te ayudaría a detectar el error?':n===1?'Dos detectores marcan lo mismo. ¿Se rompió el equipo? Aprende qué es un fotón y cómo poner a prueba esa sospecha.':'¿Por qué deja de cambiar el reparto de luz? Descubre qué pistas deja cada camino y qué podemos concluir al comparar dos mediciones.'
  lead.innerHTML='<h2>'+dias[n-1].t+'</h2><p>'+mission+'</p>'+
  (blocked?'<p class="bloqueo" role="status">Primero termina esta clase. Después se abrirá la práctica.</p>':'')
  $('enCurso').hidden=false
@@ -164,7 +164,7 @@ function showGameLink(){
 function practice(warn){
  meter(2)
  $('taller').querySelector('.tag').textContent='PRÁCTICA · 15 MINUTOS · DATOS SIMULADOS'
- $('previo').textContent=done.has(n)?'Ya resolviste esta práctica. Puedes volver a probar los controles o continuar.':n===1?'Compara 90° y 0° en el simulador. Después resuelve el caso para abrir el juego.':'Descarta la última pareja y recupérala. Después resuelve el caso para abrir el juego.'
+ $('previo').textContent=done.has(n)?'Ya resolviste esta práctica. Puedes volver a probar los controles o continuar.':n===3?'Elige una memoria para cada espera. Después resolverás un caso nuevo para abrir «Rescata el mensaje».':n===1?'Compara 90° y 0° en el simulador. Después resuelve el caso para abrir el juego.':'Descarta la última pareja y recupérala. Después resuelve el caso para abrir el juego.'
  $('lab').hidden=false
  if(warn&&!done.has(n))$('previo').prepend('Primero resuelve la práctica. ')
  laboratorio(n)
@@ -185,9 +185,11 @@ function practice(warn){
   $('casoNuevo').hidden=!open
   $('ejercicio').querySelectorAll('input,button').forEach(b=>b.disabled=!open)
   if(open){
-   describe.textContent=n===1?'Con contraste 0,8, el primer detector pasa de 200 a 360 al girar de 90° a 0°. Ahora calcula qué ocurriría a 60°.':'Con las cuatro parejas, el promedio es 0,5. Al quitar la única diferencia sube a 1. Ahora trabajarás con cuatro grupos de datos.'
+   button.hidden=false
+   describe.textContent=n===3?'Calcula ahora cuántos fallos se evitaron en una prueba nueva.':n===1?'Con contraste 0,8, el primer detector pasa de 200 a 360 al girar de 90° a 0°. Ahora calcula qué ocurriría a 60°.':'Con las cuatro parejas, el promedio es 0,5. Al quitar la única diferencia sube a 1. Ahora trabajarás con cuatro grupos de datos.'
    button.textContent=done.has(n)?'Revisar la práctica':'Resolver el caso →'
    button.onclick=()=>$('casoNuevo').scrollIntoView({block:'start'})
+  }else if(n===3){button.hidden=true
   }else if(n===1){
    button.textContent='Comparar 90° y 0° →'
    button.onclick=()=>{
@@ -209,6 +211,7 @@ function practice(warn){
   set('lab-'+n,true)
   practiceForm()
  }
+ if(n===3)window.compararMemorias({host:$('lab'),leer:get,guardar:set,finalizar:finish,abierto:explored(n)})
  practiceForm()
  if(done.has(n))$('previo').after($('finJuego'))
  else $('feedback').after($('finJuego'))
@@ -268,7 +271,7 @@ function route(){
  mergeBadges()
  const h=location.hash
  const match=h.match(/^#(dia|clase|juego|pista|practica|simulador|repaso|lectura|mandos)-([1-7])(?:-c-([1-9]|1\d|2[0-4]))?$/)
- const social=new URLSearchParams(location.search).get('utm_content')?.match(/^d0([12])c(\d\d)$/)
+ const social=new URLSearchParams(location.search).get('utm_content')?.match(/^d0([123])c(\d\d)$/)
  const kind=match?.[1]||h.slice(1)
  n=match?Number(match[2]):!h&&social?Number(social[1]):last()
  let c=match?.[3]?Number(match[3]):!h&&social&&Number(social[1])===n?Number(social[2]):0

@@ -1,0 +1,43 @@
+1
+00:00:00,103 --> 00:00:02,330
+¿Cinco protegen mejor que tres?
+
+2
+00:00:03,013 --> 00:00:06,407
+En el ejercicio clásico del
+curso, cinco votos iguales
+
+3
+00:00:06,421 --> 00:00:08,700
+al inicio resisten dos cambios.
+
+4
+00:00:09,368 --> 00:00:11,464
+Tres votos solo resisten uno.
+
+5
+00:00:12,132 --> 00:00:15,293
+Para una memoria cuántica
+necesitamos otra prueba.
+
+6
+00:00:15,960 --> 00:00:19,236
+También hay que cuidar la fase y
+contar los fallos que introduce
+
+7
+00:00:19,250 --> 00:00:20,674
+la propia corrección.
+
+8
+00:00:21,302 --> 00:00:24,982
+Escribe hadox.org/cuantica3
+
+9
+00:00:25,472 --> 00:00:28,272
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,882 --> 00:00:31,242
+Al terminar, abre la práctica.

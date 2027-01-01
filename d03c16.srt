@@ -1,0 +1,48 @@
+1
+00:00:00,101 --> 00:00:01,618
+Dos alertas.
+
+2
+00:00:02,303 --> 00:00:03,740
+¿Dónde mirarías?
+
+3
+00:00:04,421 --> 00:00:08,043
+En el curso comparamos tres
+casillas que empezaron iguales.
+
+4
+00:00:08,724 --> 00:00:11,236
+La primera discrepa con la
+segunda y la segunda
+
+5
+00:00:11,250 --> 00:00:12,319
+con la tercera.
+
+6
+00:00:12,987 --> 00:00:15,727
+Si cambió una sola, fue la del
+centro.
+
+7
+00:00:16,408 --> 00:00:19,868
+Las alarmas señalan la posición
+aunque todavía ignores el valor
+
+8
+00:00:19,882 --> 00:00:20,990
+que guardabas.
+
+9
+00:00:21,631 --> 00:00:25,311
+Escribe hadox.org/cuantica3
+
+10
+00:00:25,801 --> 00:00:28,601
+Entra a la clase
+de 36 minutos.
+
+11
+00:00:29,211 --> 00:00:31,571
+Al terminar, abre la práctica.

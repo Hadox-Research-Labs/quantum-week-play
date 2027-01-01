@@ -1,0 +1,48 @@
+1
+00:00:00,103 --> 00:00:01,830
+¿Cuánto aguanta la señal?
+
+2
+00:00:02,513 --> 00:00:05,095
+Mira estas franjas simuladas del
+curso.
+
+3
+00:00:05,763 --> 00:00:08,043
+Al principio van de diez a
+noventa.
+
+4
+00:00:08,724 --> 00:00:11,200
+Después, de treinta a setenta.
+
+5
+00:00:11,882 --> 00:00:14,464
+El promedio de los extremos sigue
+en cincuenta,
+
+6
+00:00:14,566 --> 00:00:16,661
+pero el contraste cae a la mitad.
+
+7
+00:00:17,342 --> 00:00:20,302
+Para estudiar la coherencia nos
+interesa justo lo que se va
+
+8
+00:00:20,316 --> 00:00:21,366
+borrando.
+
+9
+00:00:21,723 --> 00:00:25,403
+Escribe hadox.org/cuantica3
+
+10
+00:00:25,893 --> 00:00:28,693
+Entra a la clase
+de 36 minutos.
+
+11
+00:00:29,303 --> 00:00:31,663
+Al terminar, abre la práctica.

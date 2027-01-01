@@ -1,0 +1,47 @@
+1
+00:00:00,103 --> 00:00:01,153
+¿Coinciden?
+
+2
+00:00:01,790 --> 00:00:03,569
+No destapes los bits.
+
+3
+00:00:04,237 --> 00:00:07,727
+En el curso cada uno cambia una
+lámpara si vale uno.
+
+4
+00:00:08,395 --> 00:00:10,543
+Dos cambios la dejan apagada.
+
+5
+00:00:11,224 --> 00:00:12,977
+Ningún cambio también.
+
+6
+00:00:13,645 --> 00:00:16,924
+Si termina prendida, los valores
+eran distintos.
+
+7
+00:00:17,605 --> 00:00:21,407
+Esa pista se llama paridad y nos
+ayuda a detectar errores sin leer
+
+8
+00:00:21,421 --> 00:00:22,582
+cada casilla.
+
+9
+00:00:23,210 --> 00:00:26,890
+Escribe hadox.org/cuantica3
+
+10
+00:00:27,380 --> 00:00:30,180
+Entra a la clase
+de 36 minutos.
+
+11
+00:00:30,790 --> 00:00:33,150
+Al terminar, abre la práctica.

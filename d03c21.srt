@@ -1,0 +1,48 @@
+1
+00:00:00,102 --> 00:00:01,421
+Mismo diseño.
+
+2
+00:00:02,079 --> 00:00:03,437
+Distinto ruido.
+
+3
+00:00:04,105 --> 00:00:07,622
+En esta simulación del curso un
+chip falla más que el otro.
+
+4
+00:00:08,290 --> 00:00:09,937
+¿Culparías al material?
+
+5
+00:00:10,605 --> 00:00:13,227
+Intercambia primero los canales
+de lectura.
+
+6
+00:00:13,895 --> 00:00:16,920
+Si el problema se mueve con el
+lector, acaba de cambiar
+
+7
+00:00:16,934 --> 00:00:18,095
+el sospechoso.
+
+8
+00:00:18,776 --> 00:00:22,608
+Una comparación útil pone en
+riesgo tu explicación favorita.
+
+9
+00:00:23,236 --> 00:00:26,916
+Escribe hadox.org/cuantica3
+
+10
+00:00:27,406 --> 00:00:30,206
+Entra a la clase
+de 36 minutos.
+
+11
+00:00:30,816 --> 00:00:33,176
+Al terminar, abre la práctica.

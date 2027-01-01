@@ -1,0 +1,46 @@
+1
+00:00:00,103 --> 00:00:02,553
+¿Cómo sujetas un átomo sin
+tocarlo?
+
+2
+00:00:03,224 --> 00:00:06,187
+En este ejemplo del curso le
+quitamos un electrón.
+
+3
+00:00:06,868 --> 00:00:10,780
+Ahora tiene carga y podemos
+confinarlo con campos eléctricos.
+
+4
+00:00:11,460 --> 00:00:12,510
+Es un ion.
+
+5
+00:00:13,105 --> 00:00:16,411
+Usamos dos estados internos para
+guardar información.
+
+6
+00:00:17,079 --> 00:00:19,503
+Uno puede verse brillante al
+iluminarlo.
+
+7
+00:00:20,184 --> 00:00:23,832
+Para confiar en la oscuridad,
+comprueba primero el detector.
+
+8
+00:00:24,473 --> 00:00:28,153
+Escribe hadox.org/cuantica3
+
+9
+00:00:28,643 --> 00:00:31,443
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:32,053 --> 00:00:34,413
+Al terminar, abre la práctica.

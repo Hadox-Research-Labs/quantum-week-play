@@ -158,6 +158,7 @@ function board(focus=false){
  el('escena').innerHTML=right
  if(stage===3&&n===1&&medal(1))releaseReward=window.premioLuz(el('escena'))
  if(stage===3&&n===2&&medal(2))releaseReward=window.premioMarca(el('escena'))
+ if(stage===3&&n===3&&medal(3))releaseReward=window.premioMayoria(el('escena'))
  if(stage===3)el('escena').insertAdjacentHTML('beforeend','<div class="piePremio"><a href="'+(n>=2?'#mapa':'#dia-'+(n+1))+'">'+(n>=2?'Ver el programa':'Siguiente clase · '+dias[n].t)+' →</a>'+(curso.juego(n)?cmd('repetir','Volver a jugar','suave'):'')+'</div>')
  if(el('pistaLocal'))el('pistaLocal').ontoggle=e=>{if(e.target.open)window.ctcPaso?.('pista_leida',n)}
  if(!stage&&state.n===5&&el('mando'))el('mando').setAttribute('aria-valuetext',el('universo').firstElementChild.getAttribute('aria-label')||el('mando').value+' MHz')
@@ -220,6 +221,7 @@ document.addEventListener('click',e=>{
   if(mover(state,move)==='reset'){select(n,false,true);return}
   if(state.won)keep(1)
   board()
+  if(n===3)window.animarCorreccion(el('universo'),move)
   if(n===1)window.juegosLuz.respuesta(el('universo'),antes,state.a)
   const b=el('escena').querySelector('[data-move="'+move+'"]:not([disabled])')||el('escena').querySelector('button:not([disabled])')
   if(b){b.focus({preventScroll:true});if(b.getBoundingClientRect().bottom>innerHeight-10)b.scrollIntoView({block:'center'})}

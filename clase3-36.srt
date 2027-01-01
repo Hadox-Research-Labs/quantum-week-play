@@ -1,0 +1,2918 @@
+1
+00:00:00,413 --> 00:00:01,810
+Guardaste un cero.
+
+2
+00:00:02,478 --> 00:00:04,940
+Cerré la caja y ahora ves un uno.
+
+3
+00:00:05,607 --> 00:00:06,951
+¿Falló la memoria?
+
+4
+00:00:09,536 --> 00:00:12,634
+Bienvenido a Cuántica, tecnología
+y ciencia,
+
+5
+00:00:12,684 --> 00:00:16,849
+el curso gratuito de Edgar Valdés
+en Neurolitiks Advanced Studies.
+
+6
+00:00:17,520 --> 00:00:21,132
+Esta es la clase tres de siete,
+Hardware y errores.
+
+7
+00:00:21,801 --> 00:00:25,159
+Durante treinta y seis minutos
+vas a decidir si vale la pena
+
+8
+00:00:25,173 --> 00:00:28,825
+construir una memoria más grande
+para guardar un solo dato.
+
+9
+00:00:29,494 --> 00:00:33,106
+Al final se abrirá una práctica
+con dos memorias a prueba.
+
+10
+00:00:35,674 --> 00:00:37,310
+Regresemos a la caja.
+
+11
+00:00:37,981 --> 00:00:40,011
+Tú sabes que guardaste un cero.
+
+12
+00:00:40,680 --> 00:00:43,580
+Tu compañera acaba de entrar y
+solo ve el uno.
+
+13
+00:00:44,248 --> 00:00:47,860
+Para ella, quizá el uno estuvo
+ahí desde el principio.
+
+14
+00:00:48,528 --> 00:00:52,047
+¿Qué pista podrías dejarle para
+que descubra si algo cambió?
+
+15
+00:00:56,277 --> 00:00:58,559
+Un bit puede tomar dos valores.
+
+16
+00:00:59,230 --> 00:01:00,563
+Cero o uno.
+
+17
+00:01:01,233 --> 00:01:04,450
+Aquí encendemos la lámpara para
+representar el uno.
+
+18
+00:01:05,120 --> 00:01:06,809
+Te propongo un contrato.
+
+19
+00:01:07,478 --> 00:01:10,314
+Guardamos el mismo valor en tres
+casillas y,
+
+20
+00:01:10,377 --> 00:01:14,346
+mientras la caja está cerrada,
+puede cambiar como máximo una.
+
+21
+00:01:15,015 --> 00:01:18,167
+Al abrirla aparece cero, uno,
+cero.
+
+22
+00:01:18,836 --> 00:01:20,999
+Elige qué valor recuperarías.
+
+23
+00:01:21,669 --> 00:01:24,794
+Guarda también la condición que
+te permite decidir.
+
+24
+00:01:25,463 --> 00:01:28,035
+Al final de la clase la vamos a
+retirar.
+
+25
+00:01:30,412 --> 00:01:33,306
+Ahora la caja tiene dos caminos
+para la luz.
+
+26
+00:01:33,957 --> 00:01:37,410
+Por cada ensayo preparamos un
+fotón, una unidad de luz,
+
+27
+00:01:37,424 --> 00:01:38,952
+en nuestro modelo ideal.
+
+28
+00:01:39,601 --> 00:01:43,012
+Al detectar el fotón en la salida
+de arriba anotamos cero.
+
+29
+00:01:43,661 --> 00:01:45,189
+Abajo anotamos uno.
+
+30
+00:01:45,838 --> 00:01:48,982
+Con esas dos posibilidades
+podemos representar la unidad
+
+31
+00:01:48,996 --> 00:01:51,349
+de información cuántica, el
+cúbit.
+
+32
+00:01:53,915 --> 00:01:56,565
+Un cúbit puede estar en una
+superposición.
+
+33
+00:01:57,216 --> 00:02:00,501
+Para calcular qué veremos al
+combinar los caminos necesitamos
+
+34
+00:02:00,515 --> 00:02:03,658
+saber cuánto aporta cada
+posibilidad y cómo se alinean sus
+
+35
+00:02:03,672 --> 00:02:04,722
+aportes.
+
+36
+00:02:05,205 --> 00:02:08,812
+Esa alineación relativa es la
+fase que exploramos en las clases
+
+37
+00:02:08,826 --> 00:02:09,876
+anteriores.
+
+38
+00:02:10,489 --> 00:02:11,915
+Mira las flechas.
+
+39
+00:02:12,564 --> 00:02:14,775
+Un par apunta en la misma
+dirección.
+
+40
+00:02:15,424 --> 00:02:18,049
+En el otro par, una apunta al
+revés.
+
+41
+00:02:20,611 --> 00:02:23,338
+Imagina que cubres las flechas
+con tu mano.
+
+42
+00:02:23,988 --> 00:02:26,819
+Solo verás dos caminos de igual
+intensidad.
+
+43
+00:02:27,468 --> 00:02:30,788
+Haz una predicción antes de
+descubrir hacia dónde apuntan.
+
+44
+00:02:35,001 --> 00:02:38,531
+Si medimos directamente el
+camino, las dos preparaciones dan
+
+45
+00:02:38,545 --> 00:02:40,254
+mitad y mitad en promedio.
+
+46
+00:02:40,905 --> 00:02:44,341
+Si juntamos los caminos con el
+mismo dispositivo ideal,
+
+47
+00:02:44,462 --> 00:02:48,129
+una preparación sale siempre por
+arriba y la otra por abajo.
+
+48
+00:02:48,778 --> 00:02:51,664
+Acabas de distinguir dos
+preparaciones que parecían
+
+49
+00:02:51,678 --> 00:02:52,728
+idénticas.
+
+50
+00:02:53,327 --> 00:02:56,290
+¿Qué tendría que conservar una
+buena memoria para que mañana
+
+51
+00:02:56,304 --> 00:02:58,039
+puedas repetir esa prueba?
+
+52
+00:03:00,415 --> 00:03:02,421
+Tenemos una orden de trabajo.
+
+53
+00:03:03,106 --> 00:03:07,106
+Preparar un estado, esperar un
+intervalo preciso y recuperarlo
+
+54
+00:03:07,120 --> 00:03:08,765
+para hacer una medición.
+
+55
+00:03:09,448 --> 00:03:11,200
+En una pizarra es fácil.
+
+56
+00:03:11,883 --> 00:03:14,866
+Dibujas un cero, un uno y una
+flecha.
+
+57
+00:03:15,550 --> 00:03:18,787
+En el laboratorio alguien tiene
+que decidir qué objeto va
+
+58
+00:03:18,801 --> 00:03:20,941
+a obedecer esas instrucciones.
+
+59
+00:03:23,524 --> 00:03:25,850
+Dibuja tres columnas en tu hoja.
+
+60
+00:03:26,534 --> 00:03:28,834
+En la primera apunta qué
+guardamos.
+
+61
+00:03:29,516 --> 00:03:32,137
+En la segunda, el tiempo de
+espera.
+
+62
+00:03:32,819 --> 00:03:35,894
+En la última irá lo que realmente
+recuperamos.
+
+63
+00:03:40,135 --> 00:03:44,202
+Imagina un átomo con varios
+niveles de energía permitidos.
+
+64
+00:03:44,887 --> 00:03:47,697
+Se eligen dos estados
+distinguibles y se les da
+
+65
+00:03:47,711 --> 00:03:49,423
+el papel de cero y uno.
+
+66
+00:03:50,106 --> 00:03:53,063
+Se aprende a preparar uno de
+ellos, a transformar
+
+67
+00:03:53,077 --> 00:03:56,395
+la combinación con un pulso y a
+leer el resultado.
+
+68
+00:03:57,078 --> 00:04:00,664
+Si el objeto acaba en otro nivel,
+nuestra descripción de dos
+
+69
+00:04:00,678 --> 00:04:02,992
+estados ya resulta insuficiente.
+
+70
+00:04:05,565 --> 00:04:07,745
+Vamos a visitar cuatro mesas.
+
+71
+00:04:08,430 --> 00:04:10,115
+Lleva tres preguntas.
+
+72
+00:04:10,798 --> 00:04:12,751
+¿Dónde se guarda la información?
+
+73
+00:04:13,435 --> 00:04:14,919
+¿Con qué se la controla?
+
+74
+00:04:15,616 --> 00:04:17,903
+¿Qué puede salir mal antes de
+leerla?
+
+75
+00:04:18,600 --> 00:04:21,409
+Mantén el mismo tiempo de espera
+en tu hoja.
+
+76
+00:04:22,092 --> 00:04:24,634
+Si en una mesa esperas mil veces
+más,
+
+77
+00:04:24,675 --> 00:04:28,020
+luego será difícil saber a qué
+atribuir la diferencia.
+
+78
+00:04:30,418 --> 00:04:31,566
+Primera mesa.
+
+79
+00:04:32,278 --> 00:04:35,739
+En el centro hay un átomo al que
+se le quitó un electrón.
+
+80
+00:04:36,448 --> 00:04:39,084
+Tiene carga eléctrica y lo
+llamamos ion.
+
+81
+00:04:39,793 --> 00:04:43,186
+Aquí unos campos eléctricos lo
+mantienen confinado.
+
+82
+00:04:43,895 --> 00:04:47,865
+En el dibujo el punto oscila para
+que veas que sigue moviéndose.
+
+83
+00:04:48,575 --> 00:04:52,443
+El cero y el uno de esta memoria
+están en dos estados internos
+
+84
+00:04:52,457 --> 00:04:53,507
+del ion.
+
+85
+00:04:55,782 --> 00:04:58,623
+En un método de lectura
+iluminamos el ion.
+
+86
+00:04:59,335 --> 00:05:03,347
+Uno de los estados dispersa mucha
+luz y el otro, muy poca.
+
+87
+00:05:04,056 --> 00:05:07,966
+Contamos los fotones durante un
+intervalo y usamos una frontera
+
+88
+00:05:07,980 --> 00:05:10,464
+para decidir entre brillante y
+oscuro.
+
+89
+00:05:11,173 --> 00:05:13,286
+Mira estos dos registros.
+
+90
+00:05:13,995 --> 00:05:16,493
+En ambos el contador se queda en
+cero.
+
+91
+00:05:17,203 --> 00:05:20,155
+En el segundo alguien desconectó
+el detector.
+
+92
+00:05:22,762 --> 00:05:26,440
+Las dos pantallas vacías se ven
+exactamente iguales.
+
+93
+00:05:27,151 --> 00:05:30,526
+Necesitas una prueba que produzca
+luz a propósito.
+
+94
+00:05:31,236 --> 00:05:34,185
+¿Qué esperarías ver en cada
+detector al hacerla?
+
+95
+00:05:38,468 --> 00:05:41,964
+Antes de aceptar un resultado
+oscuro, prepara el estado
+
+96
+00:05:41,978 --> 00:05:44,695
+que debería brillar y comprueba
+el detector.
+
+97
+00:05:45,406 --> 00:05:48,922
+Esa prueba de control costó una
+preparación adicional.
+
+98
+00:05:49,631 --> 00:05:50,681
+Anótala.
+
+99
+00:05:51,324 --> 00:05:54,234
+A medida que incluyamos medidas
+de seguridad,
+
+100
+00:05:54,269 --> 00:05:57,991
+crecerá el trabajo necesario para
+entregar un dato fiable.
+
+101
+00:06:00,402 --> 00:06:01,609
+Segunda mesa.
+
+102
+00:06:02,259 --> 00:06:04,948
+El componente está fabricado
+sobre un chip.
+
+103
+00:06:05,597 --> 00:06:07,654
+Es un circuito superconductor.
+
+104
+00:06:08,316 --> 00:06:11,408
+A temperaturas muy bajas una
+corriente puede circular
+
+105
+00:06:11,422 --> 00:06:14,613
+por el material sin la
+resistencia eléctrica habitual.
+
+106
+00:06:15,262 --> 00:06:19,084
+El diseño del circuito permite
+distinguir niveles de energía.
+
+107
+00:06:19,746 --> 00:06:22,499
+Usamos los dos inferiores como
+cero y uno.
+
+108
+00:06:25,003 --> 00:06:28,443
+La separación entre niveles
+indica cuánta energía hace falta
+
+109
+00:06:28,457 --> 00:06:30,282
+para pasar de uno a otro.
+
+110
+00:06:30,932 --> 00:06:34,858
+En el dibujo, busca la separación
+que corresponde a nuestro dato.
+
+111
+00:06:38,952 --> 00:06:41,718
+¿Para qué hace falta un
+refrigerador tan grande?
+
+112
+00:06:42,381 --> 00:06:45,018
+Si el ambiente aporta suficiente
+energía,
+
+113
+00:06:45,088 --> 00:06:48,614
+podemos encontrar el circuito
+excitado antes de comenzar.
+
+114
+00:06:49,263 --> 00:06:52,673
+Enfriarlo ayuda a preparar un
+punto de partida conocido.
+
+115
+00:06:53,322 --> 00:06:55,963
+Luego enviamos pulsos de
+microondas para controlar
+
+116
+00:06:55,977 --> 00:06:57,027
+el estado.
+
+117
+00:06:57,472 --> 00:06:58,871
+Observa la escala.
+
+118
+00:06:59,520 --> 00:07:02,908
+La diferencia entre el primer
+nivel y el segundo es ligeramente
+
+119
+00:07:02,922 --> 00:07:04,528
+distinta de la siguiente.
+
+120
+00:07:05,178 --> 00:07:07,634
+Eso ayuda a seleccionar la
+transición.
+
+121
+00:07:10,129 --> 00:07:12,018
+Prueba este pulso más corto.
+
+122
+00:07:12,669 --> 00:07:15,890
+Su contenido de frecuencias se
+ensancha y puede alcanzar otra
+
+123
+00:07:15,904 --> 00:07:16,953
+transición.
+
+124
+00:07:17,501 --> 00:07:20,748
+Querías terminar antes y ahora
+tienes que comprobar cuántas
+
+125
+00:07:20,762 --> 00:07:22,986
+veces saliste de la pareja
+elegida.
+
+126
+00:07:23,636 --> 00:07:27,101
+En tu hoja añade una columna para
+la calidad del control junto
+
+127
+00:07:27,115 --> 00:07:28,165
+a la duración.
+
+128
+00:07:30,423 --> 00:07:33,102
+En la tercera mesa encuentras
+seis puntos de luz
+
+129
+00:07:33,116 --> 00:07:34,374
+muy concentrada.
+
+130
+00:07:35,025 --> 00:07:38,242
+Cada uno puede atrapar un átomo
+eléctricamente neutro.
+
+131
+00:07:38,891 --> 00:07:41,876
+A estas trampas las llamamos
+pinzas ópticas.
+
+132
+00:07:42,525 --> 00:07:44,260
+Mira la imagen de carga.
+
+133
+00:07:44,909 --> 00:07:46,657
+¿Cuántos átomos contamos?
+
+134
+00:07:47,306 --> 00:07:48,356
+Hay cinco.
+
+135
+00:07:48,904 --> 00:07:50,523
+Una trampa está vacía.
+
+136
+00:07:53,127 --> 00:07:54,630
+Tienes dos opciones.
+
+137
+00:07:55,281 --> 00:07:58,656
+Volver a cargar la fila completa
+o rescatar uno de los átomos
+
+138
+00:07:58,670 --> 00:08:00,160
+que sobran a la derecha.
+
+139
+00:08:00,809 --> 00:08:03,227
+Señala con el dedo cuál moverías.
+
+140
+00:08:07,570 --> 00:08:10,778
+Queremos que tres átomos formen
+una fila con una separación
+
+141
+00:08:10,792 --> 00:08:11,842
+concreta.
+
+142
+00:08:12,275 --> 00:08:15,853
+Podemos mover una de las trampas
+ocupadas para llenar el hueco.
+
+143
+00:08:16,502 --> 00:08:20,393
+La distancia importa porque, al
+excitar los átomos de determinada
+
+144
+00:08:20,407 --> 00:08:23,701
+manera, uno puede cambiar la
+respuesta del vecino.
+
+145
+00:08:24,350 --> 00:08:27,915
+Esa interacción permite realizar
+operaciones entre ellos.
+
+146
+00:08:28,564 --> 00:08:32,644
+En esta animación el círculo solo
+señala qué vecinos hemos elegido.
+
+147
+00:08:35,266 --> 00:08:37,285
+¿Cuándo arrancarías el
+cronómetro?
+
+148
+00:08:37,935 --> 00:08:40,602
+Si interesa estudiar una
+operación con la fila ya
+
+149
+00:08:40,616 --> 00:08:43,227
+preparada, mide desde ese
+momento.
+
+150
+00:08:43,876 --> 00:08:46,822
+Si te pidieron entregar cien
+resultados por hora,
+
+151
+00:08:46,866 --> 00:08:50,022
+incluye la carga, las
+comprobaciones y los intentos
+
+152
+00:08:50,036 --> 00:08:51,436
+que hubo que repetir.
+
+153
+00:08:52,085 --> 00:08:55,692
+El mismo aparato puede recibir
+dos evaluaciones distintas porque
+
+154
+00:08:55,706 --> 00:08:57,995
+le hicimos dos preguntas
+distintas.
+
+155
+00:09:00,413 --> 00:09:01,482
+Cuarta mesa.
+
+156
+00:09:02,152 --> 00:09:05,670
+Sobre el chip hay dos guías por
+las que puede viajar la luz.
+
+157
+00:09:06,338 --> 00:09:08,882
+Si acercamos las guías durante un
+tramo,
+
+158
+00:09:08,998 --> 00:09:11,304
+la luz puede pasar de una a otra.
+
+159
+00:09:11,973 --> 00:09:15,122
+Ese tramo permite combinar los
+caminos del fotón.
+
+160
+00:09:15,790 --> 00:09:17,834
+Al final hay dos detectores.
+
+161
+00:09:18,502 --> 00:09:21,674
+Aquí el desafío incluye mantener
+la señal durante todo
+
+162
+00:09:21,688 --> 00:09:22,738
+el recorrido.
+
+163
+00:09:25,237 --> 00:09:27,583
+Vamos a auditar una tabla
+inventada.
+
+164
+00:09:28,254 --> 00:09:29,678
+Hubo cien envíos.
+
+165
+00:09:30,347 --> 00:09:33,365
+El detector superior registró
+cuarenta y tres.
+
+166
+00:09:34,033 --> 00:09:36,248
+El inferior, treinta y siete.
+
+167
+00:09:36,916 --> 00:09:40,856
+En este modelo cada envío puede
+producir a lo sumo un registro.
+
+168
+00:09:41,524 --> 00:09:43,120
+¿Qué pasó con los demás?
+
+169
+00:09:43,789 --> 00:09:45,859
+Hay veinte envíos sin detección.
+
+170
+00:09:46,527 --> 00:09:49,822
+La tabla por sí sola deja
+abiertas varias causas.
+
+171
+00:09:52,392 --> 00:09:55,605
+Señala cuál de estas piezas
+revisarías primero.
+
+172
+00:09:56,274 --> 00:09:58,828
+La fuente, la guía o el detector.
+
+173
+00:09:59,496 --> 00:10:02,945
+¿Cómo lo comprobarías sin cambiar
+las tres al mismo tiempo?
+
+174
+00:10:07,168 --> 00:10:10,238
+Si te pregunto qué fracción de
+los envíos llegó arriba,
+
+175
+00:10:10,354 --> 00:10:12,476
+divides cuarenta y tres entre
+cien.
+
+176
+00:10:13,146 --> 00:10:16,532
+Si pregunto por la fracción
+superior entre los registrados,
+
+177
+00:10:16,568 --> 00:10:18,098
+divides entre ochenta.
+
+178
+00:10:18,767 --> 00:10:20,573
+El numerador es idéntico.
+
+179
+00:10:21,241 --> 00:10:23,456
+El denominador cambia la
+historia.
+
+180
+00:10:24,124 --> 00:10:28,037
+Conserva esta distinción para la
+comparación final de memorias.
+
+181
+00:10:30,412 --> 00:10:32,412
+Regresemos a nuestra memoria.
+
+182
+00:10:33,081 --> 00:10:35,462
+Sabemos preparar un estado y
+leerlo.
+
+183
+00:10:36,128 --> 00:10:39,844
+Entre esos dos momentos podemos
+realizar una operación controlada
+
+184
+00:10:39,858 --> 00:10:40,952
+sobre el cúbit.
+
+185
+00:10:41,632 --> 00:10:43,054
+La llamamos puerta.
+
+186
+00:10:43,720 --> 00:10:46,456
+Aquí tienes una que intercambia
+cero y uno.
+
+187
+00:10:47,122 --> 00:10:50,173
+En los diagramas se escribe con
+la letra equis.
+
+188
+00:10:52,739 --> 00:10:55,436
+Pon el dedo donde crees que
+acabará el punto.
+
+189
+00:10:56,104 --> 00:10:57,409
+Empieza en cero.
+
+190
+00:10:58,075 --> 00:11:00,457
+Primera equis, llega a uno.
+
+191
+00:11:01,123 --> 00:11:03,570
+Segunda equis, vuelve a cero.
+
+192
+00:11:04,237 --> 00:11:07,420
+Ahora empieza en uno y haz los
+mismos dos pasos.
+
+193
+00:11:08,087 --> 00:11:09,903
+También regresa al inicio.
+
+194
+00:11:10,570 --> 00:11:13,398
+Una puerta ideal de este tipo es
+reversible.
+
+195
+00:11:14,065 --> 00:11:17,545
+Podemos deshacer su efecto sin
+conocer cuál de las dos entradas
+
+196
+00:11:17,559 --> 00:11:18,609
+recibimos.
+
+197
+00:11:21,090 --> 00:11:24,651
+Para comparar, vuelve a la
+versión de una sola operación.
+
+198
+00:11:25,318 --> 00:11:28,546
+Con la misma entrada, ¿qué
+resultado deberíamos anotar
+
+199
+00:11:28,560 --> 00:11:29,610
+ahora?
+
+200
+00:11:29,886 --> 00:11:32,291
+Cambia de entrada y vuelve a
+predecirlo.
+
+201
+00:11:36,503 --> 00:11:40,684
+En el banco de pruebas, cada
+equis requiere un control físico.
+
+202
+00:11:41,352 --> 00:11:44,022
+Si ambos pulsos se quedan un poco
+cortos,
+
+203
+00:11:44,137 --> 00:11:46,479
+una parte del error puede
+acumularse.
+
+204
+00:11:47,145 --> 00:11:50,770
+Y si uno se pasa y otro se queda
+corto, sus defectos pueden
+
+205
+00:11:50,784 --> 00:11:51,878
+compensarse.
+
+206
+00:11:52,544 --> 00:11:55,604
+Que una secuencia termine bien no
+basta para saber cuánto
+
+207
+00:11:55,618 --> 00:11:58,026
+se equivocó cada pulso por
+separado.
+
+208
+00:12:00,416 --> 00:12:03,943
+Te reto a cambiar el resultado
+usando exactamente las mismas
+
+209
+00:12:03,957 --> 00:12:05,007
+piezas.
+
+210
+00:12:05,519 --> 00:12:07,726
+La primera pieza se llama
+Hadamard.
+
+211
+00:12:08,422 --> 00:12:11,799
+Desde cero prepara dos
+posibilidades con el mismo peso
+
+212
+00:12:11,813 --> 00:12:13,138
+y la misma fase.
+
+213
+00:12:13,834 --> 00:12:17,497
+Si la aplicas otra vez, esas
+posibilidades se combinan
+
+214
+00:12:17,511 --> 00:12:18,768
+y vuelves a cero.
+
+215
+00:12:19,464 --> 00:12:21,725
+La segunda pieza se llama zeta.
+
+216
+00:12:22,421 --> 00:12:26,175
+Cambia el signo del aporte del
+uno y deja quieto el del cero.
+
+217
+00:12:28,774 --> 00:12:30,478
+Sigue la fila de arriba.
+
+218
+00:12:31,176 --> 00:12:32,325
+Primero Hadamard.
+
+219
+00:12:33,034 --> 00:12:34,115
+Luego zeta.
+
+220
+00:12:34,811 --> 00:12:38,347
+Ahora las dos flechas apuntan en
+direcciones opuestas.
+
+221
+00:12:39,043 --> 00:12:42,702
+Abajo empezamos también en cero y
+aplicamos zeta primero.
+
+222
+00:12:43,397 --> 00:12:46,798
+Como todavía no hay aporte del
+uno, nada cambia.
+
+223
+00:12:47,494 --> 00:12:51,193
+Después de Hadamard, las dos
+flechas quedan alineadas.
+
+224
+00:12:53,793 --> 00:12:57,423
+Hasta aquí las dos filas darían
+mitad de ceros y mitad de unos si
+
+225
+00:12:57,437 --> 00:12:59,154
+midiéramos directamente.
+
+226
+00:12:59,850 --> 00:13:03,057
+¿Recuerdas cómo revelar lo que
+esconde ese empate?
+
+227
+00:13:07,297 --> 00:13:10,656
+A cada fila le agregamos el mismo
+paso de lectura.
+
+228
+00:13:11,354 --> 00:13:13,330
+Otra Hadamard antes de medir.
+
+229
+00:13:14,026 --> 00:13:15,500
+Arriba sale uno.
+
+230
+00:13:16,196 --> 00:13:17,778
+Abajo, cero.
+
+231
+00:13:18,488 --> 00:13:21,956
+Un circuito es una secuencia de
+operaciones como estas.
+
+232
+00:13:22,652 --> 00:13:25,893
+Para repetir el trabajo tendrás
+que entregar las piezas
+
+233
+00:13:25,907 --> 00:13:27,991
+y el orden en que las conectaste.
+
+234
+00:13:30,420 --> 00:13:34,157
+Una alumna mira estas dos filas
+de resultados y quiere llamar
+
+235
+00:13:34,171 --> 00:13:35,221
+al técnico.
+
+236
+00:13:35,909 --> 00:13:39,660
+En la primera fila los ceros y
+los unos aparecen sin un patrón
+
+237
+00:13:39,674 --> 00:13:40,724
+evidente.
+
+238
+00:13:41,284 --> 00:13:44,855
+En la segunda hay noventa y seis
+ceros y cuatro unos.
+
+239
+00:13:45,581 --> 00:13:47,347
+¿Cuál revisarías primero?
+
+240
+00:13:49,979 --> 00:13:53,643
+Imagina que te entregan estos
+números sin decirte lo que debía
+
+241
+00:13:53,657 --> 00:13:55,156
+hacer cada aparato.
+
+242
+00:13:55,883 --> 00:13:59,057
+Escribe la primera pregunta que
+le harías a quien preparó
+
+243
+00:13:59,071 --> 00:14:00,121
+el ensayo.
+
+244
+00:14:04,305 --> 00:14:05,820
+Te faltaba el manual.
+
+245
+00:14:06,548 --> 00:14:10,286
+El primer circuito prepara un
+estado con la misma probabilidad
+
+246
+00:14:10,300 --> 00:14:11,968
+de dar cero o uno.
+
+247
+00:14:12,695 --> 00:14:16,111
+Incluso un equipo ideal puede
+producir una secuencia que te
+
+248
+00:14:16,125 --> 00:14:17,175
+sorprenda.
+
+249
+00:14:17,806 --> 00:14:22,189
+El segundo circuito, en cambio,
+debería devolver siempre cero
+
+250
+00:14:22,203 --> 00:14:23,619
+en el modelo ideal.
+
+251
+00:14:24,345 --> 00:14:27,680
+Ahí los cuatro unos justifican
+una investigación.
+
+252
+00:14:30,312 --> 00:14:33,729
+Llamamos ruido a las alteraciones
+no deseadas que afectan
+
+253
+00:14:33,743 --> 00:14:34,793
+al sistema.
+
+254
+00:14:35,440 --> 00:14:38,801
+Un resultado distinto del
+esperado también puede deberse
+
+255
+00:14:38,815 --> 00:14:40,791
+a la preparación o a la lectura.
+
+256
+00:14:41,518 --> 00:14:45,313
+Antes de culpar a la memoria,
+repite la prueba con una espera
+
+257
+00:14:45,327 --> 00:14:48,396
+casi nula y después con varias
+duraciones.
+
+258
+00:14:49,123 --> 00:14:52,106
+Al llegar al minuto quince ya
+tienes una herramienta
+
+259
+00:14:52,120 --> 00:14:53,354
+de diagnóstico.
+
+260
+00:14:54,080 --> 00:14:57,976
+Define qué cuenta como fallo
+antes de mirar los resultados.
+
+261
+00:15:00,409 --> 00:15:01,864
+El bit sigue igual.
+
+262
+00:15:02,498 --> 00:15:03,548
+¿Y la fase?
+
+263
+00:15:04,105 --> 00:15:06,737
+Vamos a someter la memoria a dos
+pruebas.
+
+264
+00:15:07,370 --> 00:15:11,608
+En la primera, guardamos cero y
+lo leemos al cabo de un instante.
+
+265
+00:15:12,242 --> 00:15:16,531
+Si algo aplica por accidente la
+operación equis, recuperamos uno.
+
+266
+00:15:17,164 --> 00:15:18,644
+Es una inversión de bit.
+
+267
+00:15:19,290 --> 00:15:21,402
+Esta prueba la descubre
+enseguida.
+
+268
+00:15:23,914 --> 00:15:26,027
+Ahora introduce un error de fase.
+
+269
+00:15:26,662 --> 00:15:29,901
+La operación zeta cambia el signo
+del aporte del uno.
+
+270
+00:15:30,534 --> 00:15:32,191
+Probamos a guardar cero.
+
+271
+00:15:32,824 --> 00:15:33,950
+Todo sale bien.
+
+272
+00:15:34,596 --> 00:15:35,887
+Probamos con uno.
+
+273
+00:15:36,520 --> 00:15:38,190
+Seguimos leyendo uno.
+
+274
+00:15:38,823 --> 00:15:41,569
+Parecería que podemos mandar el
+equipo a casa.
+
+275
+00:15:42,202 --> 00:15:46,136
+Antes de empacarlo, prepara una
+superposición con los dos aportes
+
+276
+00:15:46,150 --> 00:15:47,694
+iguales y alineados.
+
+277
+00:15:50,226 --> 00:15:53,183
+Antes de medir, mueve solo la
+flecha del uno.
+
+278
+00:15:53,816 --> 00:15:55,270
+¿Cambió su longitud?
+
+279
+00:15:55,914 --> 00:15:58,973
+Pon atención a lo que pasa al
+sumar las dos flechas.
+
+280
+00:16:03,145 --> 00:16:06,472
+Con el cambio de signo, ambos
+resultados siguen siendo igual
+
+281
+00:16:06,486 --> 00:16:08,675
+de probables al medir
+directamente.
+
+282
+00:16:09,310 --> 00:16:10,777
+Hagamos otro ensayo.
+
+283
+00:16:11,410 --> 00:16:14,940
+Justo antes de leer, coloca la
+puerta Hadamard para combinar
+
+284
+00:16:14,954 --> 00:16:16,029
+los aportes.
+
+285
+00:16:16,662 --> 00:16:19,522
+Si mantuvieron la alineación,
+obtienes cero.
+
+286
+00:16:20,155 --> 00:16:22,699
+Con el signo invertido, obtienes
+uno.
+
+287
+00:16:23,332 --> 00:16:26,545
+Para encontrar un error oculto
+tuvimos que cambiar la pregunta
+
+288
+00:16:26,559 --> 00:16:28,065
+que le hacemos al equipo.
+
+289
+00:16:30,415 --> 00:16:31,991
+¿Cuánto aguanta la señal?
+
+290
+00:16:32,675 --> 00:16:35,441
+En la clase anterior vimos
+franjas de luz.
+
+291
+00:16:36,124 --> 00:16:39,197
+Vamos a aprovechar ese dibujo
+para buscar una pérdida
+
+292
+00:16:39,211 --> 00:16:40,266
+de coherencia.
+
+293
+00:16:40,949 --> 00:16:44,143
+La coherencia permite que los
+aportes de las alternativas
+
+294
+00:16:44,157 --> 00:16:47,565
+interfieran de manera predecible
+cuando las combinamos.
+
+295
+00:16:48,247 --> 00:16:51,962
+Si la relación entre las fases
+cambia al azar entre ensayos,
+
+296
+00:16:52,003 --> 00:16:54,782
+las franjas pueden desdibujarse
+al promediar.
+
+297
+00:16:57,360 --> 00:17:00,580
+En esta simulación preparamos una
+y otra vez la misma
+
+298
+00:17:00,594 --> 00:17:01,849
+superposición.
+
+299
+00:17:02,533 --> 00:17:06,849
+Ajustamos la fase de lectura para
+encontrar un máximo y un mínimo.
+
+300
+00:17:07,531 --> 00:17:10,376
+Con una espera corta obtenemos
+noventa y diez.
+
+301
+00:17:11,058 --> 00:17:14,465
+La diferencia dividida entre la
+suma da un contraste de ocho
+
+302
+00:17:14,479 --> 00:17:15,529
+décimas.
+
+303
+00:17:17,977 --> 00:17:22,195
+Ahora te doy la misma cantidad de
+ensayos y te pido esperar más.
+
+304
+00:17:22,878 --> 00:17:26,334
+Si la franja se borra, ¿hacia
+dónde debería moverse cada
+
+305
+00:17:26,348 --> 00:17:27,398
+extremo?
+
+306
+00:17:31,407 --> 00:17:35,056
+Al esperar más, los extremos son
+setenta y treinta.
+
+307
+00:17:35,740 --> 00:17:38,279
+El contraste bajó a cuatro
+décimas.
+
+308
+00:17:38,961 --> 00:17:41,193
+¿Ya sabemos el tiempo de
+coherencia?
+
+309
+00:17:41,875 --> 00:17:43,492
+Tenemos dos puntos.
+
+310
+00:17:44,174 --> 00:17:47,796
+Todavía queremos medir a varias
+demoras, comprobar que el lector
+
+311
+00:17:47,810 --> 00:17:51,713
+siga estable y explicar con qué
+modelo resumimos la caída.
+
+312
+00:17:52,395 --> 00:17:54,788
+Anota también qué secuencia
+usamos.
+
+313
+00:17:55,470 --> 00:17:58,022
+Cambiarla puede cambiar el tiempo
+medido.
+
+314
+00:18:00,416 --> 00:18:02,509
+¿Pueden hablar estos dos vecinos?
+
+315
+00:18:03,204 --> 00:18:06,382
+A la izquierda, Ana quiere
+aplicar una operación entre
+
+316
+00:18:06,396 --> 00:18:08,422
+el primer cúbit y el tercero.
+
+317
+00:18:09,115 --> 00:18:11,776
+A la derecha está el mapa del
+procesador.
+
+318
+00:18:12,469 --> 00:18:15,945
+Una línea significa que el
+aparato permite esa operación
+
+319
+00:18:15,959 --> 00:18:17,078
+directamente.
+
+320
+00:18:17,772 --> 00:18:20,909
+Las líneas unen el primero con el
+segundo y el segundo
+
+321
+00:18:20,923 --> 00:18:22,056
+con el tercero.
+
+322
+00:18:24,640 --> 00:18:28,072
+Ana intercambia los estados de
+los dos primeros sitios.
+
+323
+00:18:28,767 --> 00:18:30,576
+Sigue la etiqueta roja.
+
+324
+00:18:31,269 --> 00:18:32,740
+Estaba en el primero.
+
+325
+00:18:33,434 --> 00:18:36,636
+Ahora está en el segundo, al lado
+del tercero.
+
+326
+00:18:37,342 --> 00:18:40,477
+Ahí ya se puede realizar la
+operación que quería.
+
+327
+00:18:41,170 --> 00:18:44,156
+¿Qué le pasó al estado que
+ocupaba el segundo lugar?
+
+328
+00:18:44,863 --> 00:18:46,456
+Terminó en el primero.
+
+329
+00:18:49,040 --> 00:18:52,348
+Haz la prueba con tres monedas
+distintas sobre la mesa.
+
+330
+00:18:53,042 --> 00:18:54,782
+Deja quieta la última.
+
+331
+00:18:55,474 --> 00:18:59,433
+Tras el intercambio, señala dónde
+quedó cada una sin moverlas
+
+332
+00:18:59,447 --> 00:19:00,497
+de nuevo.
+
+333
+00:19:04,457 --> 00:19:07,946
+Si el paso siguiente exige las
+posiciones iniciales,
+
+334
+00:19:07,960 --> 00:19:10,108
+habrá que deshacer el
+intercambio.
+
+335
+00:19:10,802 --> 00:19:15,141
+Si podemos cambiar el mapa de las
+etiquetas, quizá lo ahorremos.
+
+336
+00:19:15,834 --> 00:19:17,495
+Eso es conectividad.
+
+337
+00:19:18,188 --> 00:19:21,380
+Para estimar el ruido de una
+tarea cuenta las operaciones
+
+338
+00:19:21,394 --> 00:19:24,623
+que realizará el aparato después
+de adaptar la ruta.
+
+339
+00:19:25,317 --> 00:19:27,992
+El plano original puede quedarse
+corto.
+
+340
+00:19:30,417 --> 00:19:32,408
+¿Cuántos usas para guardar uno?
+
+341
+00:19:33,114 --> 00:19:37,088
+Imagina que recibes un cúbit en
+un estado que desconoces.
+
+342
+00:19:37,792 --> 00:19:41,252
+La idea de fabricar tres copias
+independientes idénticas
+
+343
+00:19:41,266 --> 00:19:44,918
+de cualquier estado desconocido
+choca con una ley de la mecánica
+
+344
+00:19:44,932 --> 00:19:45,982
+cuántica.
+
+345
+00:19:46,519 --> 00:19:49,317
+Se conoce como el teorema de no
+clonación.
+
+346
+00:19:50,021 --> 00:19:52,695
+¿Cómo aprovechamos entonces tres
+sitios?
+
+347
+00:19:55,302 --> 00:19:57,991
+Preparamos los dos adicionales en
+cero.
+
+348
+00:19:58,696 --> 00:20:01,870
+Usamos el primero como control
+para invertir cada uno
+
+349
+00:20:01,884 --> 00:20:04,641
+de los otros dos cuando el
+control vale uno.
+
+350
+00:20:05,345 --> 00:20:08,335
+Si entra cero, obtenemos tres
+ceros.
+
+351
+00:20:09,039 --> 00:20:12,001
+Si entra uno, obtenemos tres
+unos.
+
+352
+00:20:12,705 --> 00:20:16,986
+Con una superposición, los dos
+aportes originales pasan juntos
+
+353
+00:20:17,000 --> 00:20:19,949
+a una superposición de esas dos
+cadenas.
+
+354
+00:20:22,558 --> 00:20:25,735
+En el dibujo, sigue el color de
+cada aporte.
+
+355
+00:20:26,439 --> 00:20:30,141
+El azul acompaña a toda la cadena
+de ceros y el ámbar a toda
+
+356
+00:20:30,155 --> 00:20:31,624
+la cadena de unos.
+
+357
+00:20:35,892 --> 00:20:38,990
+La información vive en la
+relación del conjunto.
+
+358
+00:20:39,696 --> 00:20:43,055
+Llamamos cúbit lógico a la unidad
+que queremos manejar,
+
+359
+00:20:43,129 --> 00:20:46,474
+y cúbits físicos a los
+componentes que la sostienen.
+
+360
+00:20:47,178 --> 00:20:50,761
+Este ejemplo sencillo nos va a
+servir para estudiar una clase
+
+361
+00:20:50,775 --> 00:20:51,825
+de errores.
+
+362
+00:20:52,485 --> 00:20:55,686
+Si ahora abriéramos las tres
+cajas para leerlas,
+
+363
+00:20:55,700 --> 00:20:58,005
+¿qué pasaría con la fase
+relativa?
+
+364
+00:21:00,409 --> 00:21:01,459
+¿Coinciden?
+
+365
+00:21:02,052 --> 00:21:03,678
+No destapes los bits.
+
+366
+00:21:04,316 --> 00:21:07,990
+Acabas de recibir una caja con
+dos interruptores ocultos.
+
+367
+00:21:08,627 --> 00:21:11,653
+Cada interruptor encendido
+invierte el color de una lámpara
+
+368
+00:21:11,667 --> 00:21:12,717
+auxiliar.
+
+369
+00:21:13,194 --> 00:21:15,952
+Al comenzar, la lámpara está
+apagada.
+
+370
+00:21:16,590 --> 00:21:19,984
+Tienes permiso para mirar
+únicamente cómo queda al final.
+
+371
+00:21:22,510 --> 00:21:24,339
+Hazlo con la palma de la mano.
+
+372
+00:21:24,978 --> 00:21:27,074
+Empieza con la palma hacia abajo.
+
+373
+00:21:27,711 --> 00:21:30,455
+Cada vez que escuches uno, dale
+la vuelta.
+
+374
+00:21:31,093 --> 00:21:32,223
+Primera prueba.
+
+375
+00:21:32,860 --> 00:21:33,910
+Uno.
+
+376
+00:21:34,194 --> 00:21:35,244
+Uno.
+
+377
+00:21:39,084 --> 00:21:41,143
+Prueba todas las combinaciones.
+
+378
+00:21:41,782 --> 00:21:43,905
+Cero y cero la dejan apagada.
+
+379
+00:21:44,542 --> 00:21:48,230
+Uno y uno producen dos cambios y
+también la dejan apagada.
+
+380
+00:21:48,868 --> 00:21:52,377
+Con uno solo encendido, la
+lámpara termina prendida.
+
+381
+00:21:53,015 --> 00:21:56,270
+Descubriste si hay una cantidad
+par o impar de unos.
+
+382
+00:21:56,908 --> 00:21:59,959
+Para una pareja esa paridad te
+dice si coinciden,
+
+383
+00:21:59,986 --> 00:22:02,427
+sin identificar el valor de cada
+uno.
+
+384
+00:22:04,955 --> 00:22:07,625
+Podemos trasladar la idea a
+nuestro código.
+
+385
+00:22:08,264 --> 00:22:11,862
+Un cúbit auxiliar recoge la
+paridad y medimos el auxiliar.
+
+386
+00:22:12,500 --> 00:22:16,023
+Tanto tres ceros como tres unos
+dan el mismo resultado al revisar
+
+387
+00:22:16,037 --> 00:22:17,345
+la primera pareja.
+
+388
+00:22:17,983 --> 00:22:21,925
+En el modelo ideal, esa medición
+conserva la superposición entre
+
+389
+00:22:21,939 --> 00:22:23,210
+las dos cadenas.
+
+390
+00:22:23,847 --> 00:22:25,499
+Guarda la primera luz.
+
+391
+00:22:26,137 --> 00:22:28,069
+Vamos a encender una segunda.
+
+392
+00:22:30,415 --> 00:22:31,683
+Dos alertas.
+
+393
+00:22:32,366 --> 00:22:33,702
+¿Dónde mirarías?
+
+394
+00:22:34,384 --> 00:22:38,259
+La lámpara izquierda compara la
+primera casilla con la segunda.
+
+395
+00:22:38,941 --> 00:22:41,732
+La derecha compara la segunda con
+la tercera.
+
+396
+00:22:42,414 --> 00:22:46,075
+En cada una, cero significa que
+coinciden y uno que hay
+
+397
+00:22:46,089 --> 00:22:47,139
+diferencia.
+
+398
+00:22:47,719 --> 00:22:50,190
+Prueba a mover el primer
+interruptor de una fila
+
+399
+00:22:50,204 --> 00:22:52,782
+que comenzó con tres valores
+iguales.
+
+400
+00:22:55,360 --> 00:22:57,802
+Tapa el interruptor que acabas de
+mover.
+
+401
+00:22:58,484 --> 00:23:00,647
+Observa qué parejas lo incluyen.
+
+402
+00:23:01,328 --> 00:23:05,732
+Antes de encender las lámparas,
+decide si verás una luz o dos.
+
+403
+00:23:09,958 --> 00:23:12,188
+Solo se enciende la luz
+izquierda.
+
+404
+00:23:12,872 --> 00:23:14,729
+Vuelve a dejarlo como estaba.
+
+405
+00:23:15,411 --> 00:23:17,054
+Cambia ahora el último.
+
+406
+00:23:17,735 --> 00:23:19,592
+Solo se enciende la derecha.
+
+407
+00:23:20,274 --> 00:23:21,770
+¿Cuál queda por probar?
+
+408
+00:23:22,465 --> 00:23:23,761
+Mueve el central.
+
+409
+00:23:24,443 --> 00:23:27,475
+Acabas de alterar las dos
+comparaciones porque las dos
+
+410
+00:23:27,489 --> 00:23:29,693
+parejas comparten esa casilla.
+
+411
+00:23:30,375 --> 00:23:32,312
+Se encienden ambas luces.
+
+412
+00:23:34,903 --> 00:23:37,574
+Al par de resultados lo llamamos
+síndrome.
+
+413
+00:23:38,258 --> 00:23:42,440
+Si partimos de una cadena válida
+y hubo como máximo una inversión,
+
+414
+00:23:42,547 --> 00:23:44,698
+las luces nos dicen dónde actuar.
+
+415
+00:23:45,380 --> 00:23:47,651
+Fíjate en la información que
+falta.
+
+416
+00:23:48,333 --> 00:23:52,220
+Las mismas dos luces se encienden
+si el centro pasa de cero a uno
+
+417
+00:23:52,234 --> 00:23:53,503
+o de uno a cero.
+
+418
+00:23:54,185 --> 00:23:57,097
+Podemos proponer una corrección
+sin averiguar cuál era
+
+419
+00:23:57,111 --> 00:23:58,161
+el mensaje.
+
+420
+00:24:00,412 --> 00:24:02,726
+Ves cero, uno, cero.
+
+421
+00:24:03,401 --> 00:24:04,451
+Decide.
+
+422
+00:24:04,927 --> 00:24:07,737
+Es la caja que cerramos al
+comenzar la clase.
+
+423
+00:24:08,398 --> 00:24:11,619
+El contrato decía que guardamos
+el mismo valor en las tres
+
+424
+00:24:11,633 --> 00:24:14,600
+posiciones y permitimos a lo sumo
+un cambio.
+
+425
+00:24:15,260 --> 00:24:17,770
+Levanta la mano si recuperarías
+cero.
+
+426
+00:24:18,430 --> 00:24:21,397
+Ahora intenta explicar por qué
+descartas el uno.
+
+427
+00:24:23,959 --> 00:24:27,481
+Si hubiéramos enviado tres unos,
+habrían tenido que cambiar
+
+428
+00:24:27,495 --> 00:24:28,779
+las dos orillas.
+
+429
+00:24:29,440 --> 00:24:31,390
+Eso queda fuera del contrato.
+
+430
+00:24:32,050 --> 00:24:35,669
+Si enviamos tres ceros, basta con
+que cambie el centro.
+
+431
+00:24:36,329 --> 00:24:39,864
+En este código de repetición
+clásico, dos votos bastan
+
+432
+00:24:39,878 --> 00:24:41,631
+para reconstruir el valor.
+
+433
+00:24:42,291 --> 00:24:45,897
+La regla funciona también si el
+mensaje original era uno.
+
+434
+00:24:48,455 --> 00:24:50,116
+Ensaya con otra fila.
+
+435
+00:24:50,777 --> 00:24:52,790
+Uno, cero, uno.
+
+436
+00:24:53,463 --> 00:24:56,212
+¿Qué posición moverías para
+volver a una fila válida
+
+437
+00:24:56,226 --> 00:24:57,575
+con un solo cambio?
+
+438
+00:24:58,234 --> 00:25:00,234
+Prueba a hacerlo con las luces.
+
+439
+00:25:04,442 --> 00:25:07,651
+En la versión cuántica del
+ejercicio mantenemos los datos
+
+440
+00:25:07,665 --> 00:25:08,715
+cubiertos.
+
+441
+00:25:09,311 --> 00:25:12,519
+Las dos alarmas encendidas
+sugieren aplicar una equis
+
+442
+00:25:12,533 --> 00:25:13,583
+al centro.
+
+443
+00:25:14,060 --> 00:25:16,968
+Si ocurrió esa inversión, la
+operación restaura
+
+444
+00:25:16,982 --> 00:25:19,010
+la superposición codificada.
+
+445
+00:25:19,670 --> 00:25:23,263
+Ya podemos poner a prueba la
+parte más delicada del argumento.
+
+446
+00:25:23,924 --> 00:25:27,067
+Voy a retirar del contrato la
+frase que limitaba el número
+
+447
+00:25:27,081 --> 00:25:28,131
+de cambios.
+
+448
+00:25:30,409 --> 00:25:33,095
+Una alarma, dos posibles
+historias.
+
+449
+00:25:33,735 --> 00:25:36,038
+Voy a mostrarte un registro
+completo.
+
+450
+00:25:36,677 --> 00:25:40,789
+Las dos luces están encendidas y,
+al final del ensayo clásico,
+
+451
+00:25:40,842 --> 00:25:42,954
+lees cero, uno, cero.
+
+452
+00:25:43,593 --> 00:25:47,093
+Arriba en la pantalla enviamos
+tres ceros y falló el centro.
+
+453
+00:25:47,732 --> 00:25:51,079
+Abajo enviamos tres unos y
+fallaron los dos extremos.
+
+454
+00:25:51,718 --> 00:25:53,525
+Tapa los primeros cuadros.
+
+455
+00:25:56,048 --> 00:25:59,303
+Tu compañera se quedó con la
+primera mitad de la grabación.
+
+456
+00:25:59,942 --> 00:26:01,518
+Tú solo tienes el final.
+
+457
+00:26:02,156 --> 00:26:05,601
+Elige qué corrección enviarías
+con las pistas disponibles.
+
+458
+00:26:09,787 --> 00:26:11,810
+¿Puedes distinguir los dos casos?
+
+459
+00:26:12,450 --> 00:26:14,601
+Recibiste exactamente lo mismo.
+
+460
+00:26:15,240 --> 00:26:18,346
+Un decodificador es una regla o
+un programa que interpreta
+
+461
+00:26:18,360 --> 00:26:21,071
+las señales disponibles y decide
+qué hacer.
+
+462
+00:26:21,710 --> 00:26:24,943
+Si las posiciones fallan con la
+misma probabilidad pequeña
+
+463
+00:26:24,957 --> 00:26:28,420
+y de manera independiente, nos
+conviene apostar por un cambio
+
+464
+00:26:28,434 --> 00:26:29,795
+antes que por dos.
+
+465
+00:26:30,433 --> 00:26:32,367
+Pero sigue siendo una apuesta.
+
+466
+00:26:34,904 --> 00:26:37,512
+Vamos a corregir el centro en
+ambas filas.
+
+467
+00:26:38,153 --> 00:26:40,609
+Arriba volvemos al mensaje
+original.
+
+468
+00:26:41,260 --> 00:26:44,036
+Abajo convertimos el resultado en
+tres ceros,
+
+469
+00:26:44,050 --> 00:26:45,945
+justo el mensaje equivocado.
+
+470
+00:26:46,584 --> 00:26:49,601
+La mayoría puede entregar una
+respuesta impecable a la vista
+
+471
+00:26:49,615 --> 00:26:50,665
+y falsa.
+
+472
+00:26:51,042 --> 00:26:54,619
+Para evaluar el decodificador nos
+hacen falta ensayos con entradas
+
+473
+00:26:54,633 --> 00:26:58,057
+conocidas y una manera honesta de
+contar sus derrotas.
+
+474
+00:27:00,415 --> 00:27:02,278
+¿Treinta fallos son muchos?
+
+475
+00:27:02,965 --> 00:27:06,397
+Levanta la tarjeta roja si
+retirarías la memoria.
+
+476
+00:27:07,082 --> 00:27:09,964
+Antes de votar, mira el contador
+de abajo.
+
+477
+00:27:10,650 --> 00:27:13,626
+En la primera prueba terminamos
+cien intentos.
+
+478
+00:27:14,311 --> 00:27:16,026
+En la segunda, mil.
+
+479
+00:27:16,712 --> 00:27:19,634
+Los dos equipos se equivocaron
+treinta veces.
+
+480
+00:27:20,319 --> 00:27:23,122
+¿A cuál le confiarías el
+siguiente mensaje si todo
+
+481
+00:27:23,136 --> 00:27:24,797
+lo demás fuera idéntico?
+
+482
+00:27:27,371 --> 00:27:30,009
+Coloca las dos cuentas en una
+escala de mil.
+
+483
+00:27:30,694 --> 00:27:33,654
+Imagina diez tandas idénticas a
+la primera.
+
+484
+00:27:34,338 --> 00:27:37,753
+¿Cuántos fallos sumarías al
+completar los mil intentos?
+
+485
+00:27:41,984 --> 00:27:44,329
+Treinta de cien es treinta por
+ciento.
+
+486
+00:27:45,016 --> 00:27:47,173
+Treinta de mil es tres por
+ciento.
+
+487
+00:27:47,858 --> 00:27:51,076
+La tasa observada de error aquí
+es la fracción de intentos
+
+488
+00:27:51,090 --> 00:27:53,717
+en los que el resultado difirió
+del esperado.
+
+489
+00:27:54,402 --> 00:27:56,117
+Ponle apellido a tu cifra.
+
+490
+00:27:56,802 --> 00:28:00,033
+¿Es por operación, por ronda de
+corrección o por mensaje
+
+491
+00:28:00,047 --> 00:28:01,097
+entregado?
+
+492
+00:28:03,540 --> 00:28:05,617
+Y ahora fíjate en la papelera.
+
+493
+00:28:06,304 --> 00:28:09,133
+Si se excluyeron veinte intentos
+sin lectura,
+
+494
+00:28:09,255 --> 00:28:12,901
+necesitamos conocerlos para
+juzgar el servicio completo.
+
+495
+00:28:13,587 --> 00:28:16,281
+Acordemos de antemano qué hacer
+con ellos.
+
+496
+00:28:16,966 --> 00:28:20,721
+Conservar el número de intentos,
+de descartes y de fallos nos
+
+497
+00:28:20,735 --> 00:28:23,845
+permite rehacer la cuenta cuando
+cambia la pregunta.
+
+498
+00:28:24,530 --> 00:28:28,016
+Ya podemos enfrentar dos memorias
+con reglas comunes.
+
+499
+00:28:30,416 --> 00:28:32,126
+¿Ya conviene protegerlo?
+
+500
+00:28:32,819 --> 00:28:36,272
+En esta prueba simulada puedes
+elegir entre el mejor componente
+
+501
+00:28:36,286 --> 00:28:39,781
+individual disponible y una
+memoria protegida que incorpora
+
+502
+00:28:39,795 --> 00:28:42,045
+más componentes y operaciones.
+
+503
+00:28:42,736 --> 00:28:46,203
+Preparamos los mismos estados y
+contamos también los errores
+
+504
+00:28:46,217 --> 00:28:48,805
+que ocurren mientras intentamos
+corregir.
+
+505
+00:28:49,496 --> 00:28:52,610
+Hacemos mil ensayos por opción en
+cada intervalo.
+
+506
+00:28:55,212 --> 00:28:59,092
+Si cada ronda de corrección puede
+introducir sus propios errores,
+
+507
+00:28:59,106 --> 00:29:02,191
+¿en cuál de los dos intervalos
+sospechas que valdrá menos
+
+508
+00:29:02,205 --> 00:29:03,954
+la pena pagar ese costo?
+
+509
+00:29:08,210 --> 00:29:11,798
+Con una espera corta, el
+componente individual falla cinco
+
+510
+00:29:11,812 --> 00:29:14,360
+veces y la memoria protegida
+siete.
+
+511
+00:29:15,052 --> 00:29:19,045
+Con la espera larga, el primero
+falla veinte veces y la segunda
+
+512
+00:29:19,059 --> 00:29:20,109
+ocho.
+
+513
+00:29:20,422 --> 00:29:24,213
+En el intervalo largo observamos
+doce fallos menos por cada mil
+
+514
+00:29:24,227 --> 00:29:25,978
+intentos con protección.
+
+515
+00:29:26,669 --> 00:29:29,027
+En el corto la elección se
+invierte.
+
+516
+00:29:31,624 --> 00:29:34,997
+El punto de equilibrio para este
+criterio llega cuando ambas
+
+517
+00:29:35,011 --> 00:29:37,464
+opciones dan la misma tasa de
+fallo.
+
+518
+00:29:38,157 --> 00:29:41,382
+Con dos duraciones y muestras
+pequeñas tenemos una pista
+
+519
+00:29:41,396 --> 00:29:42,486
+para buscarlo.
+
+520
+00:29:43,177 --> 00:29:47,479
+Aún hay que repetir, medir en
+medio y estimar la incertidumbre.
+
+521
+00:29:48,170 --> 00:29:49,665
+Y queda otra cuenta.
+
+522
+00:29:50,356 --> 00:29:53,730
+¿Aceptarías el gasto de espacio y
+tiempo para obtener esa
+
+523
+00:29:53,744 --> 00:29:54,794
+reducción?
+
+524
+00:29:55,336 --> 00:29:58,018
+Depende de lo que cuesta perder
+el mensaje.
+
+525
+00:30:00,415 --> 00:30:01,690
+Mismo diseño.
+
+526
+00:30:02,378 --> 00:30:03,734
+Distinto ruido.
+
+527
+00:30:04,421 --> 00:30:08,490
+Te quedan seis minutos de clase y
+tienes que recomendar una prueba.
+
+528
+00:30:09,177 --> 00:30:12,937
+En la mesa hay dos circuitos
+fabricados con el mismo plano.
+
+529
+00:30:13,624 --> 00:30:17,668
+Al guardar el mismo estado, el
+primero falla seis veces por mil
+
+530
+00:30:17,682 --> 00:30:19,104
+y el segundo quince.
+
+531
+00:30:19,791 --> 00:30:23,538
+Alguien amplía la imagen y señala
+un punto en la superficie.
+
+532
+00:30:26,115 --> 00:30:29,509
+En tu hoja separa lo que viste de
+lo que estás suponiendo.
+
+533
+00:30:30,197 --> 00:30:32,141
+Puedes rodear el punto en rojo.
+
+534
+00:30:32,827 --> 00:30:36,597
+¿Eso explica por sí solo la
+diferencia entre los resultados?
+
+535
+00:30:40,849 --> 00:30:43,252
+Los materiales también
+intervienen.
+
+536
+00:30:43,940 --> 00:30:47,137
+Por ejemplo, ciertos defectos
+microscópicos cerca
+
+537
+00:30:47,151 --> 00:30:49,703
+de una interfaz pueden
+intercambiar energía
+
+538
+00:30:49,717 --> 00:30:50,910
+con el circuito.
+
+539
+00:30:51,597 --> 00:30:55,545
+Pero aquí el punto que ves es un
+dibujo y los datos son simulados.
+
+540
+00:30:56,232 --> 00:30:59,507
+¿Qué tendrías que descartar antes
+de acusar al material?
+
+541
+00:31:02,091 --> 00:31:05,087
+Empezaría por alternar el orden
+de las pruebas,
+
+542
+00:31:05,101 --> 00:31:08,472
+comprobar la temperatura y
+cambiar de canal de lectura.
+
+543
+00:31:09,160 --> 00:31:12,746
+Si el problema sigue al lector,
+ya tenemos otra pista.
+
+544
+00:31:13,433 --> 00:31:16,711
+Después compararía varios
+dispositivos de cada proceso
+
+545
+00:31:16,725 --> 00:31:19,653
+de fabricación, con los mismos
+controles.
+
+546
+00:31:20,340 --> 00:31:23,549
+Propón una observación que te
+haría cambiar de opinión.
+
+547
+00:31:24,236 --> 00:31:27,286
+Es una buena forma de poner a
+prueba una explicación que te
+
+548
+00:31:27,300 --> 00:31:28,350
+gusta.
+
+549
+00:31:30,417 --> 00:31:32,440
+¿Y si fallan todos juntos?
+
+550
+00:31:33,141 --> 00:31:35,654
+Volvamos al mensaje de tres bits.
+
+551
+00:31:36,354 --> 00:31:39,688
+Ahora cada posición tiene una
+probabilidad de una décima
+
+552
+00:31:39,702 --> 00:31:40,827
+de invertirse.
+
+553
+00:31:41,526 --> 00:31:44,217
+Primero haremos independientes
+los fallos.
+
+554
+00:31:44,916 --> 00:31:48,088
+La mayoría se equivoca cuando
+cambian exactamente dos
+
+555
+00:31:48,102 --> 00:31:50,574
+posiciones o cuando cambian las
+tres.
+
+556
+00:31:53,162 --> 00:31:55,687
+Elige dos posiciones con los
+dedos.
+
+557
+00:31:56,388 --> 00:31:59,715
+Ahora mueve uno de los dedos para
+formar otra pareja.
+
+558
+00:32:00,414 --> 00:32:03,474
+¿Cuántas parejas diferentes
+puedes señalar sin repetir
+
+559
+00:32:03,488 --> 00:32:04,538
+ninguna?
+
+560
+00:32:08,531 --> 00:32:10,759
+Mira las dos casillas rojas.
+
+561
+00:32:11,460 --> 00:32:14,233
+Para que fallen estas dos y se
+salve la otra,
+
+562
+00:32:14,374 --> 00:32:18,290
+multiplicamos una décima por una
+décima por nueve décimas.
+
+563
+00:32:18,990 --> 00:32:21,504
+Hay tres maneras de elegir la
+pareja.
+
+564
+00:32:22,203 --> 00:32:25,711
+En total, veintisiete casos por
+mil en promedio.
+
+565
+00:32:26,411 --> 00:32:28,938
+Las tres juntas añaden uno por
+mil.
+
+566
+00:32:29,638 --> 00:32:33,758
+Llegamos a veintiocho por mil,
+bastante menos que cien por mil.
+
+567
+00:32:36,353 --> 00:32:39,865
+Ahora un pulso común invierte las
+tres a la vez en uno de cada
+
+568
+00:32:39,879 --> 00:32:41,753
+diez ensayos en promedio.
+
+569
+00:32:42,454 --> 00:32:45,240
+Cada posición conserva su riesgo
+individual,
+
+570
+00:32:45,313 --> 00:32:48,684
+pero la mayoría falla cien veces
+por mil en promedio.
+
+571
+00:32:49,384 --> 00:32:51,884
+Y las dos lámparas siguen
+apagadas.
+
+572
+00:32:52,583 --> 00:32:56,177
+Si mides cada casilla por
+separado, ¿qué dato te faltará
+
+573
+00:32:56,191 --> 00:32:57,997
+para detectar ese peligro?
+
+574
+00:33:00,410 --> 00:33:02,639
+¿Cinco protegen mejor que tres?
+
+575
+00:33:03,280 --> 00:33:07,016
+En nuestro ejemplo de bits, una
+mayoría de cinco soportaría dos
+
+576
+00:33:07,030 --> 00:33:08,086
+inversiones.
+
+577
+00:33:08,726 --> 00:33:11,900
+Para una memoria cuántica también
+importa qué errores cubre
+
+578
+00:33:11,914 --> 00:33:15,548
+el código, cómo medimos sus
+alarmas y cuánto ruido añade cada
+
+579
+00:33:15,562 --> 00:33:16,612
+ronda.
+
+580
+00:33:16,901 --> 00:33:19,846
+Vamos a salir de la simulación
+para leer un resultado
+
+581
+00:33:19,860 --> 00:33:20,954
+experimental.
+
+582
+00:33:23,491 --> 00:33:27,069
+Antes de mirar las cifras, elige
+un rival exigente.
+
+583
+00:33:27,722 --> 00:33:31,135
+¿Compararías la memoria protegida
+con un componente promedio
+
+584
+00:33:31,149 --> 00:33:32,841
+o con el mejor que tienes?
+
+585
+00:33:37,032 --> 00:33:40,104
+Un equipo de Google publicó en la
+revista Nature una prueba
+
+586
+00:33:40,118 --> 00:33:42,195
+con circuitos superconductores.
+
+587
+00:33:42,837 --> 00:33:46,011
+Usó un código de superficie que
+comprueba relaciones entre
+
+588
+00:33:46,025 --> 00:33:47,075
+vecinos.
+
+589
+00:33:47,569 --> 00:33:50,985
+La distancia cuenta cuántos
+componentes, como mínimo,
+
+590
+00:33:51,025 --> 00:33:54,264
+tendrías que alterar para cambiar
+la información protegida sin
+
+591
+00:33:54,278 --> 00:33:56,393
+disparar las alarmas ideales.
+
+592
+00:33:57,033 --> 00:34:00,346
+Distancia siete no significa
+siete componentes.
+
+593
+00:34:02,872 --> 00:34:06,710
+En esa prueba, la vida del cúbit
+lógico de distancia siete fue
+
+594
+00:34:06,724 --> 00:34:09,234
+de doscientos noventa y un
+microsegundos.
+
+595
+00:34:09,876 --> 00:34:12,923
+El mejor de sus componentes
+físicos alcanzó ciento
+
+596
+00:34:12,937 --> 00:34:13,987
+diecinueve.
+
+597
+00:34:14,506 --> 00:34:17,157
+La pantalla muestra también la
+incertidumbre.
+
+598
+00:34:17,797 --> 00:34:21,112
+La memoria protegida duró
+aproximadamente dos punto cuatro
+
+599
+00:34:21,126 --> 00:34:23,228
+veces lo que duró la mejor pieza.
+
+600
+00:34:23,869 --> 00:34:27,095
+¿Qué pedirías medir antes de
+prometer esa ventaja al ejecutar
+
+601
+00:34:27,108 --> 00:34:28,158
+un cálculo?
+
+602
+00:34:30,407 --> 00:34:31,738
+Treinta contra doce.
+
+603
+00:34:32,356 --> 00:34:33,973
+¿Cuántos fallos evitas?
+
+604
+00:34:34,590 --> 00:34:36,219
+Ahora te toca decidir.
+
+605
+00:34:36,835 --> 00:34:39,774
+Dos memorias conservan el mismo
+estado durante el mismo
+
+606
+00:34:39,788 --> 00:34:40,838
+intervalo.
+
+607
+00:34:41,228 --> 00:34:43,465
+Hicimos mil ensayos con cada una.
+
+608
+00:34:44,081 --> 00:34:46,567
+La memoria física falló treinta
+veces.
+
+609
+00:34:47,183 --> 00:34:50,606
+La protegida, doce, contando
+también las operaciones
+
+610
+00:34:50,620 --> 00:34:51,670
+de corrección.
+
+611
+00:34:52,208 --> 00:34:53,813
+Son datos de práctica.
+
+612
+00:34:56,331 --> 00:34:59,238
+Cuando termine el video, pulsa
+Abrir práctica.
+
+613
+00:34:59,856 --> 00:35:03,304
+Compara las dos memorias, calcula
+la diferencia por cada mil
+
+614
+00:35:03,318 --> 00:35:06,895
+ensayos y elige qué conclusión
+llevarías a una reunión.
+
+615
+00:35:07,512 --> 00:35:09,600
+Tienes quince minutos sugeridos.
+
+616
+00:35:10,216 --> 00:35:13,801
+Al resolver el caso recibirás la
+insignia de práctica y se abrirá
+
+617
+00:35:13,815 --> 00:35:15,208
+Rescata el mensaje.
+
+618
+00:35:15,825 --> 00:35:19,099
+Ahí tendrás que reparar un
+mensaje de tres bits con la regla
+
+619
+00:35:19,113 --> 00:35:20,163
+de la mayoría.
+
+620
+00:35:22,648 --> 00:35:26,016
+Si interrumpes la actividad,
+vuelve desde el mapa en el mismo
+
+621
+00:35:26,030 --> 00:35:27,080
+navegador.
+
+622
+00:35:27,531 --> 00:35:30,881
+Busca la clase tres y retoma el
+paso que quedó pendiente.
+
+623
+00:35:35,033 --> 00:35:38,114
+Gana la partida y contesta bien
+las dos preguntas.
+
+624
+00:35:38,732 --> 00:35:40,027
+Puedes reintentar.
+
+625
+00:35:40,643 --> 00:35:43,594
+Enseguida podrás descargar tu
+microcredencial personal
+
+626
+00:35:43,608 --> 00:35:46,230
+de autoevaluación, Corrección por
+mayoría.
+
+627
+00:35:46,846 --> 00:35:48,687
+Se guarda en este navegador.
+
+628
+00:35:49,303 --> 00:35:52,714
+En la clase cuatro veremos qué
+cálculo merece ese esfuerzo y qué
+
+629
+00:35:52,728 --> 00:35:54,221
+pasa si llega tarde.
+
+630
+00:35:54,837 --> 00:35:58,092
+Por ahora, abre la práctica y
+defiende tu decisión.

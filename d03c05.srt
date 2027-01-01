@@ -1,0 +1,45 @@
+1
+00:00:00,103 --> 00:00:02,448
+¿Por qué tanto frío para guardar
+un dato?
+
+2
+00:00:03,132 --> 00:00:06,262
+En la clase de hardware usamos
+los dos niveles inferiores
+
+3
+00:00:06,276 --> 00:00:08,372
+de un circuito como cero y uno.
+
+4
+00:00:09,040 --> 00:00:12,082
+El calor puede dejarlo excitado
+antes de empezar.
+
+5
+00:00:12,750 --> 00:00:15,700
+Enfriarlo ayuda a preparar el
+estado inicial.
+
+6
+00:00:16,382 --> 00:00:19,565
+Después un pulso de microondas
+permite cambiarlo de manera
+
+7
+00:00:19,579 --> 00:00:20,629
+controlada.
+
+8
+00:00:21,170 --> 00:00:24,850
+Escribe hadox.org/cuantica3
+
+9
+00:00:25,340 --> 00:00:28,140
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:28,750 --> 00:00:31,110
+Al terminar, abre la práctica.

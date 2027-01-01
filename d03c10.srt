@@ -1,0 +1,45 @@
+1
+00:00:00,103 --> 00:00:02,816
+¿Repetiste todo y cambió la
+respuesta?
+
+2
+00:00:03,500 --> 00:00:06,043
+En el curso comparamos dos
+circuitos.
+
+3
+00:00:06,724 --> 00:00:10,306
+Uno da cero o uno al azar incluso
+cuando funciona bien.
+
+4
+00:00:10,987 --> 00:00:13,280
+El otro debería dar siempre cero.
+
+5
+00:00:13,947 --> 00:00:16,780
+Aquí sí investigaría esos cuatro
+unos.
+
+6
+00:00:17,447 --> 00:00:20,920
+Antes de contar fallos pregunta
+qué resultado permitía el modelo
+
+7
+00:00:20,934 --> 00:00:21,984
+ideal.
+
+8
+00:00:22,263 --> 00:00:25,943
+Escribe hadox.org/cuantica3
+
+9
+00:00:26,433 --> 00:00:29,233
+Entra a la clase
+de 36 minutos.
+
+10
+00:00:29,843 --> 00:00:32,203
+Al terminar, abre la práctica.
