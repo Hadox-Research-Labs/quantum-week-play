@@ -72,7 +72,15 @@ try{
  localStorage.setItem(keyGame,JSON.stringify(earned))
 }catch{persistent=false}
 function keep(l){
- if(l>(earned[n]?.level||0))earned[n]={level:l,time:Date.now()}
+ if(l>(earned[n]?.level||0)){
+  earned[n]={level:l,time:Date.now()}
+  if(l===1)window.ctcPaso?.('ganado',n)
+  if(l===3){
+   window.ctcPaso?.('ganada',n)
+   window.ctcPaso?.('primera')
+   if(count()===7)window.ctcPaso?.('siete')
+  }
+ }
  try{localStorage.setItem(keyGame,JSON.stringify(earned))}catch{persistent=false}
 }
 const medal=i=>earned[i]?.level===3, count=()=>misiones.filter((_,i)=>medal(i+1)).length
@@ -160,7 +168,7 @@ function colocarPista(){
  let a=section.querySelector('.volverPista')
  if(!a){
   a=document.createElement('a');a.className='volverPista';a.href='#juego-'+j
-  a.addEventListener('click',()=>recogidas.add(j))
+  a.addEventListener('click',()=>{recogidas.add(j);window.ctcPaso?.('pista_leida',j)})
   p.after(a)
  }
  a.innerHTML=gem(j,true)+'<span>Pista del juego '+j+' · '+(earned[j]?.level===1?'Volver con la pista':'Ir al juego')+' →</span>'
@@ -171,6 +179,7 @@ function setStage(l){
 el('escena').addEventListener('input',e=>{
  const id=e.target.dataset.knob
  if(!id)return
+ window.ctcPaso?.('juego',n)
  state[id]=id==='sweep'?(+e.target.value-2820)/10:+e.target.value
  el('grado').textContent=e.target.value+(id==='input'?'°':'')
  el('universo').innerHTML=pinta(state).world
@@ -181,6 +190,7 @@ document.addEventListener('click',e=>{
  if(!button)return
  let {action,move}=button.dataset
  if(move!=null&&!stage&&!state.fail&&!state.won){
+  window.ctcPaso?.('juego',n)
   if(mover(state,move)==='reset'){select(n,false,true);return}
   if(state.won)keep(1)
   board()
@@ -189,8 +199,11 @@ document.addEventListener('click',e=>{
   return
  }
  if(action==='repetir'){select(n,true,true);return}
- if(action==='pista'&&state.won){setStage(1);return}
+ if(action==='pista'&&state.won){window.ctcPaso?.('pista',n);setStage(1);return}
  if(action?.startsWith('op-')&&(stage===1||stage===2)){
+  if(stage===1)window.ctcPaso?.('pista',n)
+  window.ctcPaso?.(stage===1?'pregunta1':'test',n)
+  window.ctcPaso?.((action==='op-0'?'acierto':'error')+stage,n)
   if(action==='op-0'){wonNow=stage===2;setStage(stage+1)}
   else{
    button.classList.add('fallo')
@@ -200,7 +213,7 @@ document.addEventListener('click',e=>{
  }
  if(action==='png'&&medal(n))diploma(n)
  if(action==='serie'&&count()===7)diploma(0,button)
- if(stage===3&&(action==='copiar'||action==='mandar'))compartir(action)
+ if(stage===3&&(action==='copiar'||action==='mandar')){window.ctcPaso?.('reto',n);compartir(action)}
 })
 document.addEventListener('click',e=>{
  const a=e.target.closest('a')
@@ -248,6 +261,7 @@ function diploma(i,b){
  const img=new Image();img.src=u;img.alt='Logro personal de autoevaluación. '+(i?misiones[i-1][3]:'Siete juegos completados')
  d.innerHTML='<summary>Ver imagen o guardarla en el móvil</summary><p>Mantén presionada la imagen para guardarla.</p>'
  d.append(img,a);box.append(d);a.click()
+ window.ctcPaso?.(i?'descarga':'serie',i)
 }
 window.addEventListener('hashchange',route)
 const initial=location.hash.match(/^#(?:juego|pista)-([1-7])$/)
